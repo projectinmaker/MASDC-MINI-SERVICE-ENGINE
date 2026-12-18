@@ -1,0 +1,1668 @@
+2026-07-17 01:15:26,852 | INFO | Upload request from IP: 127.0.0.1
+2026-07-17 01:15:26,864 | INFO | [e3051882] Total PDF diterima: 1 | mode: jurnal
+2026-07-17 01:15:26,865 | INFO | [e3051882] Proses convert dimulai (1 file, mode=jurnal)
+2026-07-17 01:15:27,155 | INFO | [e3051882] Proses convert selesai
+2026-07-17 01:15:27,609 | INFO | [e3051882] File siap | Size: 5564 bytes | Nama: hasil_bukpot_jurnal_masukan_a2318d9b.xlsx
+2026-07-17 02:29:03,520 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrnqxrz80000tybrdysf0ifn/output/hasil_bukpot_jurnal_masukan_a2318d9b.xlsx
+2026-07-17 04:29:04,201 | INFO | [cleanup] Job JSON dihapus: e3051882.json
+2026-07-17 15:02:54,999 | INFO | Upload request from IP: 127.0.0.1
+2026-07-17 15:02:55,032 | INFO | [188f61f5] Total PDF diterima: 1 | mode: convert
+2026-07-17 15:02:55,033 | INFO | [188f61f5] Proses convert dimulai (1 file, mode=convert)
+2026-07-17 15:02:55,423 | INFO | [188f61f5] Proses convert selesai
+2026-07-17 15:02:55,812 | INFO | [188f61f5] File siap | Size: 5854 bytes | Nama: hasil_bukpot_3b298d52.xlsx
+2026-07-17 16:08:59,256 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrnqymzl0005tybr5w8re43w/output/hasil_bukpot_3b298d52.xlsx
+2026-07-17 18:08:59,741 | INFO | [cleanup] Job JSON dihapus: 188f61f5.json
+2026-07-21 17:57:01,641 | INFO | Upload request from IP: 127.0.0.1
+2026-07-21 17:57:01,657 | INFO | [9552a083] Total PDF diterima: 1 | mode: convert
+2026-07-21 17:57:01,658 | INFO | [9552a083] Proses convert dimulai (1 file, mode=convert)
+2026-07-21 17:57:02,111 | INFO | [9552a083] Proses convert selesai
+2026-07-21 17:57:02,585 | INFO | [9552a083] File siap | Size: 5854 bytes | Nama: hasil_bukpot_ce24df0e.xlsx
+2026-07-21 19:10:32,829 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrsvr8jz0008tykih4hogsrz/output/hasil_bukpot_ce24df0e.xlsx
+2026-07-21 21:10:33,371 | INFO | [cleanup] Job JSON dihapus: 9552a083.json
+2026-07-27 11:28:51,640 | INFO | Upload request from IP: 127.0.0.1
+2026-07-27 11:28:54,137 | INFO | [a9f4698c] Total PDF diterima: 23 | mode: jurnal
+2026-07-27 11:28:54,474 | INFO | [a9f4698c] Proses convert dimulai (23 file, mode=jurnal)
+2026-07-27 11:29:21,252 | INFO | [a9f4698c] Proses convert selesai
+2026-07-27 11:29:21,650 | INFO | [a9f4698c] File siap | Size: 7968 bytes | Nama: hasil_bukpot_jurnal_masukan_e3ff76fe.xlsx
+2026-07-27 11:34:12,977 | INFO | Upload request from IP: 127.0.0.1
+2026-07-27 11:34:13,024 | INFO | [492195b9] Total PDF diterima: 19 | mode: jurnal
+2026-07-27 11:34:13,025 | INFO | [492195b9] Proses convert dimulai (19 file, mode=jurnal)
+2026-07-27 11:34:17,636 | INFO | [492195b9] Proses convert selesai
+2026-07-27 11:34:18,262 | INFO | [492195b9] File siap | Size: 7667 bytes | Nama: hasil_bukpot_jurnal_masukan_4abfbd34.xlsx
+2026-07-27 11:40:08,664 | INFO | Upload request from IP: 127.0.0.1
+2026-07-27 11:40:08,702 | INFO | [3d886764] Total PDF diterima: 31 | mode: jurnal
+2026-07-27 11:40:08,703 | INFO | [3d886764] Proses convert dimulai (31 file, mode=jurnal)
+2026-07-27 11:40:16,201 | INFO | [3d886764] Proses convert selesai
+2026-07-27 11:40:16,796 | INFO | [3d886764] File siap | Size: 8757 bytes | Nama: hasil_bukpot_jurnal_masukan_c14d3aec.xlsx
+2026-07-27 11:41:50,840 | INFO | Upload request from IP: 127.0.0.1
+2026-07-27 11:41:50,864 | INFO | [062c115c] Total PDF diterima: 19 | mode: jurnal
+2026-07-27 11:41:50,865 | INFO | [062c115c] Proses convert dimulai (19 file, mode=jurnal)
+2026-07-27 11:41:55,424 | INFO | [062c115c] Proses convert selesai
+2026-07-27 11:41:55,918 | INFO | [062c115c] File siap | Size: 7552 bytes | Nama: hasil_bukpot_jurnal_masukan_adcafe42.xlsx
+2026-07-27 11:48:50,112 | INFO | Upload request from IP: 127.0.0.1
+2026-07-27 11:48:50,153 | INFO | [200b2a37] Total PDF diterima: 34 | mode: jurnal
+2026-07-27 11:48:50,154 | INFO | [200b2a37] Proses convert dimulai (34 file, mode=jurnal)
+2026-07-27 11:48:58,341 | INFO | [200b2a37] Proses convert selesai
+2026-07-27 11:48:58,909 | INFO | [200b2a37] File siap | Size: 8937 bytes | Nama: hasil_bukpot_jurnal_masukan_d0077f47.xlsx
+2026-07-27 12:41:16,026 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_e3ff76fe.xlsx
+2026-07-27 12:41:16,027 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_c14d3aec.xlsx
+2026-07-27 12:41:16,027 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_4abfbd34.xlsx
+2026-07-27 12:56:16,129 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_d0077f47.xlsx
+2026-07-27 12:56:16,129 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_adcafe42.xlsx
+2026-07-27 13:07:02,286 | INFO | Upload request from IP: 127.0.0.1
+2026-07-27 13:07:02,318 | INFO | [dbb7154c] Total PDF diterima: 16 | mode: jurnal
+2026-07-27 13:07:02,319 | INFO | [dbb7154c] Proses convert dimulai (16 file, mode=jurnal)
+2026-07-27 13:07:06,162 | INFO | [dbb7154c] Proses convert selesai
+2026-07-27 13:07:07,426 | INFO | [dbb7154c] File siap | Size: 7242 bytes | Nama: hasil_bukpot_jurnal_masukan_1c2ae265.xlsx
+2026-07-27 13:08:18,718 | INFO | Upload request from IP: 127.0.0.1
+2026-07-27 13:08:18,760 | INFO | [94e73905] Total PDF diterima: 16 | mode: keluaran_jurnal
+2026-07-27 13:08:18,762 | INFO | [94e73905] Proses convert dimulai (16 file, mode=keluaran_jurnal)
+2026-07-27 13:08:22,625 | INFO | [94e73905] Proses convert selesai
+2026-07-27 13:08:23,412 | INFO | [94e73905] File siap | Size: 7610 bytes | Nama: hasil_bukpot_jurnal_keluaran_a06dec6e.xlsx
+2026-07-27 13:32:34,716 | INFO | Upload request from IP: 127.0.0.1
+2026-07-27 13:32:34,747 | INFO | [6729cbb2] Total PDF diterima: 11 | mode: keluaran_jurnal
+2026-07-27 13:32:34,749 | INFO | [6729cbb2] Proses convert dimulai (11 file, mode=keluaran_jurnal)
+2026-07-27 13:32:37,427 | INFO | [6729cbb2] Proses convert selesai
+2026-07-27 13:32:38,039 | INFO | [6729cbb2] File siap | Size: 6702 bytes | Nama: hasil_bukpot_jurnal_keluaran_3accee98.xlsx
+2026-07-27 13:35:48,836 | INFO | Upload request from IP: 127.0.0.1
+2026-07-27 13:35:48,860 | INFO | [93e0b0e1] Total PDF diterima: 8 | mode: keluaran_jurnal
+2026-07-27 13:35:48,861 | INFO | [93e0b0e1] Proses convert dimulai (8 file, mode=keluaran_jurnal)
+2026-07-27 13:35:50,821 | INFO | [93e0b0e1] Proses convert selesai
+2026-07-27 13:35:51,340 | INFO | [93e0b0e1] File siap | Size: 6489 bytes | Nama: hasil_bukpot_jurnal_keluaran_65e765f3.xlsx
+2026-07-27 13:59:14,818 | INFO | Upload request from IP: 127.0.0.1
+2026-07-27 13:59:14,846 | INFO | [feb1b38c] Total PDF diterima: 12 | mode: keluaran_jurnal
+2026-07-27 13:59:14,847 | INFO | [feb1b38c] Proses convert dimulai (12 file, mode=keluaran_jurnal)
+2026-07-27 13:59:17,761 | INFO | [feb1b38c] Proses convert selesai
+2026-07-27 13:59:18,265 | INFO | [feb1b38c] File siap | Size: 7039 bytes | Nama: hasil_bukpot_jurnal_keluaran_03e00e8f.xlsx
+2026-07-27 14:11:16,461 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_a06dec6e.xlsx
+2026-07-27 14:11:16,461 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_1c2ae265.xlsx
+2026-07-27 14:11:51,094 | INFO | Upload request from IP: 127.0.0.1
+2026-07-27 14:11:51,120 | INFO | [d734ab13] Total PDF diterima: 9 | mode: keluaran_jurnal
+2026-07-27 14:11:51,121 | INFO | [d734ab13] Proses convert dimulai (9 file, mode=keluaran_jurnal)
+2026-07-27 14:11:53,310 | INFO | [d734ab13] Proses convert selesai
+2026-07-27 14:11:54,026 | INFO | [d734ab13] File siap | Size: 6633 bytes | Nama: hasil_bukpot_jurnal_keluaran_4bdc5f1b.xlsx
+2026-07-27 14:14:07,688 | INFO | Upload request from IP: 127.0.0.1
+2026-07-27 14:14:07,730 | INFO | [be89c703] Total PDF diterima: 15 | mode: keluaran_jurnal
+2026-07-27 14:14:07,731 | INFO | [be89c703] Proses convert dimulai (15 file, mode=keluaran_jurnal)
+2026-07-27 14:14:11,381 | INFO | [be89c703] Proses convert selesai
+2026-07-27 14:14:12,206 | INFO | [be89c703] File siap | Size: 7355 bytes | Nama: hasil_bukpot_jurnal_keluaran_805f2c04.xlsx
+2026-07-27 14:21:39,618 | INFO | Upload request from IP: 127.0.0.1
+2026-07-27 14:21:39,649 | INFO | [7ac069e3] Total PDF diterima: 16 | mode: keluaran_jurnal
+2026-07-27 14:21:39,650 | INFO | [7ac069e3] Proses convert dimulai (16 file, mode=keluaran_jurnal)
+2026-07-27 14:21:43,463 | INFO | [7ac069e3] Proses convert selesai
+2026-07-27 14:21:44,085 | INFO | [7ac069e3] File siap | Size: 7614 bytes | Nama: hasil_bukpot_jurnal_keluaran_0dd00fd6.xlsx
+2026-07-27 14:38:09,800 | INFO | Upload request from IP: 127.0.0.1
+2026-07-27 14:38:09,824 | INFO | [56527e23] Total PDF diterima: 8 | mode: jurnal
+2026-07-27 14:38:09,826 | INFO | [56527e23] Proses convert dimulai (8 file, mode=jurnal)
+2026-07-27 14:38:11,785 | INFO | [56527e23] Proses convert selesai
+2026-07-27 14:38:12,700 | INFO | [56527e23] File siap | Size: 6434 bytes | Nama: hasil_bukpot_jurnal_masukan_db5cce67.xlsx
+2026-07-27 14:39:57,208 | INFO | Upload request from IP: 127.0.0.1
+2026-07-27 14:39:57,232 | INFO | [43671808] Total PDF diterima: 8 | mode: keluaran_jurnal
+2026-07-27 14:39:57,233 | INFO | [43671808] Proses convert dimulai (8 file, mode=keluaran_jurnal)
+2026-07-27 14:39:59,181 | INFO | [43671808] Proses convert selesai
+2026-07-27 14:39:59,677 | INFO | [43671808] File siap | Size: 6654 bytes | Nama: hasil_bukpot_jurnal_keluaran_212b578f.xlsx
+2026-07-27 14:41:16,663 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_3accee98.xlsx
+2026-07-27 14:41:16,663 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_65e765f3.xlsx
+2026-07-27 14:41:16,664 | INFO | [cleanup] Job JSON dihapus: a9f4698c.json
+2026-07-27 14:41:16,664 | INFO | [cleanup] Job JSON dihapus: 3d886764.json
+2026-07-27 14:41:16,665 | INFO | [cleanup] Job JSON dihapus: 492195b9.json
+2026-07-27 14:56:16,765 | INFO | [cleanup] Job JSON dihapus: 200b2a37.json
+2026-07-27 14:56:16,765 | INFO | [cleanup] Job JSON dihapus: 062c115c.json
+2026-07-27 15:11:16,781 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_03e00e8f.xlsx
+2026-07-27 15:26:16,881 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_0dd00fd6.xlsx
+2026-07-27 15:26:16,882 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_805f2c04.xlsx
+2026-07-27 15:26:16,882 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_4bdc5f1b.xlsx
+2026-07-27 15:41:16,986 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_db5cce67.xlsx
+2026-07-27 15:41:16,986 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_212b578f.xlsx
+2026-07-27 16:11:17,062 | INFO | [cleanup] Job JSON dihapus: dbb7154c.json
+2026-07-27 16:11:17,062 | INFO | [cleanup] Job JSON dihapus: 94e73905.json
+2026-07-27 16:41:17,230 | INFO | [cleanup] Job JSON dihapus: 93e0b0e1.json
+2026-07-27 16:41:17,230 | INFO | [cleanup] Job JSON dihapus: 6729cbb2.json
+2026-07-27 17:11:17,342 | INFO | [cleanup] Job JSON dihapus: feb1b38c.json
+2026-07-27 17:26:17,408 | INFO | [cleanup] Job JSON dihapus: d734ab13.json
+2026-07-27 17:26:17,409 | INFO | [cleanup] Job JSON dihapus: be89c703.json
+2026-07-27 17:26:17,410 | INFO | [cleanup] Job JSON dihapus: 7ac069e3.json
+2026-07-27 17:41:17,485 | INFO | [cleanup] Job JSON dihapus: 56527e23.json
+2026-07-27 17:41:17,486 | INFO | [cleanup] Job JSON dihapus: 43671808.json
+2026-07-28 09:58:47,737 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 09:58:47,825 | INFO | [7e82b067] Total PDF diterima: 20 | mode: jurnal
+2026-07-28 09:58:47,826 | INFO | [7e82b067] Proses convert dimulai (20 file, mode=jurnal)
+2026-07-28 09:58:52,979 | INFO | [7e82b067] Proses convert selesai
+2026-07-28 09:58:53,951 | INFO | [7e82b067] File siap | Size: 7622 bytes | Nama: hasil_bukpot_jurnal_masukan_e8274d71.xlsx
+2026-07-28 10:37:20,674 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 10:37:20,698 | INFO | [1c2c1afd] Total PDF diterima: 15 | mode: jurnal
+2026-07-28 10:37:20,699 | INFO | [1c2c1afd] Proses convert dimulai (15 file, mode=jurnal)
+2026-07-28 10:37:24,381 | INFO | [1c2c1afd] Proses convert selesai
+2026-07-28 10:37:24,847 | INFO | [1c2c1afd] File siap | Size: 7195 bytes | Nama: hasil_bukpot_jurnal_masukan_f2840561.xlsx
+2026-07-28 10:41:54,077 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 10:41:54,096 | INFO | [13901f1d] Total PDF diterima: 9 | mode: jurnal
+2026-07-28 10:41:54,097 | INFO | [13901f1d] Proses convert dimulai (9 file, mode=jurnal)
+2026-07-28 10:41:56,365 | INFO | [13901f1d] Proses convert selesai
+2026-07-28 10:41:56,842 | INFO | [13901f1d] File siap | Size: 6468 bytes | Nama: hasil_bukpot_jurnal_masukan_70bc3ed3.xlsx
+2026-07-28 10:44:43,064 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 10:44:43,087 | INFO | [dbb8f7c1] Total PDF diterima: 10 | mode: jurnal
+2026-07-28 10:44:43,088 | INFO | [dbb8f7c1] Proses convert dimulai (10 file, mode=jurnal)
+2026-07-28 10:44:45,543 | INFO | [dbb8f7c1] Proses convert selesai
+2026-07-28 10:44:47,149 | INFO | [dbb8f7c1] File siap | Size: 6642 bytes | Nama: hasil_bukpot_jurnal_masukan_5fa3b4e3.xlsx
+2026-07-28 10:46:14,733 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 10:46:14,752 | INFO | [a2fb3af7] Total PDF diterima: 6 | mode: jurnal
+2026-07-28 10:46:14,753 | INFO | [a2fb3af7] Proses convert dimulai (6 file, mode=jurnal)
+2026-07-28 10:46:16,269 | INFO | [a2fb3af7] Proses convert selesai
+2026-07-28 10:46:17,089 | INFO | [a2fb3af7] File siap | Size: 6190 bytes | Nama: hasil_bukpot_jurnal_masukan_8d153809.xlsx
+2026-07-28 10:58:22,226 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 10:58:22,238 | INFO | [e6de5029] Total PDF diterima: 3 | mode: keluaran_jurnal
+2026-07-28 10:58:22,239 | INFO | [e6de5029] Proses convert dimulai (3 file, mode=keluaran_jurnal)
+2026-07-28 10:58:23,019 | INFO | [e6de5029] Proses convert selesai
+2026-07-28 10:58:24,200 | INFO | [e6de5029] File siap | Size: 5999 bytes | Nama: hasil_bukpot_jurnal_keluaran_39cc713f.xlsx
+2026-07-28 11:11:22,683 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_e8274d71.xlsx
+2026-07-28 11:19:01,918 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 11:19:01,933 | INFO | [b236e20e] Total PDF diterima: 4 | mode: jurnal
+2026-07-28 11:19:01,934 | INFO | [b236e20e] Proses convert dimulai (4 file, mode=jurnal)
+2026-07-28 11:19:02,954 | INFO | [b236e20e] Proses convert selesai
+2026-07-28 11:19:03,476 | INFO | [b236e20e] File siap | Size: 6056 bytes | Nama: hasil_bukpot_jurnal_masukan_4a9fc6fe.xlsx
+2026-07-28 11:20:45,603 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 11:20:45,618 | INFO | [7b25f420] Total PDF diterima: 4 | mode: jurnal
+2026-07-28 11:20:45,620 | INFO | [7b25f420] Proses convert dimulai (4 file, mode=jurnal)
+2026-07-28 11:20:46,649 | INFO | [7b25f420] Proses convert selesai
+2026-07-28 11:20:47,132 | INFO | [7b25f420] File siap | Size: 6037 bytes | Nama: hasil_bukpot_jurnal_masukan_9b7b9821.xlsx
+2026-07-28 11:21:14,838 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 11:21:14,852 | INFO | [ff7e59f7] Total PDF diterima: 4 | mode: jurnal
+2026-07-28 11:21:14,853 | INFO | [ff7e59f7] Proses convert dimulai (4 file, mode=jurnal)
+2026-07-28 11:21:15,867 | INFO | [ff7e59f7] Proses convert selesai
+2026-07-28 11:21:16,394 | INFO | [ff7e59f7] File siap | Size: 6038 bytes | Nama: hasil_bukpot_jurnal_masukan_ea63c94e.xlsx
+2026-07-28 11:22:30,046 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 11:22:30,062 | INFO | [0a63df06] Total PDF diterima: 5 | mode: jurnal
+2026-07-28 11:22:30,063 | INFO | [0a63df06] Proses convert dimulai (5 file, mode=jurnal)
+2026-07-28 11:22:31,361 | INFO | [0a63df06] Proses convert selesai
+2026-07-28 11:22:32,036 | INFO | [0a63df06] File siap | Size: 6133 bytes | Nama: hasil_bukpot_jurnal_masukan_22487d17.xlsx
+2026-07-28 11:23:47,652 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 11:23:47,664 | INFO | [ffbe0a9c] Total PDF diterima: 3 | mode: jurnal
+2026-07-28 11:23:47,665 | INFO | [ffbe0a9c] Proses convert dimulai (3 file, mode=jurnal)
+2026-07-28 11:23:48,463 | INFO | [ffbe0a9c] Proses convert selesai
+2026-07-28 11:23:49,810 | INFO | [ffbe0a9c] File siap | Size: 5910 bytes | Nama: hasil_bukpot_jurnal_masukan_e06c0f7e.xlsx
+2026-07-28 11:25:08,752 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 11:25:08,760 | INFO | [5e4f69cb] Total PDF diterima: 3 | mode: jurnal
+2026-07-28 11:25:08,761 | INFO | [5e4f69cb] Proses convert dimulai (3 file, mode=jurnal)
+2026-07-28 11:25:09,545 | INFO | [5e4f69cb] Proses convert selesai
+2026-07-28 11:25:10,553 | INFO | [5e4f69cb] File siap | Size: 5910 bytes | Nama: hasil_bukpot_jurnal_masukan_03ea885d.xlsx
+2026-07-28 11:31:11,991 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 11:31:12,019 | INFO | [64718476] Total PDF diterima: 22 | mode: jurnal
+2026-07-28 11:31:12,020 | INFO | [64718476] Proses convert dimulai (22 file, mode=jurnal)
+2026-07-28 11:31:17,363 | INFO | [64718476] Proses convert selesai
+2026-07-28 11:31:18,449 | INFO | [64718476] File siap | Size: 7575 bytes | Nama: hasil_bukpot_jurnal_masukan_a3b79a78.xlsx
+2026-07-28 11:31:56,834 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 11:31:56,862 | INFO | [17e0805c] Total PDF diterima: 22 | mode: jurnal
+2026-07-28 11:31:56,862 | INFO | [17e0805c] Proses convert dimulai (22 file, mode=jurnal)
+2026-07-28 11:32:02,255 | INFO | [17e0805c] Proses convert selesai
+2026-07-28 11:32:02,890 | INFO | [17e0805c] File siap | Size: 7554 bytes | Nama: hasil_bukpot_jurnal_masukan_631ef2a5.xlsx
+2026-07-28 11:40:07,028 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 11:40:07,131 | INFO | [5198208a] Total PDF diterima: 54 | mode: jurnal
+2026-07-28 11:40:07,132 | INFO | [5198208a] Proses convert dimulai (54 file, mode=jurnal)
+2026-07-28 11:40:20,304 | INFO | [5198208a] Proses convert selesai
+2026-07-28 11:40:21,282 | INFO | [5198208a] File siap | Size: 10158 bytes | Nama: hasil_bukpot_jurnal_masukan_71cc24d9.xlsx
+2026-07-28 11:41:22,851 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_f2840561.xlsx
+2026-07-28 11:56:22,946 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_5fa3b4e3.xlsx
+2026-07-28 11:56:22,946 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_8d153809.xlsx
+2026-07-28 11:56:22,947 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_70bc3ed3.xlsx
+2026-07-28 11:56:43,719 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 11:56:43,788 | INFO | [f2b984f8] Total PDF diterima: 58 | mode: jurnal
+2026-07-28 11:56:43,789 | INFO | [f2b984f8] Proses convert dimulai (58 file, mode=jurnal)
+2026-07-28 11:56:57,968 | INFO | [f2b984f8] Proses convert selesai
+2026-07-28 11:56:58,378 | INFO | [f2b984f8] File siap | Size: 10464 bytes | Nama: hasil_bukpot_jurnal_masukan_bce8c066.xlsx
+2026-07-28 11:59:03,839 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 11:59:03,874 | INFO | [4a39fa17] Total PDF diterima: 28 | mode: jurnal
+2026-07-28 11:59:03,875 | INFO | [4a39fa17] Proses convert dimulai (28 file, mode=jurnal)
+2026-07-28 11:59:10,683 | INFO | [4a39fa17] Proses convert selesai
+2026-07-28 11:59:11,097 | INFO | [4a39fa17] File siap | Size: 8089 bytes | Nama: hasil_bukpot_jurnal_masukan_369e0828.xlsx
+2026-07-28 12:00:43,867 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 12:00:43,947 | INFO | [0ee3cea9] Total PDF diterima: 67 | mode: jurnal
+2026-07-28 12:00:43,948 | INFO | [0ee3cea9] Proses convert dimulai (67 file, mode=jurnal)
+2026-07-28 12:01:00,450 | INFO | [0ee3cea9] Proses convert selesai
+2026-07-28 12:01:01,223 | INFO | [0ee3cea9] File siap | Size: 11043 bytes | Nama: hasil_bukpot_jurnal_masukan_2f969901.xlsx
+2026-07-28 12:11:23,043 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_39cc713f.xlsx
+2026-07-28 12:26:23,145 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_e06c0f7e.xlsx
+2026-07-28 12:26:23,146 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_ea63c94e.xlsx
+2026-07-28 12:26:23,146 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_03ea885d.xlsx
+2026-07-28 12:26:23,146 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_9b7b9821.xlsx
+2026-07-28 12:26:23,149 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_22487d17.xlsx
+2026-07-28 12:26:23,149 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_4a9fc6fe.xlsx
+2026-07-28 12:41:23,253 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_631ef2a5.xlsx
+2026-07-28 12:41:23,254 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_a3b79a78.xlsx
+2026-07-28 12:41:23,254 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_71cc24d9.xlsx
+2026-07-28 13:11:23,438 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_2f969901.xlsx
+2026-07-28 13:11:23,438 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_369e0828.xlsx
+2026-07-28 13:11:23,439 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_bce8c066.xlsx
+2026-07-28 13:11:23,439 | INFO | [cleanup] Job JSON dihapus: 7e82b067.json
+2026-07-28 13:41:23,594 | INFO | [cleanup] Job JSON dihapus: 1c2c1afd.json
+2026-07-28 13:43:11,134 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 13:43:11,148 | INFO | [f91cea92] Total PDF diterima: 4 | mode: keluaran_jurnal
+2026-07-28 13:43:11,149 | INFO | [f91cea92] Proses convert dimulai (4 file, mode=keluaran_jurnal)
+2026-07-28 13:43:12,162 | INFO | [f91cea92] Proses convert selesai
+2026-07-28 13:43:12,587 | INFO | [f91cea92] File siap | Size: 6073 bytes | Nama: hasil_bukpot_jurnal_keluaran_1fb5c381.xlsx
+2026-07-28 13:45:40,211 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 13:45:40,244 | INFO | [7de5bd50] Total PDF diterima: 12 | mode: keluaran_jurnal
+2026-07-28 13:45:40,245 | INFO | [7de5bd50] Proses convert dimulai (12 file, mode=keluaran_jurnal)
+2026-07-28 13:45:43,205 | INFO | [7de5bd50] Proses convert selesai
+2026-07-28 13:45:43,875 | INFO | [7de5bd50] File siap | Size: 6750 bytes | Nama: hasil_bukpot_jurnal_keluaran_8df076ac.xlsx
+2026-07-28 13:47:42,969 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 13:47:42,993 | INFO | [a6c8514c] Total PDF diterima: 8 | mode: keluaran_jurnal
+2026-07-28 13:47:42,994 | INFO | [a6c8514c] Proses convert dimulai (8 file, mode=keluaran_jurnal)
+2026-07-28 13:47:44,999 | INFO | [a6c8514c] Proses convert selesai
+2026-07-28 13:47:45,555 | INFO | [a6c8514c] File siap | Size: 6439 bytes | Nama: hasil_bukpot_jurnal_keluaran_8bd62061.xlsx
+2026-07-28 13:48:55,132 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 13:48:55,144 | INFO | [70dfc209] Total PDF diterima: 3 | mode: keluaran_jurnal
+2026-07-28 13:48:55,145 | INFO | [70dfc209] Proses convert dimulai (3 file, mode=keluaran_jurnal)
+2026-07-28 13:48:55,913 | INFO | [70dfc209] Proses convert selesai
+2026-07-28 13:48:56,361 | INFO | [70dfc209] File siap | Size: 5971 bytes | Nama: hasil_bukpot_jurnal_keluaran_76315b72.xlsx
+2026-07-28 13:51:03,433 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 13:51:03,455 | INFO | [9919b84b] Total PDF diterima: 7 | mode: keluaran_jurnal
+2026-07-28 13:51:03,456 | INFO | [9919b84b] Proses convert dimulai (7 file, mode=keluaran_jurnal)
+2026-07-28 13:51:05,149 | INFO | [9919b84b] Proses convert selesai
+2026-07-28 13:51:05,740 | INFO | [9919b84b] File siap | Size: 6341 bytes | Nama: hasil_bukpot_jurnal_keluaran_1778a62e.xlsx
+2026-07-28 13:56:23,693 | INFO | [cleanup] Job JSON dihapus: a2fb3af7.json
+2026-07-28 13:56:23,694 | INFO | [cleanup] Job JSON dihapus: dbb8f7c1.json
+2026-07-28 13:56:23,695 | INFO | [cleanup] Job JSON dihapus: 13901f1d.json
+2026-07-28 13:58:27,386 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 13:58:27,405 | INFO | [d4ab33ab] Total PDF diterima: 6 | mode: jurnal
+2026-07-28 13:58:27,406 | INFO | [d4ab33ab] Proses convert dimulai (6 file, mode=jurnal)
+2026-07-28 13:58:28,909 | INFO | [d4ab33ab] Proses convert selesai
+2026-07-28 13:58:29,848 | INFO | [d4ab33ab] File siap | Size: 6127 bytes | Nama: hasil_bukpot_jurnal_masukan_ad44ac2e.xlsx
+2026-07-28 14:00:26,698 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 14:00:26,717 | INFO | [5e515c56] Total PDF diterima: 6 | mode: jurnal
+2026-07-28 14:00:26,718 | INFO | [5e515c56] Proses convert dimulai (6 file, mode=jurnal)
+2026-07-28 14:00:28,177 | INFO | [5e515c56] Proses convert selesai
+2026-07-28 14:00:29,381 | INFO | [5e515c56] File siap | Size: 6210 bytes | Nama: hasil_bukpot_jurnal_masukan_1f002387.xlsx
+2026-07-28 14:01:34,756 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 14:01:34,770 | INFO | [e4585cd8] Total PDF diterima: 4 | mode: jurnal
+2026-07-28 14:01:34,772 | INFO | [e4585cd8] Proses convert dimulai (4 file, mode=jurnal)
+2026-07-28 14:01:35,769 | INFO | [e4585cd8] Proses convert selesai
+2026-07-28 14:01:36,274 | INFO | [e4585cd8] File siap | Size: 5971 bytes | Nama: hasil_bukpot_jurnal_masukan_219f8712.xlsx
+2026-07-28 14:03:35,997 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 14:03:36,023 | INFO | [2cf008ab] Total PDF diterima: 9 | mode: jurnal
+2026-07-28 14:03:36,024 | INFO | [2cf008ab] Proses convert dimulai (9 file, mode=jurnal)
+2026-07-28 14:03:38,261 | INFO | [2cf008ab] Proses convert selesai
+2026-07-28 14:03:38,841 | INFO | [2cf008ab] File siap | Size: 6469 bytes | Nama: hasil_bukpot_jurnal_masukan_70539682.xlsx
+2026-07-28 14:07:16,475 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 14:07:16,488 | INFO | [526cfbc9] Total PDF diterima: 8 | mode: keluaran_jurnal
+2026-07-28 14:07:16,489 | INFO | [526cfbc9] Proses convert dimulai (8 file, mode=keluaran_jurnal)
+2026-07-28 14:07:18,451 | INFO | [526cfbc9] Proses convert selesai
+2026-07-28 14:07:19,045 | INFO | [526cfbc9] File siap | Size: 6534 bytes | Nama: hasil_bukpot_jurnal_keluaran_b25d0e14.xlsx
+2026-07-28 14:11:23,799 | INFO | [cleanup] Job JSON dihapus: e6de5029.json
+2026-07-28 14:26:23,901 | INFO | [cleanup] Job JSON dihapus: 0a63df06.json
+2026-07-28 14:26:23,901 | INFO | [cleanup] Job JSON dihapus: 5e4f69cb.json
+2026-07-28 14:26:23,902 | INFO | [cleanup] Job JSON dihapus: ff7e59f7.json
+2026-07-28 14:26:23,902 | INFO | [cleanup] Job JSON dihapus: ffbe0a9c.json
+2026-07-28 14:26:23,903 | INFO | [cleanup] Job JSON dihapus: b236e20e.json
+2026-07-28 14:26:23,904 | INFO | [cleanup] Job JSON dihapus: 7b25f420.json
+2026-07-28 14:41:23,995 | INFO | [cleanup] Job JSON dihapus: 17e0805c.json
+2026-07-28 14:41:23,995 | INFO | [cleanup] Job JSON dihapus: 5198208a.json
+2026-07-28 14:41:23,996 | INFO | [cleanup] Job JSON dihapus: 64718476.json
+2026-07-28 14:44:33,021 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 14:44:33,056 | INFO | [cf6771f2] Total PDF diterima: 12 | mode: jurnal
+2026-07-28 14:44:33,057 | INFO | [cf6771f2] Proses convert dimulai (12 file, mode=jurnal)
+2026-07-28 14:44:35,974 | INFO | [cf6771f2] Proses convert selesai
+2026-07-28 14:44:37,320 | INFO | [cf6771f2] File siap | Size: 7055 bytes | Nama: hasil_bukpot_jurnal_masukan_d12cb2ef.xlsx
+2026-07-28 14:48:07,802 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 14:48:07,834 | INFO | [7e386be7] Total PDF diterima: 11 | mode: jurnal
+2026-07-28 14:48:07,836 | INFO | [7e386be7] Proses convert dimulai (11 file, mode=jurnal)
+2026-07-28 14:48:10,469 | INFO | [7e386be7] Proses convert selesai
+2026-07-28 14:48:11,185 | INFO | [7e386be7] File siap | Size: 6872 bytes | Nama: hasil_bukpot_jurnal_masukan_2d1b07b1.xlsx
+2026-07-28 14:56:24,043 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_1778a62e.xlsx
+2026-07-28 14:56:24,044 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_76315b72.xlsx
+2026-07-28 14:56:24,044 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_1fb5c381.xlsx
+2026-07-28 14:56:24,045 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_8df076ac.xlsx
+2026-07-28 14:56:24,046 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_8bd62061.xlsx
+2026-07-28 14:57:37,470 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 14:57:37,494 | INFO | [e479a554] Total PDF diterima: 8 | mode: jurnal
+2026-07-28 14:57:37,495 | INFO | [e479a554] Proses convert dimulai (8 file, mode=jurnal)
+2026-07-28 14:57:39,459 | INFO | [e479a554] Proses convert selesai
+2026-07-28 14:57:39,953 | INFO | [e479a554] File siap | Size: 6573 bytes | Nama: hasil_bukpot_jurnal_masukan_b40e9527.xlsx
+2026-07-28 15:00:44,711 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 15:00:44,735 | INFO | [fc4e9de2] Total PDF diterima: 19 | mode: jurnal
+2026-07-28 15:00:44,736 | INFO | [fc4e9de2] Proses convert dimulai (19 file, mode=jurnal)
+2026-07-28 15:00:49,408 | INFO | [fc4e9de2] Proses convert selesai
+2026-07-28 15:00:50,191 | INFO | [fc4e9de2] File siap | Size: 7670 bytes | Nama: hasil_bukpot_jurnal_masukan_055d577b.xlsx
+2026-07-28 15:03:25,103 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 15:03:25,135 | INFO | [2d44deac] Total PDF diterima: 11 | mode: jurnal
+2026-07-28 15:03:25,136 | INFO | [2d44deac] Proses convert dimulai (11 file, mode=jurnal)
+2026-07-28 15:03:27,852 | INFO | [2d44deac] Proses convert selesai
+2026-07-28 15:03:28,556 | INFO | [2d44deac] File siap | Size: 6900 bytes | Nama: hasil_bukpot_jurnal_masukan_d86b1397.xlsx
+2026-07-28 15:11:24,109 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_70539682.xlsx
+2026-07-28 15:11:24,110 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_b25d0e14.xlsx
+2026-07-28 15:11:24,110 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_219f8712.xlsx
+2026-07-28 15:11:24,110 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_ad44ac2e.xlsx
+2026-07-28 15:11:24,111 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_1f002387.xlsx
+2026-07-28 15:11:24,113 | INFO | [cleanup] Job JSON dihapus: 0ee3cea9.json
+2026-07-28 15:11:24,113 | INFO | [cleanup] Job JSON dihapus: f2b984f8.json
+2026-07-28 15:11:24,114 | INFO | [cleanup] Job JSON dihapus: 4a39fa17.json
+2026-07-28 15:56:24,309 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_2d1b07b1.xlsx
+2026-07-28 15:56:24,309 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_d12cb2ef.xlsx
+2026-07-28 16:11:24,409 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_d86b1397.xlsx
+2026-07-28 16:11:24,410 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_055d577b.xlsx
+2026-07-28 16:11:24,410 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_b40e9527.xlsx
+2026-07-28 16:56:24,667 | INFO | [cleanup] Job JSON dihapus: 7de5bd50.json
+2026-07-28 16:56:24,668 | INFO | [cleanup] Job JSON dihapus: 9919b84b.json
+2026-07-28 16:56:24,669 | INFO | [cleanup] Job JSON dihapus: f91cea92.json
+2026-07-28 16:56:24,670 | INFO | [cleanup] Job JSON dihapus: a6c8514c.json
+2026-07-28 16:56:24,670 | INFO | [cleanup] Job JSON dihapus: 70dfc209.json
+2026-07-28 17:11:24,725 | INFO | [cleanup] Job JSON dihapus: d4ab33ab.json
+2026-07-28 17:11:24,726 | INFO | [cleanup] Job JSON dihapus: 526cfbc9.json
+2026-07-28 17:11:24,726 | INFO | [cleanup] Job JSON dihapus: 5e515c56.json
+2026-07-28 17:11:24,727 | INFO | [cleanup] Job JSON dihapus: 2cf008ab.json
+2026-07-28 17:11:24,727 | INFO | [cleanup] Job JSON dihapus: e4585cd8.json
+2026-07-28 17:56:24,915 | INFO | [cleanup] Job JSON dihapus: 7e386be7.json
+2026-07-28 17:56:24,915 | INFO | [cleanup] Job JSON dihapus: cf6771f2.json
+2026-07-28 18:11:25,016 | INFO | [cleanup] Job JSON dihapus: e479a554.json
+2026-07-28 18:11:25,017 | INFO | [cleanup] Job JSON dihapus: 2d44deac.json
+2026-07-28 18:11:25,017 | INFO | [cleanup] Job JSON dihapus: fc4e9de2.json
+2026-08-10 13:16:01,084 | INFO | Upload request from IP: 127.0.0.1
+2026-08-10 13:16:02,941 | INFO | [4306172e] Total PDF diterima: 10 | mode: keluaran_jurnal
+2026-08-10 13:16:03,114 | INFO | [4306172e] Proses convert dimulai (10 file, mode=keluaran_jurnal)
+2026-08-10 13:30:49,966 | INFO | [cleanup] Folder upload dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmsh8v5850000tyltfavpe45l/upload/4306172e
+2026-08-10 15:30:50,766 | INFO | [cleanup] Job JSON dihapus: 4306172e.json
+2026-08-19 11:09:39,042 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 11:09:41,629 | INFO | [8e885827] Total PDF diterima: 36 | mode: jurnal
+2026-08-19 11:09:41,829 | INFO | [8e885827] Proses convert dimulai (36 file, mode=jurnal)
+2026-08-19 11:10:13,994 | INFO | [8e885827] Proses convert selesai
+2026-08-19 11:10:15,090 | INFO | [8e885827] File siap | Size: 9287 bytes | Nama: hasil_bukpot_jurnal_masukan_aff59228.xlsx
+2026-08-19 11:15:37,613 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 11:15:37,625 | INFO | [b7c14d9e] Total PDF diterima: 3 | mode: jurnal
+2026-08-19 11:15:37,626 | INFO | [b7c14d9e] Proses convert dimulai (3 file, mode=jurnal)
+2026-08-19 11:15:38,379 | INFO | [b7c14d9e] Proses convert selesai
+2026-08-19 11:15:39,072 | INFO | [b7c14d9e] File siap | Size: 5962 bytes | Nama: hasil_bukpot_jurnal_masukan_49c9a144.xlsx
+2026-08-19 12:01:38,939 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 12:01:38,959 | INFO | [0c4695e3] Total PDF diterima: 12 | mode: keluaran_jurnal
+2026-08-19 12:01:38,960 | INFO | [0c4695e3] Proses convert dimulai (12 file, mode=keluaran_jurnal)
+2026-08-19 12:01:41,798 | INFO | [0c4695e3] Proses convert selesai
+2026-08-19 12:01:42,826 | INFO | [0c4695e3] File siap | Size: 6962 bytes | Nama: hasil_bukpot_jurnal_keluaran_72ba3d5b.xlsx
+2026-08-19 12:05:39,453 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 12:05:39,467 | INFO | [7976313d] Total PDF diterima: 4 | mode: keluaran_jurnal
+2026-08-19 12:05:39,468 | INFO | [7976313d] Proses convert dimulai (4 file, mode=keluaran_jurnal)
+2026-08-19 12:05:40,441 | INFO | [7976313d] Proses convert selesai
+2026-08-19 12:05:41,489 | INFO | [7976313d] File siap | Size: 6191 bytes | Nama: hasil_bukpot_jurnal_keluaran_2ac66462.xlsx
+2026-08-19 12:18:51,897 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_aff59228.xlsx
+2026-08-19 12:18:51,898 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_49c9a144.xlsx
+2026-08-19 13:03:52,153 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_72ba3d5b.xlsx
+2026-08-19 13:28:02,970 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_2ac66462.xlsx
+2026-08-19 13:58:14,075 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 13:58:14,082 | INFO | [47811af7] Total PDF diterima: 1 | mode: keluaran_jurnal
+2026-08-19 13:58:14,084 | INFO | [47811af7] Proses convert dimulai (1 file, mode=keluaran_jurnal)
+2026-08-19 13:58:14,632 | INFO | [47811af7] Proses convert selesai
+2026-08-19 13:58:15,478 | INFO | [47811af7] File siap | Size: 5731 bytes | Nama: hasil_bukpot_jurnal_keluaran_c6d5e3ad.xlsx
+2026-08-19 14:28:03,370 | INFO | [cleanup] Job JSON dihapus: b7c14d9e.json
+2026-08-19 14:28:03,371 | INFO | [cleanup] Job JSON dihapus: 8e885827.json
+2026-08-19 15:13:03,630 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_c6d5e3ad.xlsx
+2026-08-19 15:13:03,631 | INFO | [cleanup] Job JSON dihapus: 0c4695e3.json
+2026-08-19 15:28:03,731 | INFO | [cleanup] Job JSON dihapus: 7976313d.json
+2026-08-19 17:13:04,307 | INFO | [cleanup] Job JSON dihapus: 47811af7.json
+2026-08-19 21:42:08,360 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 21:42:08,408 | INFO | [6a9e875c] Total PDF diterima: 1 | mode: jurnal
+2026-08-19 21:42:08,410 | INFO | [6a9e875c] Proses convert dimulai (1 file, mode=jurnal)
+2026-08-19 21:42:08,961 | INFO | [6a9e875c] Proses convert selesai
+2026-08-19 21:42:10,502 | INFO | [6a9e875c] File siap | Size: 5597 bytes | Nama: hasil_bukpot_jurnal_masukan_e1f4b6ff.xlsx
+2026-08-19 21:47:42,394 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 21:47:42,411 | INFO | [cbcef2f1] Total PDF diterima: 5 | mode: jurnal
+2026-08-19 21:47:42,412 | INFO | [cbcef2f1] Proses convert dimulai (5 file, mode=jurnal)
+2026-08-19 21:47:43,669 | INFO | [cbcef2f1] Proses convert selesai
+2026-08-19 21:47:44,411 | INFO | [cbcef2f1] File siap | Size: 6174 bytes | Nama: hasil_bukpot_jurnal_masukan_b4178491.xlsx
+2026-08-19 21:55:01,837 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 21:55:01,844 | INFO | [9841101c] Total PDF diterima: 4 | mode: jurnal
+2026-08-19 21:55:01,844 | INFO | [9841101c] Proses convert dimulai (4 file, mode=jurnal)
+2026-08-19 21:55:02,895 | INFO | [9841101c] Proses convert selesai
+2026-08-19 21:55:03,946 | INFO | [9841101c] File siap | Size: 6098 bytes | Nama: hasil_bukpot_jurnal_masukan_5fed8b6e.xlsx
+2026-08-19 22:05:46,034 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 22:05:46,041 | INFO | [46c7c1f3] Total PDF diterima: 1 | mode: jurnal
+2026-08-19 22:05:46,042 | INFO | [46c7c1f3] Proses convert dimulai (1 file, mode=jurnal)
+2026-08-19 22:05:46,302 | INFO | [46c7c1f3] Proses convert selesai
+2026-08-19 22:05:47,201 | INFO | [46c7c1f3] File siap | Size: 5589 bytes | Nama: hasil_bukpot_jurnal_masukan_9c1f650c.xlsx
+2026-08-19 22:19:39,898 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 22:19:39,960 | INFO | [069644ba] Total PDF diterima: 53 | mode: jurnal
+2026-08-19 22:19:39,961 | INFO | [069644ba] Proses convert dimulai (53 file, mode=jurnal)
+2026-08-19 22:19:52,898 | INFO | [069644ba] Proses convert selesai
+2026-08-19 22:19:53,329 | INFO | [069644ba] File siap | Size: 10074 bytes | Nama: hasil_bukpot_jurnal_masukan_b327c563.xlsx
+2026-08-19 22:25:00,617 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 22:25:00,638 | INFO | [cbf0add9] Total PDF diterima: 12 | mode: keluaran_jurnal
+2026-08-19 22:25:00,639 | INFO | [cbf0add9] Proses convert dimulai (12 file, mode=keluaran_jurnal)
+2026-08-19 22:25:03,653 | INFO | [cbf0add9] Proses convert selesai
+2026-08-19 22:25:04,629 | INFO | [cbf0add9] File siap | Size: 6914 bytes | Nama: hasil_bukpot_jurnal_keluaran_8056694a.xlsx
+2026-08-19 22:28:14,262 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 22:28:14,271 | INFO | [7153bf94] Total PDF diterima: 2 | mode: jurnal
+2026-08-19 22:28:14,272 | INFO | [7153bf94] Proses convert dimulai (2 file, mode=jurnal)
+2026-08-19 22:28:14,766 | INFO | [7153bf94] Proses convert selesai
+2026-08-19 22:28:16,019 | INFO | [7153bf94] File siap | Size: 5738 bytes | Nama: hasil_bukpot_jurnal_masukan_73421fdb.xlsx
+2026-08-19 22:31:30,401 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 22:31:30,407 | INFO | [eca0d8c5] Total PDF diterima: 2 | mode: keluaran_jurnal
+2026-08-19 22:31:30,408 | INFO | [eca0d8c5] Proses convert dimulai (2 file, mode=keluaran_jurnal)
+2026-08-19 22:31:30,951 | INFO | [eca0d8c5] Proses convert selesai
+2026-08-19 22:31:31,819 | INFO | [eca0d8c5] File siap | Size: 5861 bytes | Nama: hasil_bukpot_jurnal_keluaran_302824ec.xlsx
+2026-08-19 22:47:01,711 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 22:47:01,736 | INFO | [47191f9d] Total PDF diterima: 15 | mode: jurnal
+2026-08-19 22:47:01,737 | INFO | [47191f9d] Proses convert dimulai (15 file, mode=jurnal)
+2026-08-19 22:47:05,444 | INFO | [47191f9d] Proses convert selesai
+2026-08-19 22:47:06,413 | INFO | [47191f9d] File siap | Size: 7261 bytes | Nama: hasil_bukpot_jurnal_masukan_5ca2bc7d.xlsx
+2026-08-19 22:51:43,825 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 22:51:43,831 | INFO | [cc907df0] Total PDF diterima: 1 | mode: jurnal
+2026-08-19 22:51:43,832 | INFO | [cc907df0] Proses convert dimulai (1 file, mode=jurnal)
+2026-08-19 22:51:44,096 | INFO | [cc907df0] Proses convert selesai
+2026-08-19 22:51:45,100 | INFO | [cc907df0] File siap | Size: 5649 bytes | Nama: hasil_bukpot_jurnal_masukan_89b838ad.xlsx
+2026-08-19 22:52:04,358 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_b4178491.xlsx
+2026-08-19 22:52:04,358 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_e1f4b6ff.xlsx
+2026-08-19 23:00:59,976 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 23:01:00,034 | INFO | [9d4fbe75] Total PDF diterima: 25 | mode: jurnal
+2026-08-19 23:01:00,035 | INFO | [9d4fbe75] Proses convert dimulai (25 file, mode=jurnal)
+2026-08-19 23:01:06,020 | INFO | [9d4fbe75] Proses convert selesai
+2026-08-19 23:01:06,841 | INFO | [9d4fbe75] File siap | Size: 8352 bytes | Nama: hasil_bukpot_jurnal_masukan_90a936ae.xlsx
+2026-08-19 23:07:04,437 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_5fed8b6e.xlsx
+2026-08-19 23:07:04,438 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_9c1f650c.xlsx
+2026-08-19 23:09:12,887 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 23:09:12,952 | INFO | [6e78ca9d] Total PDF diterima: 29 | mode: jurnal
+2026-08-19 23:09:12,953 | INFO | [6e78ca9d] Proses convert dimulai (29 file, mode=jurnal)
+2026-08-19 23:09:19,999 | INFO | [6e78ca9d] Proses convert selesai
+2026-08-19 23:09:20,817 | INFO | [6e78ca9d] File siap | Size: 8388 bytes | Nama: hasil_bukpot_jurnal_masukan_bc1d43d7.xlsx
+2026-08-19 23:22:04,527 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_b327c563.xlsx
+2026-08-19 23:26:03,593 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 23:26:03,717 | INFO | [aeb51e94] Total PDF diterima: 76 | mode: jurnal
+2026-08-19 23:26:03,718 | INFO | [aeb51e94] Proses convert dimulai (76 file, mode=jurnal)
+2026-08-19 23:26:22,409 | INFO | [aeb51e94] Proses convert selesai
+2026-08-19 23:26:23,755 | INFO | [aeb51e94] File siap | Size: 13307 bytes | Nama: hasil_bukpot_jurnal_masukan_74c60aa2.xlsx
+2026-08-19 23:30:59,035 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 23:30:59,049 | INFO | [3ee28cf5] Total PDF diterima: 4 | mode: keluaran_jurnal
+2026-08-19 23:30:59,050 | INFO | [3ee28cf5] Proses convert dimulai (4 file, mode=keluaran_jurnal)
+2026-08-19 23:31:00,061 | INFO | [3ee28cf5] Proses convert selesai
+2026-08-19 23:31:00,936 | INFO | [3ee28cf5] File siap | Size: 6084 bytes | Nama: hasil_bukpot_jurnal_keluaran_eec286c8.xlsx
+2026-08-19 23:36:26,108 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 23:36:26,117 | INFO | [ea46ac00] Total PDF diterima: 2 | mode: jurnal
+2026-08-19 23:36:26,118 | INFO | [ea46ac00] Proses convert dimulai (2 file, mode=jurnal)
+2026-08-19 23:36:26,612 | INFO | [ea46ac00] Proses convert selesai
+2026-08-19 23:36:27,544 | INFO | [ea46ac00] File siap | Size: 5789 bytes | Nama: hasil_bukpot_jurnal_masukan_fe76f2e8.xlsx
+2026-08-19 23:37:04,582 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_302824ec.xlsx
+2026-08-19 23:37:04,583 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_73421fdb.xlsx
+2026-08-19 23:37:04,583 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_8056694a.xlsx
+2026-08-19 23:40:36,781 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 23:40:36,790 | INFO | [a0ea634e] Total PDF diterima: 2 | mode: jurnal
+2026-08-19 23:40:36,791 | INFO | [a0ea634e] Proses convert dimulai (2 file, mode=jurnal)
+2026-08-19 23:40:37,334 | INFO | [a0ea634e] Proses convert selesai
+2026-08-19 23:40:37,863 | INFO | [a0ea634e] File siap | Size: 5788 bytes | Nama: hasil_bukpot_jurnal_masukan_ef502686.xlsx
+2026-08-19 23:42:25,694 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 23:42:25,699 | INFO | [90a22b52] Total PDF diterima: 2 | mode: jurnal
+2026-08-19 23:42:25,700 | INFO | [90a22b52] Proses convert dimulai (2 file, mode=jurnal)
+2026-08-19 23:42:26,196 | INFO | [90a22b52] Proses convert selesai
+2026-08-19 23:42:27,021 | INFO | [90a22b52] File siap | Size: 5842 bytes | Nama: hasil_bukpot_jurnal_masukan_88e3a3d4.xlsx
+2026-08-19 23:44:06,945 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 23:44:06,950 | INFO | [f7f9ae8d] Total PDF diterima: 1 | mode: jurnal
+2026-08-19 23:44:06,950 | INFO | [f7f9ae8d] Proses convert dimulai (1 file, mode=jurnal)
+2026-08-19 23:44:07,261 | INFO | [f7f9ae8d] Proses convert selesai
+2026-08-19 23:44:08,378 | INFO | [f7f9ae8d] File siap | Size: 5653 bytes | Nama: hasil_bukpot_jurnal_masukan_83adcf7b.xlsx
+2026-08-19 23:46:14,585 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 23:46:14,594 | INFO | [cdeaa50f] Total PDF diterima: 2 | mode: keluaran_jurnal
+2026-08-19 23:46:14,595 | INFO | [cdeaa50f] Proses convert dimulai (2 file, mode=keluaran_jurnal)
+2026-08-19 23:46:15,095 | INFO | [cdeaa50f] Proses convert selesai
+2026-08-19 23:46:16,606 | INFO | [cdeaa50f] File siap | Size: 5958 bytes | Nama: hasil_bukpot_jurnal_keluaran_c4096105.xlsx
+2026-08-19 23:47:38,959 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 23:47:38,965 | INFO | [85318530] Total PDF diterima: 2 | mode: keluaran_jurnal
+2026-08-19 23:47:38,966 | INFO | [85318530] Proses convert dimulai (2 file, mode=keluaran_jurnal)
+2026-08-19 23:47:39,508 | INFO | [85318530] Proses convert selesai
+2026-08-19 23:47:40,231 | INFO | [85318530] File siap | Size: 5991 bytes | Nama: hasil_bukpot_jurnal_keluaran_9fb66246.xlsx
+2026-08-19 23:48:39,047 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 23:48:39,059 | INFO | [853af54d] Total PDF diterima: 3 | mode: keluaran_jurnal
+2026-08-19 23:48:39,060 | INFO | [853af54d] Proses convert dimulai (3 file, mode=keluaran_jurnal)
+2026-08-19 23:48:39,790 | INFO | [853af54d] Proses convert selesai
+2026-08-19 23:48:40,774 | INFO | [853af54d] File siap | Size: 6125 bytes | Nama: hasil_bukpot_jurnal_keluaran_3af1ab3e.xlsx
+2026-08-19 23:49:24,749 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 23:49:24,755 | INFO | [695bd935] Total PDF diterima: 1 | mode: keluaran_jurnal
+2026-08-19 23:49:24,756 | INFO | [695bd935] Proses convert dimulai (1 file, mode=keluaran_jurnal)
+2026-08-19 23:49:25,062 | INFO | [695bd935] Proses convert selesai
+2026-08-19 23:49:26,031 | INFO | [695bd935] File siap | Size: 5700 bytes | Nama: hasil_bukpot_jurnal_keluaran_7060bf51.xlsx
+2026-08-19 23:50:11,828 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 23:50:11,835 | INFO | [490bf0fe] Total PDF diterima: 1 | mode: keluaran_jurnal
+2026-08-19 23:50:11,836 | INFO | [490bf0fe] Proses convert dimulai (1 file, mode=keluaran_jurnal)
+2026-08-19 23:50:12,105 | INFO | [490bf0fe] Proses convert selesai
+2026-08-19 23:50:13,098 | INFO | [490bf0fe] File siap | Size: 5792 bytes | Nama: hasil_bukpot_jurnal_keluaran_878077cc.xlsx
+2026-08-19 23:50:50,953 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 23:50:50,959 | INFO | [1d0d86ea] Total PDF diterima: 1 | mode: keluaran_jurnal
+2026-08-19 23:50:50,960 | INFO | [1d0d86ea] Proses convert dimulai (1 file, mode=keluaran_jurnal)
+2026-08-19 23:50:51,227 | INFO | [1d0d86ea] Proses convert selesai
+2026-08-19 23:50:51,693 | INFO | [1d0d86ea] File siap | Size: 5792 bytes | Nama: hasil_bukpot_jurnal_keluaran_9018cb37.xlsx
+2026-08-19 23:52:04,668 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_89b838ad.xlsx
+2026-08-19 23:52:04,668 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_5ca2bc7d.xlsx
+2026-08-19 23:54:44,287 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 23:54:44,299 | INFO | [97e16bb8] Total PDF diterima: 3 | mode: jurnal
+2026-08-19 23:54:44,300 | INFO | [97e16bb8] Proses convert dimulai (3 file, mode=jurnal)
+2026-08-19 23:54:45,078 | INFO | [97e16bb8] Proses convert selesai
+2026-08-19 23:54:46,269 | INFO | [97e16bb8] File siap | Size: 5884 bytes | Nama: hasil_bukpot_jurnal_masukan_9ca4518f.xlsx
+2026-08-19 23:56:32,312 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 23:56:32,324 | INFO | [c96a291d] Total PDF diterima: 3 | mode: jurnal
+2026-08-19 23:56:32,325 | INFO | [c96a291d] Proses convert dimulai (3 file, mode=jurnal)
+2026-08-19 23:56:33,105 | INFO | [c96a291d] Proses convert selesai
+2026-08-19 23:56:33,903 | INFO | [c96a291d] File siap | Size: 5981 bytes | Nama: hasil_bukpot_jurnal_masukan_663ab054.xlsx
+2026-08-19 23:57:28,402 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 23:57:28,428 | INFO | [a22fc897] Total PDF diterima: 9 | mode: jurnal
+2026-08-19 23:57:28,429 | INFO | [a22fc897] Proses convert dimulai (9 file, mode=jurnal)
+2026-08-19 23:57:30,691 | INFO | [a22fc897] Proses convert selesai
+2026-08-19 23:57:31,586 | INFO | [a22fc897] File siap | Size: 6689 bytes | Nama: hasil_bukpot_jurnal_masukan_db7bb12b.xlsx
+2026-08-19 23:58:25,768 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 23:58:25,785 | INFO | [51063b72] Total PDF diterima: 5 | mode: jurnal
+2026-08-19 23:58:25,786 | INFO | [51063b72] Proses convert dimulai (5 file, mode=jurnal)
+2026-08-19 23:58:27,080 | INFO | [51063b72] Proses convert selesai
+2026-08-19 23:58:28,728 | INFO | [51063b72] File siap | Size: 6179 bytes | Nama: hasil_bukpot_jurnal_masukan_430ce0ca.xlsx
+2026-08-19 23:59:48,311 | INFO | Upload request from IP: 127.0.0.1
+2026-08-19 23:59:48,326 | INFO | [470e561b] Total PDF diterima: 4 | mode: jurnal
+2026-08-19 23:59:48,327 | INFO | [470e561b] Proses convert dimulai (4 file, mode=jurnal)
+2026-08-19 23:59:49,339 | INFO | [470e561b] Proses convert selesai
+2026-08-19 23:59:50,464 | INFO | [470e561b] File siap | Size: 6098 bytes | Nama: hasil_bukpot_jurnal_masukan_a3c9ff2f.xlsx
+2026-08-20 00:00:47,902 | INFO | Upload request from IP: 127.0.0.1
+2026-08-20 00:00:47,925 | INFO | [82735929] Total PDF diterima: 7 | mode: jurnal
+2026-08-20 00:00:47,926 | INFO | [82735929] Proses convert dimulai (7 file, mode=jurnal)
+2026-08-20 00:00:49,647 | INFO | [82735929] Proses convert selesai
+2026-08-20 00:00:50,931 | INFO | [82735929] File siap | Size: 6360 bytes | Nama: hasil_bukpot_jurnal_masukan_1ac903f5.xlsx
+2026-08-20 00:07:04,756 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_90a936ae.xlsx
+2026-08-20 00:22:04,764 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_bc1d43d7.xlsx
+2026-08-20 00:37:04,800 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_74c60aa2.xlsx
+2026-08-20 00:37:04,801 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_fe76f2e8.xlsx
+2026-08-20 00:37:04,801 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_eec286c8.xlsx
+2026-08-20 00:52:04,887 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_88e3a3d4.xlsx
+2026-08-20 00:52:04,888 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_9018cb37.xlsx
+2026-08-20 00:52:04,888 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_3af1ab3e.xlsx
+2026-08-20 00:52:04,888 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_9fb66246.xlsx
+2026-08-20 00:52:04,889 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_878077cc.xlsx
+2026-08-20 00:52:04,890 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_7060bf51.xlsx
+2026-08-20 00:52:04,890 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_c4096105.xlsx
+2026-08-20 00:52:04,890 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_ef502686.xlsx
+2026-08-20 00:52:04,891 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_83adcf7b.xlsx
+2026-08-20 00:52:04,896 | INFO | [cleanup] Job JSON dihapus: 6a9e875c.json
+2026-08-20 00:52:04,896 | INFO | [cleanup] Job JSON dihapus: cbcef2f1.json
+2026-08-20 01:07:04,962 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_db7bb12b.xlsx
+2026-08-20 01:07:04,962 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_1ac903f5.xlsx
+2026-08-20 01:07:04,963 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_663ab054.xlsx
+2026-08-20 01:07:04,963 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_430ce0ca.xlsx
+2026-08-20 01:07:04,964 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_a3c9ff2f.xlsx
+2026-08-20 01:07:04,964 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_9ca4518f.xlsx
+2026-08-20 01:07:04,966 | INFO | [cleanup] Job JSON dihapus: 46c7c1f3.json
+2026-08-20 01:07:04,967 | INFO | [cleanup] Job JSON dihapus: 9841101c.json
+2026-08-20 01:22:05,045 | INFO | [cleanup] Job JSON dihapus: 069644ba.json
+2026-08-20 01:37:05,112 | INFO | [cleanup] Job JSON dihapus: cbf0add9.json
+2026-08-20 01:37:05,113 | INFO | [cleanup] Job JSON dihapus: eca0d8c5.json
+2026-08-20 01:37:05,114 | INFO | [cleanup] Job JSON dihapus: 7153bf94.json
+2026-08-20 01:52:05,182 | INFO | [cleanup] Job JSON dihapus: cc907df0.json
+2026-08-20 01:52:05,185 | INFO | [cleanup] Job JSON dihapus: 47191f9d.json
+2026-08-20 02:07:05,223 | INFO | [cleanup] Job JSON dihapus: 9d4fbe75.json
+2026-08-20 02:22:05,303 | INFO | [cleanup] Job JSON dihapus: 6e78ca9d.json
+2026-08-20 02:37:05,398 | INFO | [cleanup] Job JSON dihapus: aeb51e94.json
+2026-08-20 02:37:05,399 | INFO | [cleanup] Job JSON dihapus: 3ee28cf5.json
+2026-08-20 02:37:05,399 | INFO | [cleanup] Job JSON dihapus: ea46ac00.json
+2026-08-20 02:52:05,463 | INFO | [cleanup] Job JSON dihapus: f7f9ae8d.json
+2026-08-20 02:52:05,464 | INFO | [cleanup] Job JSON dihapus: 490bf0fe.json
+2026-08-20 02:52:05,464 | INFO | [cleanup] Job JSON dihapus: 85318530.json
+2026-08-20 02:52:05,465 | INFO | [cleanup] Job JSON dihapus: 695bd935.json
+2026-08-20 02:52:05,466 | INFO | [cleanup] Job JSON dihapus: 90a22b52.json
+2026-08-20 02:52:05,466 | INFO | [cleanup] Job JSON dihapus: a0ea634e.json
+2026-08-20 02:52:05,466 | INFO | [cleanup] Job JSON dihapus: 853af54d.json
+2026-08-20 02:52:05,467 | INFO | [cleanup] Job JSON dihapus: cdeaa50f.json
+2026-08-20 02:52:05,467 | INFO | [cleanup] Job JSON dihapus: 1d0d86ea.json
+2026-08-20 03:07:05,550 | INFO | [cleanup] Job JSON dihapus: 470e561b.json
+2026-08-20 03:07:05,551 | INFO | [cleanup] Job JSON dihapus: c96a291d.json
+2026-08-20 03:07:05,551 | INFO | [cleanup] Job JSON dihapus: 97e16bb8.json
+2026-08-20 03:07:05,551 | INFO | [cleanup] Job JSON dihapus: 82735929.json
+2026-08-20 03:07:05,552 | INFO | [cleanup] Job JSON dihapus: 51063b72.json
+2026-08-20 03:07:05,553 | INFO | [cleanup] Job JSON dihapus: a22fc897.json
+2026-08-20 08:34:57,010 | INFO | Upload request from IP: 127.0.0.1
+2026-08-20 08:34:57,055 | INFO | [e4ef3021] Total PDF diterima: 1 | mode: jurnal
+2026-08-20 08:34:57,057 | INFO | [e4ef3021] Proses convert dimulai (1 file, mode=jurnal)
+2026-08-20 08:34:57,454 | INFO | [e4ef3021] Proses convert selesai
+2026-08-20 08:34:57,865 | INFO | [e4ef3021] File siap | Size: 5612 bytes | Nama: hasil_bukpot_jurnal_masukan_cd7beafb.xlsx
+2026-08-20 08:41:23,749 | INFO | Upload request from IP: 127.0.0.1
+2026-08-20 08:41:23,768 | INFO | [8713cefd] Total PDF diterima: 7 | mode: jurnal
+2026-08-20 08:41:23,769 | INFO | [8713cefd] Proses convert dimulai (7 file, mode=jurnal)
+2026-08-20 08:41:25,546 | INFO | [8713cefd] Proses convert selesai
+2026-08-20 08:41:26,226 | INFO | [8713cefd] File siap | Size: 6555 bytes | Nama: hasil_bukpot_jurnal_masukan_c5326821.xlsx
+2026-08-20 08:44:48,948 | INFO | Upload request from IP: 127.0.0.1
+2026-08-20 08:44:48,960 | INFO | [46e03d56] Total PDF diterima: 3 | mode: jurnal
+2026-08-20 08:44:48,962 | INFO | [46e03d56] Proses convert dimulai (3 file, mode=jurnal)
+2026-08-20 08:44:49,691 | INFO | [46e03d56] Proses convert selesai
+2026-08-20 08:44:50,518 | INFO | [46e03d56] File siap | Size: 5824 bytes | Nama: hasil_bukpot_jurnal_masukan_87985b01.xlsx
+2026-08-20 08:49:04,536 | INFO | Upload request from IP: 127.0.0.1
+2026-08-20 08:49:04,545 | INFO | [116b6674] Total PDF diterima: 5 | mode: jurnal
+2026-08-20 08:49:04,545 | INFO | [116b6674] Proses convert dimulai (5 file, mode=jurnal)
+2026-08-20 08:49:05,853 | INFO | [116b6674] Proses convert selesai
+2026-08-20 08:49:06,711 | INFO | [116b6674] File siap | Size: 6152 bytes | Nama: hasil_bukpot_jurnal_masukan_92a15288.xlsx
+2026-08-20 08:55:41,294 | INFO | Upload request from IP: 127.0.0.1
+2026-08-20 08:55:41,298 | INFO | [05d59dd4] Total PDF diterima: 1 | mode: jurnal
+2026-08-20 08:55:41,299 | INFO | [05d59dd4] Proses convert dimulai (1 file, mode=jurnal)
+2026-08-20 08:55:41,561 | INFO | [05d59dd4] Proses convert selesai
+2026-08-20 08:55:42,576 | INFO | [05d59dd4] File siap | Size: 5697 bytes | Nama: hasil_bukpot_jurnal_masukan_3a59f07b.xlsx
+2026-08-20 09:37:07,309 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_cd7beafb.xlsx
+2026-08-20 09:52:07,403 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_92a15288.xlsx
+2026-08-20 09:52:07,403 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_c5326821.xlsx
+2026-08-20 09:52:07,404 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_87985b01.xlsx
+2026-08-20 10:07:07,507 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_3a59f07b.xlsx
+2026-08-20 11:37:07,929 | INFO | [cleanup] Job JSON dihapus: e4ef3021.json
+2026-08-20 11:52:07,987 | INFO | [cleanup] Job JSON dihapus: 46e03d56.json
+2026-08-20 11:52:07,987 | INFO | [cleanup] Job JSON dihapus: 8713cefd.json
+2026-08-20 11:52:07,988 | INFO | [cleanup] Job JSON dihapus: 116b6674.json
+2026-08-20 12:07:08,063 | INFO | [cleanup] Job JSON dihapus: 05d59dd4.json
+2026-08-24 16:38:19,891 | INFO | Upload request from IP: 127.0.0.1
+2026-08-24 16:38:20,261 | INFO | [2a2fc1e5] Total PDF diterima: 45 | mode: jurnal
+2026-08-24 16:38:20,262 | INFO | [2a2fc1e5] Proses convert dimulai (45 file, mode=jurnal)
+2026-08-24 16:38:38,327 | INFO | [2a2fc1e5] Proses convert selesai
+2026-08-24 16:38:38,966 | INFO | [2a2fc1e5] File siap | Size: 9742 bytes | Nama: hasil_bukpot_jurnal_masukan_84abe571.xlsx
+2026-08-24 16:39:52,044 | INFO | Upload request from IP: 127.0.0.1
+2026-08-24 16:39:52,066 | INFO | [85120910] Total PDF diterima: 16 | mode: jurnal
+2026-08-24 16:39:52,067 | INFO | [85120910] Proses convert dimulai (16 file, mode=jurnal)
+2026-08-24 16:39:56,401 | INFO | [85120910] Proses convert selesai
+2026-08-24 16:39:57,313 | INFO | [85120910] File siap | Size: 6981 bytes | Nama: hasil_bukpot_jurnal_masukan_1d4e1416.xlsx
+2026-08-24 16:50:20,868 | INFO | Upload request from IP: 127.0.0.1
+2026-08-24 16:50:20,904 | INFO | [569fb137] Total PDF diterima: 28 | mode: jurnal
+2026-08-24 16:50:20,905 | INFO | [569fb137] Proses convert dimulai (28 file, mode=jurnal)
+2026-08-24 16:50:28,629 | INFO | [569fb137] Proses convert selesai
+2026-08-24 16:50:29,585 | INFO | [569fb137] File siap | Size: 8027 bytes | Nama: hasil_bukpot_jurnal_masukan_ee1dbb2a.xlsx
+2026-08-24 16:51:18,176 | INFO | Upload request from IP: 127.0.0.1
+2026-08-24 16:51:18,301 | INFO | [db817f4e] Total PDF diterima: 98 | mode: jurnal
+2026-08-24 16:51:18,302 | INFO | [db817f4e] Proses convert dimulai (98 file, mode=jurnal)
+2026-08-24 16:51:43,994 | INFO | [db817f4e] Proses convert selesai
+2026-08-24 16:51:45,005 | INFO | [db817f4e] File siap | Size: 14600 bytes | Nama: hasil_bukpot_jurnal_masukan_8eeb8ebb.xlsx
+2026-08-24 17:10:50,421 | INFO | Upload request from IP: 127.0.0.1
+2026-08-24 17:10:50,459 | INFO | [dacd7883] Total PDF diterima: 30 | mode: jurnal
+2026-08-24 17:10:50,460 | INFO | [dacd7883] Proses convert dimulai (30 file, mode=jurnal)
+2026-08-24 17:10:58,368 | INFO | [dacd7883] Proses convert selesai
+2026-08-24 17:10:59,219 | INFO | [dacd7883] File siap | Size: 8261 bytes | Nama: hasil_bukpot_jurnal_masukan_e606ea57.xlsx
+2026-08-24 17:13:01,200 | INFO | Upload request from IP: 127.0.0.1
+2026-08-24 17:13:01,307 | INFO | [afe91993] Total PDF diterima: 87 | mode: jurnal
+2026-08-24 17:13:01,308 | INFO | [afe91993] Proses convert dimulai (87 file, mode=jurnal)
+2026-08-24 17:13:24,011 | INFO | [afe91993] Proses convert selesai
+2026-08-24 17:13:25,022 | INFO | [afe91993] File siap | Size: 13474 bytes | Nama: hasil_bukpot_jurnal_masukan_e26d3bcf.xlsx
+2026-08-24 17:23:20,958 | INFO | Upload request from IP: 127.0.0.1
+2026-08-24 17:23:20,996 | INFO | [78b4180a] Total PDF diterima: 32 | mode: jurnal
+2026-08-24 17:23:20,998 | INFO | [78b4180a] Proses convert dimulai (32 file, mode=jurnal)
+2026-08-24 17:23:29,286 | INFO | [78b4180a] Proses convert selesai
+2026-08-24 17:23:30,334 | INFO | [78b4180a] File siap | Size: 8684 bytes | Nama: hasil_bukpot_jurnal_masukan_4f67fa4d.xlsx
+2026-08-24 17:52:37,717 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_84abe571.xlsx
+2026-08-24 17:52:37,717 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_1d4e1416.xlsx
+2026-08-24 17:52:37,717 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_8eeb8ebb.xlsx
+2026-08-24 17:52:37,717 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_ee1dbb2a.xlsx
+2026-08-24 18:22:37,917 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_e26d3bcf.xlsx
+2026-08-24 18:22:37,917 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_e606ea57.xlsx
+2026-08-24 18:37:37,921 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_4f67fa4d.xlsx
+2026-08-24 19:52:38,261 | INFO | [cleanup] Job JSON dihapus: 2a2fc1e5.json
+2026-08-24 19:52:38,261 | INFO | [cleanup] Job JSON dihapus: 85120910.json
+2026-08-24 19:52:38,262 | INFO | [cleanup] Job JSON dihapus: 569fb137.json
+2026-08-24 19:52:38,262 | INFO | [cleanup] Job JSON dihapus: db817f4e.json
+2026-08-24 20:22:38,461 | INFO | [cleanup] Job JSON dihapus: afe91993.json
+2026-08-24 20:22:38,461 | INFO | [cleanup] Job JSON dihapus: dacd7883.json
+2026-08-24 20:37:38,465 | INFO | [cleanup] Job JSON dihapus: 78b4180a.json
+2026-08-26 16:44:04,088 | INFO | Upload request from IP: 127.0.0.1
+2026-08-26 16:44:04,215 | INFO | [50edde10] Total PDF diterima: 63 | mode: jurnal
+2026-08-26 16:44:04,216 | INFO | [50edde10] Proses convert dimulai (63 file, mode=jurnal)
+2026-08-26 16:44:20,990 | INFO | [50edde10] Proses convert selesai
+2026-08-26 16:44:22,287 | INFO | [50edde10] File siap | Size: 11402 bytes | Nama: hasil_bukpot_jurnal_masukan_95208ba8.xlsx
+2026-08-26 17:06:23,523 | INFO | Upload request from IP: 127.0.0.1
+2026-08-26 17:06:23,606 | INFO | [84f43c74] Total PDF diterima: 38 | mode: jurnal
+2026-08-26 17:06:23,607 | INFO | [84f43c74] Proses convert dimulai (38 file, mode=jurnal)
+2026-08-26 17:06:33,199 | INFO | [84f43c74] Proses convert selesai
+2026-08-26 17:06:34,146 | INFO | [84f43c74] File siap | Size: 9164 bytes | Nama: hasil_bukpot_jurnal_masukan_b182c2a8.xlsx
+2026-08-26 17:52:52,205 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_95208ba8.xlsx
+2026-08-26 18:07:52,293 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_b182c2a8.xlsx
+2026-08-26 19:52:52,845 | INFO | [cleanup] Job JSON dihapus: 50edde10.json
+2026-08-26 20:07:52,885 | INFO | [cleanup] Job JSON dihapus: 84f43c74.json
+2026-08-27 11:28:24,289 | INFO | Upload request from IP: 127.0.0.1
+2026-08-27 11:28:24,431 | INFO | [204214dc] Total PDF diterima: 78 | mode: jurnal
+2026-08-27 11:28:24,432 | INFO | [204214dc] Proses convert dimulai (78 file, mode=jurnal)
+2026-08-27 11:28:43,818 | INFO | [204214dc] Proses convert selesai
+2026-08-27 11:28:44,731 | INFO | [204214dc] File siap | Size: 12743 bytes | Nama: hasil_bukpot_jurnal_masukan_732802c1.xlsx
+2026-08-27 11:35:39,478 | INFO | Upload request from IP: 127.0.0.1
+2026-08-27 11:35:39,544 | INFO | [3a520546] Total PDF diterima: 55 | mode: jurnal
+2026-08-27 11:35:39,545 | INFO | [3a520546] Proses convert dimulai (55 file, mode=jurnal)
+2026-08-27 11:35:53,136 | INFO | [3a520546] Proses convert selesai
+2026-08-27 11:35:54,422 | INFO | [3a520546] File siap | Size: 10872 bytes | Nama: hasil_bukpot_jurnal_masukan_a3282bd8.xlsx
+2026-08-27 12:37:57,886 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_a3282bd8.xlsx
+2026-08-27 12:37:57,886 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_732802c1.xlsx
+2026-08-27 13:29:33,319 | INFO | Upload request from IP: 127.0.0.1
+2026-08-27 13:29:33,426 | INFO | [fbf736c4] Total PDF diterima: 63 | mode: jurnal
+2026-08-27 13:29:33,427 | INFO | [fbf736c4] Proses convert dimulai (63 file, mode=jurnal)
+2026-08-27 13:29:49,018 | INFO | [fbf736c4] Proses convert selesai
+2026-08-27 13:29:50,941 | INFO | [fbf736c4] File siap | Size: 11436 bytes | Nama: hasil_bukpot_jurnal_masukan_df4e09f4.xlsx
+2026-08-27 13:47:36,411 | INFO | Upload request from IP: 127.0.0.1
+2026-08-27 13:47:36,502 | INFO | [e0045592] Total PDF diterima: 47 | mode: jurnal
+2026-08-27 13:47:36,503 | INFO | [e0045592] Proses convert dimulai (47 file, mode=jurnal)
+2026-08-27 13:47:48,081 | INFO | [e0045592] Proses convert selesai
+2026-08-27 13:47:49,137 | INFO | [e0045592] File siap | Size: 9947 bytes | Nama: hasil_bukpot_jurnal_masukan_3897f2fd.xlsx
+2026-08-27 14:37:58,418 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_df4e09f4.xlsx
+2026-08-27 14:37:58,419 | INFO | [cleanup] Job JSON dihapus: 204214dc.json
+2026-08-27 14:37:58,419 | INFO | [cleanup] Job JSON dihapus: 3a520546.json
+2026-08-27 14:52:58,517 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_3897f2fd.xlsx
+2026-08-27 15:17:34,089 | INFO | Upload request from IP: 127.0.0.1
+2026-08-27 15:17:34,246 | INFO | [f1532288] Total PDF diterima: 98 | mode: jurnal
+2026-08-27 15:17:34,248 | INFO | [f1532288] Proses convert dimulai (98 file, mode=jurnal)
+2026-08-27 15:17:58,506 | INFO | [f1532288] Proses convert selesai
+2026-08-27 15:18:00,018 | INFO | [f1532288] File siap | Size: 14612 bytes | Nama: hasil_bukpot_jurnal_masukan_2461e590.xlsx
+2026-08-27 15:27:30,873 | INFO | Upload request from IP: 127.0.0.1
+2026-08-27 15:27:30,953 | INFO | [1ca0e41f] Total PDF diterima: 45 | mode: jurnal
+2026-08-27 15:27:30,954 | INFO | [1ca0e41f] Proses convert dimulai (45 file, mode=jurnal)
+2026-08-27 15:27:41,956 | INFO | [1ca0e41f] Proses convert selesai
+2026-08-27 15:27:42,714 | INFO | [1ca0e41f] File siap | Size: 9719 bytes | Nama: hasil_bukpot_jurnal_masukan_dabccde2.xlsx
+2026-08-27 16:22:59,015 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_2461e590.xlsx
+2026-08-27 16:37:59,075 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_dabccde2.xlsx
+2026-08-27 16:37:59,076 | INFO | [cleanup] Job JSON dihapus: fbf736c4.json
+2026-08-27 16:52:59,177 | INFO | [cleanup] Job JSON dihapus: e0045592.json
+2026-08-27 17:01:06,690 | INFO | Upload request from IP: 127.0.0.1
+2026-08-27 17:01:06,793 | INFO | [7a15bee7] Total PDF diterima: 63 | mode: jurnal
+2026-08-27 17:01:06,794 | INFO | [7a15bee7] Proses convert dimulai (63 file, mode=jurnal)
+2026-08-27 17:22:59,280 | INFO | [cleanup] Folder upload dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/upload/7a15bee7
+2026-08-27 18:22:59,511 | INFO | [cleanup] Job JSON dihapus: f1532288.json
+2026-08-27 18:37:59,612 | INFO | [cleanup] Job JSON dihapus: 1ca0e41f.json
+2026-08-27 19:07:59,765 | INFO | [cleanup] Job JSON dihapus: 7a15bee7.json
+2026-09-04 13:22:22,646 | INFO | Upload request from IP: 127.0.0.1
+2026-09-04 13:22:25,476 | INFO | [b69fd36e] Total PDF diterima: 1 | mode: jurnal
+2026-09-04 13:22:25,676 | INFO | [b69fd36e] Proses convert dimulai (1 file, mode=jurnal)
+2026-09-04 13:22:43,788 | INFO | [b69fd36e] Proses convert selesai
+2026-09-04 13:22:45,080 | INFO | [b69fd36e] File siap | Size: 5575 bytes | Nama: hasil_bukpot_jurnal_masukan_53519346.xlsx
+2026-09-04 13:23:47,146 | INFO | Upload request from IP: 127.0.0.1
+2026-09-04 13:23:47,156 | INFO | [e025380f] Total PDF diterima: 2 | mode: jurnal
+2026-09-04 13:23:47,157 | INFO | [e025380f] Proses convert dimulai (2 file, mode=jurnal)
+2026-09-04 13:23:47,661 | INFO | [e025380f] Proses convert selesai
+2026-09-04 13:23:48,538 | INFO | [e025380f] File siap | Size: 5941 bytes | Nama: hasil_bukpot_jurnal_masukan_f33fe959.xlsx
+2026-09-04 13:25:07,277 | INFO | Upload request from IP: 127.0.0.1
+2026-09-04 13:25:07,288 | INFO | [1cd640de] Total PDF diterima: 3 | mode: jurnal
+2026-09-04 13:25:07,290 | INFO | [1cd640de] Proses convert dimulai (3 file, mode=jurnal)
+2026-09-04 13:25:08,075 | INFO | [1cd640de] Proses convert selesai
+2026-09-04 13:25:09,132 | INFO | [1cd640de] File siap | Size: 5962 bytes | Nama: hasil_bukpot_jurnal_masukan_f2d2c37e.xlsx
+2026-09-04 13:25:58,839 | INFO | Upload request from IP: 127.0.0.1
+2026-09-04 13:25:58,845 | INFO | [8df949a5] Total PDF diterima: 1 | mode: jurnal
+2026-09-04 13:25:58,846 | INFO | [8df949a5] Proses convert dimulai (1 file, mode=jurnal)
+2026-09-04 13:25:59,113 | INFO | [8df949a5] Proses convert selesai
+2026-09-04 13:26:00,178 | INFO | [8df949a5] File siap | Size: 5639 bytes | Nama: hasil_bukpot_jurnal_masukan_34b44031.xlsx
+2026-09-04 14:25:15,699 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_53519346.xlsx
+2026-09-04 14:25:15,699 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_f2d2c37e.xlsx
+2026-09-04 14:25:15,700 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_f33fe959.xlsx
+2026-09-04 14:40:15,799 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_34b44031.xlsx
+2026-09-04 16:25:16,370 | INFO | [cleanup] Job JSON dihapus: 1cd640de.json
+2026-09-04 16:25:16,370 | INFO | [cleanup] Job JSON dihapus: e025380f.json
+2026-09-04 16:25:16,370 | INFO | [cleanup] Job JSON dihapus: b69fd36e.json
+2026-09-04 16:40:16,407 | INFO | [cleanup] Job JSON dihapus: 8df949a5.json
+2026-09-09 11:14:01,351 | INFO | Upload request from IP: 127.0.0.1
+2026-09-09 11:14:04,106 | INFO | [f849ce2c] Total PDF diterima: 6 | mode: keluaran_jurnal
+2026-09-09 11:14:04,612 | INFO | [f849ce2c] Proses convert dimulai (6 file, mode=keluaran_jurnal)
+2026-09-09 11:14:32,110 | INFO | [f849ce2c] Proses convert selesai
+2026-09-09 11:14:32,755 | INFO | [f849ce2c] File siap | Size: 6414 bytes | Nama: hasil_bukpot_jurnal_keluaran_f9b2e5cf.xlsx
+2026-09-09 11:26:04,342 | INFO | Upload request from IP: 127.0.0.1
+2026-09-09 11:26:04,351 | INFO | [67462cc5] Total PDF diterima: 2 | mode: keluaran_jurnal
+2026-09-09 11:26:04,352 | INFO | [67462cc5] Proses convert dimulai (2 file, mode=keluaran_jurnal)
+2026-09-09 11:26:04,868 | INFO | [67462cc5] Proses convert selesai
+2026-09-09 11:26:05,950 | INFO | [67462cc5] File siap | Size: 5931 bytes | Nama: hasil_bukpot_jurnal_keluaran_6eec9ce1.xlsx
+2026-09-09 12:25:49,570 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_f9b2e5cf.xlsx
+2026-09-09 12:40:49,668 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_6eec9ce1.xlsx
+2026-09-09 14:25:50,241 | INFO | [cleanup] Job JSON dihapus: f849ce2c.json
+2026-09-09 14:40:50,289 | INFO | [cleanup] Job JSON dihapus: 67462cc5.json
+2026-09-09 16:16:54,060 | INFO | Upload request from IP: 127.0.0.1
+2026-09-09 16:16:54,076 | INFO | [4f6d8ba8] Total PDF diterima: 5 | mode: keluaran_jurnal
+2026-09-09 16:16:54,077 | INFO | [4f6d8ba8] Proses convert dimulai (5 file, mode=keluaran_jurnal)
+2026-09-09 16:40:50,866 | INFO | [cleanup] Folder upload dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/upload/4f6d8ba8
+2026-09-09 18:25:51,424 | INFO | [cleanup] Job JSON dihapus: 4f6d8ba8.json
+2026-09-16 10:04:26,615 | INFO | Upload request from IP: 127.0.0.1
+2026-09-16 10:04:29,445 | INFO | [23692271] Total PDF diterima: 23 | mode: jurnal
+2026-09-16 10:04:29,764 | INFO | [23692271] Proses convert dimulai (23 file, mode=jurnal)
+2026-09-16 10:04:59,985 | INFO | [23692271] Proses convert selesai
+2026-09-16 10:05:00,704 | INFO | [23692271] File siap | Size: 7999 bytes | Nama: hasil_bukpot_jurnal_masukan_4523f50b.xlsx
+2026-09-16 11:11:37,561 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_4523f50b.xlsx
+2026-09-16 13:11:38,081 | INFO | [cleanup] Job JSON dihapus: 23692271.json
+2026-09-16 14:54:31,950 | INFO | Upload request from IP: 127.0.0.1
+2026-09-16 14:54:31,963 | INFO | [20a8db42] Total PDF diterima: 4 | mode: jurnal
+2026-09-16 14:54:31,964 | INFO | [20a8db42] Proses convert dimulai (4 file, mode=jurnal)
+2026-09-16 14:54:32,985 | INFO | [20a8db42] Proses convert selesai
+2026-09-16 14:54:33,971 | INFO | [20a8db42] File siap | Size: 5866 bytes | Nama: hasil_bukpot_jurnal_masukan_323992cd.xlsx
+2026-09-16 15:56:38,889 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_323992cd.xlsx
+2026-09-16 16:02:18,823 | INFO | Upload request from IP: 127.0.0.1
+2026-09-16 16:02:18,848 | INFO | [63392e55] Total PDF diterima: 8 | mode: jurnal
+2026-09-16 16:02:18,849 | INFO | [63392e55] Proses convert dimulai (8 file, mode=jurnal)
+2026-09-16 16:02:21,068 | INFO | [63392e55] Proses convert selesai
+2026-09-16 16:02:21,944 | INFO | [63392e55] File siap | Size: 6470 bytes | Nama: hasil_bukpot_jurnal_masukan_843dfccd.xlsx
+2026-09-16 16:17:26,733 | INFO | Upload request from IP: 127.0.0.1
+2026-09-16 16:17:26,770 | INFO | [af940bba] Total PDF diterima: 18 | mode: jurnal
+2026-09-16 16:17:26,771 | INFO | [af940bba] Proses convert dimulai (18 file, mode=jurnal)
+2026-09-16 16:17:31,399 | INFO | [af940bba] Proses convert selesai
+2026-09-16 16:17:32,689 | INFO | [af940bba] File siap | Size: 7384 bytes | Nama: hasil_bukpot_jurnal_masukan_8768c41d.xlsx
+2026-09-16 17:11:39,234 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_843dfccd.xlsx
+2026-09-16 17:26:39,335 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_8768c41d.xlsx
+2026-09-16 17:56:39,509 | INFO | [cleanup] Job JSON dihapus: 20a8db42.json
+2026-09-16 19:11:39,809 | INFO | [cleanup] Job JSON dihapus: 63392e55.json
+2026-09-16 19:26:39,910 | INFO | [cleanup] Job JSON dihapus: af940bba.json
+2026-09-17 08:47:50,048 | INFO | Upload request from IP: 127.0.0.1
+2026-09-17 08:47:50,209 | INFO | [0d9ccb81] Total PDF diterima: 33 | mode: jurnal
+2026-09-17 08:47:50,211 | INFO | [0d9ccb81] Proses convert dimulai (33 file, mode=jurnal)
+2026-09-17 08:47:59,185 | INFO | [0d9ccb81] Proses convert selesai
+2026-09-17 08:47:59,954 | INFO | [0d9ccb81] File siap | Size: 8422 bytes | Nama: hasil_bukpot_jurnal_masukan_2b8675cd.xlsx
+2026-09-17 08:54:13,152 | INFO | Upload request from IP: 127.0.0.1
+2026-09-17 08:54:13,172 | INFO | [39df22ed] Total PDF diterima: 6 | mode: jurnal
+2026-09-17 08:54:13,173 | INFO | [39df22ed] Proses convert dimulai (6 file, mode=jurnal)
+2026-09-17 08:54:14,802 | INFO | [39df22ed] Proses convert selesai
+2026-09-17 08:54:16,145 | INFO | [39df22ed] File siap | Size: 6163 bytes | Nama: hasil_bukpot_jurnal_masukan_a6dce14a.xlsx
+2026-09-17 08:59:15,781 | INFO | Upload request from IP: 127.0.0.1
+2026-09-17 08:59:15,806 | INFO | [7682eac9] Total PDF diterima: 15 | mode: keluaran_jurnal
+2026-09-17 08:59:15,807 | INFO | [7682eac9] Proses convert dimulai (15 file, mode=keluaran_jurnal)
+2026-09-17 08:59:19,679 | INFO | [7682eac9] Proses convert selesai
+2026-09-17 08:59:20,727 | INFO | [7682eac9] File siap | Size: 7297 bytes | Nama: hasil_bukpot_jurnal_keluaran_760061c3.xlsx
+2026-09-17 09:56:43,985 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_a6dce14a.xlsx
+2026-09-17 09:56:43,986 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_2b8675cd.xlsx
+2026-09-17 09:57:19,358 | INFO | Upload request from IP: 127.0.0.1
+2026-09-17 09:57:19,368 | INFO | [7a323c4f] Total PDF diterima: 2 | mode: jurnal
+2026-09-17 09:57:19,369 | INFO | [7a323c4f] Proses convert dimulai (2 file, mode=jurnal)
+2026-09-17 09:57:19,896 | INFO | [7a323c4f] Proses convert selesai
+2026-09-17 09:57:20,920 | INFO | [7a323c4f] File siap | Size: 5845 bytes | Nama: hasil_bukpot_jurnal_masukan_3d2de771.xlsx
+2026-09-17 10:11:44,089 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_760061c3.xlsx
+2026-09-17 10:22:57,853 | INFO | Upload request from IP: 127.0.0.1
+2026-09-17 10:22:57,870 | INFO | [b503658f] Total PDF diterima: 6 | mode: jurnal
+2026-09-17 10:22:57,871 | INFO | [b503658f] Proses convert dimulai (6 file, mode=jurnal)
+2026-09-17 10:22:59,463 | INFO | [b503658f] Proses convert selesai
+2026-09-17 10:23:00,364 | INFO | [b503658f] File siap | Size: 6167 bytes | Nama: hasil_bukpot_jurnal_masukan_b8550c4a.xlsx
+2026-09-17 11:02:51,612 | INFO | Upload request from IP: 127.0.0.1
+2026-09-17 11:02:51,627 | INFO | [3e6a8145] Total PDF diterima: 4 | mode: jurnal
+2026-09-17 11:02:51,628 | INFO | [3e6a8145] Proses convert dimulai (4 file, mode=jurnal)
+2026-09-17 11:02:52,817 | INFO | [3e6a8145] Proses convert selesai
+2026-09-17 11:02:53,839 | INFO | [3e6a8145] File siap | Size: 6133 bytes | Nama: hasil_bukpot_jurnal_masukan_96b41576.xlsx
+2026-09-17 11:11:44,253 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_3d2de771.xlsx
+2026-09-17 11:13:19,856 | INFO | Upload request from IP: 127.0.0.1
+2026-09-17 11:13:19,920 | INFO | [e195d62a] Total PDF diterima: 22 | mode: jurnal
+2026-09-17 11:13:19,922 | INFO | [e195d62a] Proses convert dimulai (22 file, mode=jurnal)
+2026-09-17 11:13:25,652 | INFO | [e195d62a] Proses convert selesai
+2026-09-17 11:13:27,514 | INFO | [e195d62a] File siap | Size: 8068 bytes | Nama: hasil_bukpot_jurnal_masukan_54e93a31.xlsx
+2026-09-17 11:26:44,353 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_b8550c4a.xlsx
+2026-09-17 11:30:12,970 | INFO | Upload request from IP: 127.0.0.1
+2026-09-17 11:30:13,108 | INFO | [39f56460] Total PDF diterima: 78 | mode: jurnal
+2026-09-17 11:30:13,110 | INFO | [39f56460] Proses convert dimulai (78 file, mode=jurnal)
+2026-09-17 11:30:32,925 | INFO | [39f56460] Proses convert selesai
+2026-09-17 11:30:33,542 | INFO | [39f56460] File siap | Size: 12554 bytes | Nama: hasil_bukpot_jurnal_masukan_6925a02f.xlsx
+2026-09-17 11:56:44,498 | INFO | [cleanup] Job JSON dihapus: 0d9ccb81.json
+2026-09-17 11:56:44,498 | INFO | [cleanup] Job JSON dihapus: 39df22ed.json
+2026-09-17 12:11:44,563 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_96b41576.xlsx
+2026-09-17 12:11:44,564 | INFO | [cleanup] Job JSON dihapus: 7682eac9.json
+2026-09-17 12:26:44,666 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_54e93a31.xlsx
+2026-09-17 12:41:44,733 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_6925a02f.xlsx
+2026-09-17 13:11:44,889 | INFO | [cleanup] Job JSON dihapus: 7a323c4f.json
+2026-09-17 13:26:44,956 | INFO | [cleanup] Job JSON dihapus: b503658f.json
+2026-09-17 14:11:45,201 | INFO | [cleanup] Job JSON dihapus: 3e6a8145.json
+2026-09-17 14:26:45,297 | INFO | [cleanup] Job JSON dihapus: e195d62a.json
+2026-09-17 14:41:45,397 | INFO | [cleanup] Job JSON dihapus: 39f56460.json
+2026-09-18 13:55:17,158 | INFO | Upload request from IP: 127.0.0.1
+2026-09-18 13:55:17,227 | INFO | [7ca1c58a] Total PDF diterima: 15 | mode: keluaran_jurnal
+2026-09-18 13:55:17,228 | INFO | [7ca1c58a] Proses convert dimulai (15 file, mode=keluaran_jurnal)
+2026-09-18 13:55:21,343 | INFO | [7ca1c58a] Proses convert selesai
+2026-09-18 13:55:22,766 | INFO | [7ca1c58a] File siap | Size: 7291 bytes | Nama: hasil_bukpot_jurnal_keluaran_c26cf6b2.xlsx
+2026-09-18 14:56:52,493 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_c26cf6b2.xlsx
+2026-09-18 16:56:53,073 | INFO | [cleanup] Job JSON dihapus: 7ca1c58a.json
+2026-09-21 09:53:11,774 | INFO | Upload request from IP: 127.0.0.1
+2026-09-21 09:53:13,567 | INFO | [4b7547c5] Total PDF diterima: 72 | mode: jurnal
+2026-09-21 09:53:13,569 | INFO | [4b7547c5] Proses convert dimulai (72 file, mode=jurnal)
+2026-09-21 09:53:32,990 | INFO | [4b7547c5] Proses convert selesai
+2026-09-21 09:53:33,638 | INFO | [4b7547c5] File siap | Size: 13084 bytes | Nama: hasil_bukpot_jurnal_masukan_54832388.xlsx
+2026-09-21 10:07:22,780 | INFO | Upload request from IP: 127.0.0.1
+2026-09-21 10:07:22,795 | INFO | [9a4c9d3c] Total PDF diterima: 4 | mode: jurnal
+2026-09-21 10:07:22,796 | INFO | [9a4c9d3c] Proses convert dimulai (4 file, mode=jurnal)
+2026-09-21 10:07:23,856 | INFO | [9a4c9d3c] Proses convert selesai
+2026-09-21 10:07:25,026 | INFO | [9a4c9d3c] File siap | Size: 6028 bytes | Nama: hasil_bukpot_jurnal_masukan_bbe0fac9.xlsx
+2026-09-21 10:07:51,219 | INFO | Upload request from IP: 127.0.0.1
+2026-09-21 10:07:51,236 | INFO | [8301e9df] Total PDF diterima: 5 | mode: keluaran_jurnal
+2026-09-21 10:07:51,237 | INFO | [8301e9df] Proses convert dimulai (5 file, mode=keluaran_jurnal)
+2026-09-21 10:07:52,566 | INFO | [8301e9df] Proses convert selesai
+2026-09-21 10:07:53,645 | INFO | [8301e9df] File siap | Size: 6298 bytes | Nama: hasil_bukpot_jurnal_keluaran_7fddf390.xlsx
+2026-09-21 10:42:30,056 | INFO | Upload request from IP: 127.0.0.1
+2026-09-21 10:42:30,065 | INFO | [316673e4] Total PDF diterima: 2 | mode: jurnal
+2026-09-21 10:42:30,067 | INFO | [316673e4] Proses convert dimulai (2 file, mode=jurnal)
+2026-09-21 10:42:30,623 | INFO | [316673e4] Proses convert selesai
+2026-09-21 10:42:31,416 | INFO | [316673e4] File siap | Size: 5845 bytes | Nama: hasil_bukpot_jurnal_masukan_fbea63d4.xlsx
+2026-09-21 10:57:11,222 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_54832388.xlsx
+2026-09-21 11:12:11,313 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_7fddf390.xlsx
+2026-09-21 11:12:11,314 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_bbe0fac9.xlsx
+2026-09-21 11:57:11,521 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_fbea63d4.xlsx
+2026-09-21 12:57:11,837 | INFO | [cleanup] Job JSON dihapus: 4b7547c5.json
+2026-09-21 13:10:20,291 | INFO | Upload request from IP: 127.0.0.1
+2026-09-21 13:10:20,391 | INFO | [3cb36f1c] Total PDF diterima: 27 | mode: keluaran_jurnal
+2026-09-21 13:10:20,393 | INFO | [3cb36f1c] Proses convert dimulai (27 file, mode=keluaran_jurnal)
+2026-09-21 13:12:11,935 | INFO | [cleanup] Job JSON dihapus: 8301e9df.json
+2026-09-21 13:12:11,935 | INFO | [cleanup] Job JSON dihapus: 9a4c9d3c.json
+2026-09-21 13:27:12,011 | INFO | [cleanup] Folder upload dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/upload/3cb36f1c
+2026-09-21 13:57:12,119 | INFO | [cleanup] Job JSON dihapus: 316673e4.json
+2026-09-21 15:12:12,497 | INFO | [cleanup] Job JSON dihapus: 3cb36f1c.json
+2026-09-22 10:35:05,771 | INFO | Upload request from IP: 127.0.0.1
+2026-09-22 10:35:05,857 | INFO | [d9685ee8] Total PDF diterima: 24 | mode: jurnal
+2026-09-22 10:35:05,858 | INFO | [d9685ee8] Proses convert dimulai (24 file, mode=jurnal)
+2026-09-22 10:35:12,100 | INFO | [d9685ee8] Proses convert selesai
+2026-09-22 10:35:13,369 | INFO | [d9685ee8] File siap | Size: 8096 bytes | Nama: hasil_bukpot_jurnal_masukan_034b7f70.xlsx
+2026-09-22 11:42:18,489 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_034b7f70.xlsx
+2026-09-22 13:42:19,193 | INFO | [cleanup] Job JSON dihapus: d9685ee8.json
+2026-09-29 09:58:44,812 | INFO | Upload request from IP: 127.0.0.1
+2026-09-29 09:58:52,921 | INFO | [2247497a] Total PDF diterima: 30 | mode: jurnal
+2026-09-29 09:58:53,230 | INFO | [2247497a] Proses convert dimulai (30 file, mode=jurnal)
+2026-09-29 09:59:46,200 | INFO | [2247497a] Proses convert selesai
+2026-09-29 09:59:47,285 | INFO | [2247497a] File siap | Size: 8030 bytes | Nama: hasil_bukpot_jurnal_masukan_674e54d2.xlsx
+2026-09-29 10:01:15,051 | INFO | Upload request from IP: 127.0.0.1
+2026-09-29 10:01:15,245 | INFO | [3d44193b] Total PDF diterima: 43 | mode: jurnal
+2026-09-29 10:01:15,247 | INFO | [3d44193b] Proses convert dimulai (43 file, mode=jurnal)
+2026-09-29 10:01:26,165 | INFO | [3d44193b] Proses convert selesai
+2026-09-29 10:01:27,355 | INFO | [3d44193b] File siap | Size: 9091 bytes | Nama: hasil_bukpot_jurnal_masukan_e59d6194.xlsx
+2026-09-29 10:05:39,520 | INFO | Upload request from IP: 127.0.0.1
+2026-09-29 10:05:39,599 | INFO | [a081cf8f] Total PDF diterima: 38 | mode: jurnal
+2026-09-29 10:05:39,600 | INFO | [a081cf8f] Proses convert dimulai (38 file, mode=jurnal)
+2026-09-29 10:05:49,202 | INFO | [a081cf8f] Proses convert selesai
+2026-09-29 10:05:49,811 | INFO | [a081cf8f] File siap | Size: 8676 bytes | Nama: hasil_bukpot_jurnal_masukan_71376e19.xlsx
+2026-09-29 10:06:42,153 | INFO | Upload request from IP: 127.0.0.1
+2026-09-29 10:06:42,250 | INFO | [af9aed9c] Total PDF diterima: 46 | mode: jurnal
+2026-09-29 10:06:42,260 | INFO | [af9aed9c] Proses convert dimulai (46 file, mode=jurnal)
+2026-09-29 10:06:53,920 | INFO | [af9aed9c] Proses convert selesai
+2026-09-29 10:06:55,048 | INFO | [af9aed9c] File siap | Size: 9340 bytes | Nama: hasil_bukpot_jurnal_masukan_19eedb35.xlsx
+2026-09-29 10:07:43,484 | INFO | Upload request from IP: 127.0.0.1
+2026-09-29 10:07:43,594 | INFO | [568e659c] Total PDF diterima: 58 | mode: jurnal
+2026-09-29 10:07:43,595 | INFO | [568e659c] Proses convert dimulai (58 file, mode=jurnal)
+2026-09-29 10:07:58,144 | INFO | [568e659c] Proses convert selesai
+2026-09-29 10:07:59,543 | INFO | [568e659c] File siap | Size: 10240 bytes | Nama: hasil_bukpot_jurnal_masukan_40514e14.xlsx
+2026-09-29 10:09:03,281 | INFO | Upload request from IP: 127.0.0.1
+2026-09-29 10:09:03,320 | INFO | [4996143a] Total PDF diterima: 32 | mode: jurnal
+2026-09-29 10:09:03,321 | INFO | [4996143a] Proses convert dimulai (32 file, mode=jurnal)
+2026-09-29 10:09:12,345 | INFO | [4996143a] Proses convert selesai
+2026-09-29 10:09:13,494 | INFO | [4996143a] File siap | Size: 8182 bytes | Nama: hasil_bukpot_jurnal_masukan_b8842c21.xlsx
+2026-09-29 10:58:05,023 | INFO | Upload request from IP: 127.0.0.1
+2026-09-29 10:58:05,038 | INFO | [5234a7ad] Total PDF diterima: 4 | mode: jurnal
+2026-09-29 10:58:05,039 | INFO | [5234a7ad] Proses convert dimulai (4 file, mode=jurnal)
+2026-09-29 10:58:06,132 | INFO | [5234a7ad] Proses convert selesai
+2026-09-29 10:58:07,286 | INFO | [5234a7ad] File siap | Size: 6349 bytes | Nama: hasil_bukpot_jurnal_masukan_e8e544a8.xlsx
+2026-09-29 11:13:07,809 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_19eedb35.xlsx
+2026-09-29 11:13:07,810 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_40514e14.xlsx
+2026-09-29 11:13:07,810 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_71376e19.xlsx
+2026-09-29 11:13:07,811 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_e59d6194.xlsx
+2026-09-29 11:13:07,811 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_b8842c21.xlsx
+2026-09-29 11:13:07,812 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_674e54d2.xlsx
+2026-09-29 11:58:08,032 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_e8e544a8.xlsx
+2026-09-29 13:13:08,433 | INFO | [cleanup] Job JSON dihapus: 4996143a.json
+2026-09-29 13:13:08,434 | INFO | [cleanup] Job JSON dihapus: a081cf8f.json
+2026-09-29 13:13:08,434 | INFO | [cleanup] Job JSON dihapus: af9aed9c.json
+2026-09-29 13:13:08,434 | INFO | [cleanup] Job JSON dihapus: 3d44193b.json
+2026-09-29 13:13:08,435 | INFO | [cleanup] Job JSON dihapus: 2247497a.json
+2026-09-29 13:13:08,435 | INFO | [cleanup] Job JSON dihapus: 568e659c.json
+2026-09-29 13:58:08,600 | INFO | [cleanup] Job JSON dihapus: 5234a7ad.json
+2026-10-02 14:37:48,214 | INFO | Upload request from IP: 127.0.0.1
+2026-10-02 14:37:48,628 | INFO | [46ba9e02] Total PDF diterima: 4 | mode: jurnal
+2026-10-02 14:37:48,629 | INFO | [46ba9e02] Proses convert dimulai (4 file, mode=jurnal)
+2026-10-02 14:38:02,747 | INFO | [46ba9e02] Proses convert selesai
+2026-10-02 14:38:05,686 | INFO | [46ba9e02] File siap | Size: 6029 bytes | Nama: hasil_bukpot_jurnal_masukan_bceac658.xlsx
+2026-10-02 14:43:44,275 | INFO | Upload request from IP: 127.0.0.1
+2026-10-02 14:43:44,281 | INFO | [b8323d99] Total PDF diterima: 1 | mode: keluaran_jurnal
+2026-10-02 14:43:44,283 | INFO | [b8323d99] Proses convert dimulai (1 file, mode=keluaran_jurnal)
+2026-10-02 14:43:44,635 | INFO | [b8323d99] Proses convert selesai
+2026-10-02 14:43:45,345 | INFO | [b8323d99] File siap | Size: 5802 bytes | Nama: hasil_bukpot_jurnal_keluaran_0d8b13b9.xlsx
+2026-10-02 15:43:30,498 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_bceac658.xlsx
+2026-10-02 15:58:30,524 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_0d8b13b9.xlsx
+2026-10-02 17:43:31,036 | INFO | [cleanup] Job JSON dihapus: 46ba9e02.json
+2026-10-02 17:58:31,137 | INFO | [cleanup] Job JSON dihapus: b8323d99.json
+2026-10-06 17:13:18,029 | INFO | Upload request from IP: 127.0.0.1
+2026-10-06 17:13:18,232 | INFO | [c77e41b4] Total PDF diterima: 2 | mode: keluaran_jurnal
+2026-10-06 17:13:18,246 | INFO | [c77e41b4] Proses convert dimulai (2 file, mode=keluaran_jurnal)
+2026-10-06 17:13:22,035 | INFO | [c77e41b4] Proses convert selesai
+2026-10-06 17:13:22,903 | INFO | [c77e41b4] File siap | Size: 5990 bytes | Nama: hasil_bukpot_jurnal_keluaran_330cc18a.xlsx
+2026-10-06 18:13:58,385 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_330cc18a.xlsx
+2026-10-06 20:13:58,932 | INFO | [cleanup] Job JSON dihapus: c77e41b4.json
+2026-10-07 15:51:25,668 | INFO | Upload request from IP: 127.0.0.1
+2026-10-07 15:51:26,322 | INFO | [063c5433] Total PDF diterima: 7 | mode: jurnal
+2026-10-07 15:51:26,323 | INFO | [063c5433] Proses convert dimulai (7 file, mode=jurnal)
+2026-10-07 15:51:31,696 | INFO | [063c5433] Proses convert selesai
+2026-10-07 15:51:33,362 | INFO | [063c5433] File siap | Size: 6311 bytes | Nama: hasil_bukpot_jurnal_masukan_ae45de0f.xlsx
+2026-10-07 16:59:05,553 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_ae45de0f.xlsx
+2026-10-07 18:59:06,126 | INFO | [cleanup] Job JSON dihapus: 063c5433.json
+2026-10-09 08:43:19,516 | INFO | Upload request from IP: 127.0.0.1
+2026-10-09 08:43:21,703 | INFO | [b9326b46] Total PDF diterima: 21 | mode: jurnal
+2026-10-09 08:43:21,705 | INFO | [b9326b46] Proses convert dimulai (21 file, mode=jurnal)
+2026-10-09 08:43:28,125 | INFO | [b9326b46] Proses convert selesai
+2026-10-09 08:43:29,261 | INFO | [b9326b46] File siap | Size: 7774 bytes | Nama: hasil_bukpot_jurnal_masukan_3f56bac7.xlsx
+2026-10-09 09:44:17,006 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_3f56bac7.xlsx
+2026-10-09 11:44:17,708 | INFO | [cleanup] Job JSON dihapus: b9326b46.json
+2026-10-09 13:35:04,215 | INFO | Upload request from IP: 127.0.0.1
+2026-10-09 13:35:04,276 | INFO | [0bcb2bf3] Total PDF diterima: 13 | mode: keluaran_jurnal
+2026-10-09 13:35:04,277 | INFO | [0bcb2bf3] Proses convert dimulai (13 file, mode=keluaran_jurnal)
+2026-10-09 13:35:07,716 | INFO | [0bcb2bf3] Proses convert selesai
+2026-10-09 13:35:08,862 | INFO | [0bcb2bf3] File siap | Size: 7168 bytes | Nama: hasil_bukpot_jurnal_keluaran_f11a3784.xlsx
+2026-10-09 14:02:22,413 | INFO | Upload request from IP: 127.0.0.1
+2026-10-09 14:02:22,417 | INFO | [75a833f3] Total PDF diterima: 2 | mode: keluaran_jurnal
+2026-10-09 14:02:22,419 | INFO | [75a833f3] Proses convert dimulai (2 file, mode=keluaran_jurnal)
+2026-10-09 14:02:23,062 | INFO | [75a833f3] Proses convert selesai
+2026-10-09 14:02:25,906 | INFO | [75a833f3] File siap | Size: 5933 bytes | Nama: hasil_bukpot_jurnal_keluaran_216c78cf.xlsx
+2026-10-09 14:44:18,677 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_f11a3784.xlsx
+2026-10-09 15:14:18,865 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_216c78cf.xlsx
+2026-10-09 16:44:19,153 | INFO | [cleanup] Job JSON dihapus: 0bcb2bf3.json
+2026-10-09 17:14:19,345 | INFO | [cleanup] Job JSON dihapus: 75a833f3.json
+2026-10-15 10:09:31,958 | INFO | Upload request from IP: 127.0.0.1
+2026-10-15 10:09:31,984 | INFO | [de9a8554] Total PDF diterima: 1 | mode: keluaran_jurnal
+2026-10-15 10:09:31,985 | INFO | [de9a8554] Proses convert dimulai (1 file, mode=keluaran_jurnal)
+2026-10-15 10:09:32,715 | INFO | [de9a8554] Proses convert selesai
+2026-10-15 10:09:33,941 | INFO | [de9a8554] File siap | Size: 5801 bytes | Nama: hasil_bukpot_jurnal_keluaran_fb66e5a0.xlsx
+2026-10-15 10:11:47,387 | INFO | Upload request from IP: 127.0.0.1
+2026-10-15 10:11:47,393 | INFO | [884a60cc] Total PDF diterima: 1 | mode: jurnal
+2026-10-15 10:11:47,395 | INFO | [884a60cc] Proses convert dimulai (1 file, mode=jurnal)
+2026-10-15 10:11:47,749 | INFO | [884a60cc] Proses convert selesai
+2026-10-15 10:11:48,638 | INFO | [884a60cc] File siap | Size: 5700 bytes | Nama: hasil_bukpot_jurnal_masukan_42f182ca.xlsx
+2026-10-15 10:51:17,118 | INFO | Upload request from IP: 127.0.0.1
+2026-10-15 10:51:18,800 | INFO | [caa5f257] Total PDF diterima: 26 | mode: jurnal
+2026-10-15 10:51:18,801 | INFO | [caa5f257] Proses convert dimulai (26 file, mode=jurnal)
+2026-10-15 10:51:25,648 | INFO | [caa5f257] Proses convert selesai
+2026-10-15 10:51:26,915 | INFO | [caa5f257] File siap | Size: 8466 bytes | Nama: hasil_bukpot_jurnal_masukan_8000d1f9.xlsx
+2026-10-15 11:14:58,033 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_42f182ca.xlsx
+2026-10-15 11:14:58,034 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_fb66e5a0.xlsx
+2026-10-15 11:59:58,321 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_8000d1f9.xlsx
+2026-10-15 13:14:58,805 | INFO | [cleanup] Job JSON dihapus: de9a8554.json
+2026-10-15 13:14:58,806 | INFO | [cleanup] Job JSON dihapus: 884a60cc.json
+2026-10-15 13:59:58,973 | INFO | [cleanup] Job JSON dihapus: caa5f257.json
+2026-10-16 08:27:50,457 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 08:27:50,518 | INFO | [6594f518] Total PDF diterima: 1 | mode: keluaran_jurnal
+2026-10-16 08:27:50,520 | INFO | [6594f518] Proses convert dimulai (1 file, mode=keluaran_jurnal)
+2026-10-16 08:27:51,217 | INFO | [6594f518] Proses convert selesai
+2026-10-16 08:27:52,207 | INFO | [6594f518] File siap | Size: 5730 bytes | Nama: hasil_bukpot_jurnal_keluaran_9821a141.xlsx
+2026-10-16 08:39:13,158 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 08:39:13,164 | INFO | [a22f3a85] Total PDF diterima: 1 | mode: jurnal
+2026-10-16 08:39:13,166 | INFO | [a22f3a85] Proses convert dimulai (1 file, mode=jurnal)
+2026-10-16 08:39:13,552 | INFO | [a22f3a85] Proses convert selesai
+2026-10-16 08:39:15,317 | INFO | [a22f3a85] File siap | Size: 5586 bytes | Nama: hasil_bukpot_jurnal_masukan_6bfb00b2.xlsx
+2026-10-16 08:40:09,714 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 08:40:09,745 | INFO | [845d95b9] Total PDF diterima: 2 | mode: jurnal
+2026-10-16 08:40:09,747 | INFO | [845d95b9] Proses convert dimulai (2 file, mode=jurnal)
+2026-10-16 08:40:10,385 | INFO | [845d95b9] Proses convert selesai
+2026-10-16 08:40:11,723 | INFO | [845d95b9] File siap | Size: 5782 bytes | Nama: hasil_bukpot_jurnal_masukan_6ea25dc8.xlsx
+2026-10-16 08:47:26,574 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 08:47:26,601 | INFO | [063b6256] Total PDF diterima: 9 | mode: jurnal
+2026-10-16 08:47:26,602 | INFO | [063b6256] Proses convert dimulai (9 file, mode=jurnal)
+2026-10-16 08:47:29,926 | INFO | [063b6256] Proses convert selesai
+2026-10-16 08:47:31,231 | INFO | [063b6256] File siap | Size: 6478 bytes | Nama: hasil_bukpot_jurnal_masukan_5d8c149e.xlsx
+2026-10-16 09:03:14,160 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 09:03:14,217 | INFO | [83287de8] Total PDF diterima: 14 | mode: jurnal
+2026-10-16 09:03:14,219 | INFO | [83287de8] Proses convert dimulai (14 file, mode=jurnal)
+2026-10-16 09:03:17,928 | INFO | [83287de8] Proses convert selesai
+2026-10-16 09:03:19,034 | INFO | [83287de8] File siap | Size: 7017 bytes | Nama: hasil_bukpot_jurnal_masukan_cdd89d6b.xlsx
+2026-10-16 09:06:29,207 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 09:06:29,237 | INFO | [0190bec0] Total PDF diterima: 10 | mode: jurnal
+2026-10-16 09:06:29,238 | INFO | [0190bec0] Proses convert dimulai (10 file, mode=jurnal)
+2026-10-16 09:06:31,872 | INFO | [0190bec0] Proses convert selesai
+2026-10-16 09:06:33,324 | INFO | [0190bec0] File siap | Size: 6689 bytes | Nama: hasil_bukpot_jurnal_masukan_76a9dd3e.xlsx
+2026-10-16 09:12:08,294 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 09:12:08,303 | INFO | [ef0fc4e8] Total PDF diterima: 2 | mode: keluaran_jurnal
+2026-10-16 09:12:08,304 | INFO | [ef0fc4e8] Proses convert dimulai (2 file, mode=keluaran_jurnal)
+2026-10-16 09:12:08,830 | INFO | [ef0fc4e8] Proses convert selesai
+2026-10-16 09:12:10,004 | INFO | [ef0fc4e8] File siap | Size: 5928 bytes | Nama: hasil_bukpot_jurnal_keluaran_34ef9d2d.xlsx
+2026-10-16 09:14:52,695 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 09:14:52,702 | INFO | [1ef83bb7] Total PDF diterima: 1 | mode: jurnal
+2026-10-16 09:14:52,703 | INFO | [1ef83bb7] Proses convert dimulai (1 file, mode=jurnal)
+2026-10-16 09:14:52,964 | INFO | [1ef83bb7] Proses convert selesai
+2026-10-16 09:14:53,919 | INFO | [1ef83bb7] File siap | Size: 5589 bytes | Nama: hasil_bukpot_jurnal_masukan_b5640dd6.xlsx
+2026-10-16 09:16:32,745 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 09:16:32,749 | INFO | [70a98e9a] Total PDF diterima: 1 | mode: jurnal
+2026-10-16 09:16:32,750 | INFO | [70a98e9a] Proses convert dimulai (1 file, mode=jurnal)
+2026-10-16 09:16:33,149 | INFO | [70a98e9a] Proses convert selesai
+2026-10-16 09:16:33,882 | INFO | [70a98e9a] File siap | Size: 5587 bytes | Nama: hasil_bukpot_jurnal_masukan_245b6788.xlsx
+2026-10-16 09:27:05,162 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 09:27:06,198 | INFO | [6eea79a2] Total PDF diterima: 34 | mode: jurnal
+2026-10-16 09:27:06,200 | INFO | [6eea79a2] Proses convert dimulai (34 file, mode=jurnal)
+2026-10-16 09:27:14,802 | INFO | [6eea79a2] Proses convert selesai
+2026-10-16 09:27:16,028 | INFO | [6eea79a2] File siap | Size: 8521 bytes | Nama: hasil_bukpot_jurnal_masukan_9da12b46.xlsx
+2026-10-16 09:30:04,817 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_9821a141.xlsx
+2026-10-16 09:45:04,874 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_6bfb00b2.xlsx
+2026-10-16 09:45:04,875 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_6ea25dc8.xlsx
+2026-10-16 09:47:45,833 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 09:47:45,973 | INFO | [c79f5761] Total PDF diterima: 54 | mode: jurnal
+2026-10-16 09:47:45,975 | INFO | [c79f5761] Proses convert dimulai (54 file, mode=jurnal)
+2026-10-16 09:48:00,788 | INFO | [c79f5761] Proses convert selesai
+2026-10-16 09:48:01,512 | INFO | [c79f5761] File siap | Size: 10046 bytes | Nama: hasil_bukpot_jurnal_masukan_1ac7fd64.xlsx
+2026-10-16 09:56:23,113 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 09:56:23,146 | INFO | [42c7a50e] Total PDF diterima: 16 | mode: keluaran_jurnal
+2026-10-16 09:56:23,147 | INFO | [42c7a50e] Proses convert dimulai (16 file, mode=keluaran_jurnal)
+2026-10-16 09:56:27,419 | INFO | [42c7a50e] Proses convert selesai
+2026-10-16 09:56:28,198 | INFO | [42c7a50e] File siap | Size: 7161 bytes | Nama: hasil_bukpot_jurnal_keluaran_893f9d11.xlsx
+2026-10-16 10:00:04,902 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_5d8c149e.xlsx
+2026-10-16 10:04:01,879 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 10:04:01,885 | INFO | [10b1984b] Total PDF diterima: 1 | mode: keluaran_jurnal
+2026-10-16 10:04:01,887 | INFO | [10b1984b] Proses convert dimulai (1 file, mode=keluaran_jurnal)
+2026-10-16 10:04:02,156 | INFO | [10b1984b] Proses convert selesai
+2026-10-16 10:04:03,433 | INFO | [10b1984b] File siap | Size: 5768 bytes | Nama: hasil_bukpot_jurnal_keluaran_1d4f1f20.xlsx
+2026-10-16 10:13:53,532 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 10:13:53,555 | INFO | [d0780e85] Total PDF diterima: 15 | mode: jurnal
+2026-10-16 10:13:53,556 | INFO | [d0780e85] Proses convert dimulai (15 file, mode=jurnal)
+2026-10-16 10:13:57,304 | INFO | [d0780e85] Proses convert selesai
+2026-10-16 10:13:58,788 | INFO | [d0780e85] File siap | Size: 7386 bytes | Nama: hasil_bukpot_jurnal_masukan_e6fd9fb5.xlsx
+2026-10-16 10:15:04,955 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_76a9dd3e.xlsx
+2026-10-16 10:15:04,956 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_34ef9d2d.xlsx
+2026-10-16 10:15:04,956 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_cdd89d6b.xlsx
+2026-10-16 10:15:04,957 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_b5640dd6.xlsx
+2026-10-16 10:19:08,175 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 10:19:08,181 | INFO | [a2f91324] Total PDF diterima: 1 | mode: jurnal
+2026-10-16 10:19:08,182 | INFO | [a2f91324] Proses convert dimulai (1 file, mode=jurnal)
+2026-10-16 10:19:08,459 | INFO | [a2f91324] Proses convert selesai
+2026-10-16 10:19:09,447 | INFO | [a2f91324] File siap | Size: 5648 bytes | Nama: hasil_bukpot_jurnal_masukan_8f4e54c7.xlsx
+2026-10-16 10:26:28,024 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 10:26:28,088 | INFO | [3ffdc97f] Total PDF diterima: 26 | mode: jurnal
+2026-10-16 10:26:28,089 | INFO | [3ffdc97f] Proses convert dimulai (26 file, mode=jurnal)
+2026-10-16 10:26:35,146 | INFO | [3ffdc97f] Proses convert selesai
+2026-10-16 10:26:36,299 | INFO | [3ffdc97f] File siap | Size: 8484 bytes | Nama: hasil_bukpot_jurnal_masukan_90b978e4.xlsx
+2026-10-16 10:29:24,905 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 10:29:24,953 | INFO | [5d8bf3ff] Total PDF diterima: 24 | mode: jurnal
+2026-10-16 10:29:24,954 | INFO | [5d8bf3ff] Proses convert dimulai (24 file, mode=jurnal)
+2026-10-16 10:29:30,949 | INFO | [5d8bf3ff] Proses convert selesai
+2026-10-16 10:29:32,316 | INFO | [5d8bf3ff] File siap | Size: 8287 bytes | Nama: hasil_bukpot_jurnal_masukan_0b00459d.xlsx
+2026-10-16 10:30:05,058 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_245b6788.xlsx
+2026-10-16 10:30:05,058 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_9da12b46.xlsx
+2026-10-16 10:35:23,025 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 10:35:23,066 | INFO | [7986277e] Total PDF diterima: 33 | mode: jurnal
+2026-10-16 10:35:23,067 | INFO | [7986277e] Proses convert dimulai (33 file, mode=jurnal)
+2026-10-16 10:35:31,309 | INFO | [7986277e] Proses convert selesai
+2026-10-16 10:35:32,715 | INFO | [7986277e] File siap | Size: 9086 bytes | Nama: hasil_bukpot_jurnal_masukan_bb86160b.xlsx
+2026-10-16 10:40:08,896 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 10:40:08,902 | INFO | [622dcb81] Total PDF diterima: 1 | mode: keluaran_jurnal
+2026-10-16 10:40:08,903 | INFO | [622dcb81] Proses convert dimulai (1 file, mode=keluaran_jurnal)
+2026-10-16 10:40:09,175 | INFO | [622dcb81] Proses convert selesai
+2026-10-16 10:40:09,870 | INFO | [622dcb81] File siap | Size: 5756 bytes | Nama: hasil_bukpot_jurnal_keluaran_6a1fd909.xlsx
+2026-10-16 10:50:34,436 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 10:50:34,575 | INFO | [41fda411] Total PDF diterima: 81 | mode: jurnal
+2026-10-16 10:50:34,577 | INFO | [41fda411] Proses convert dimulai (81 file, mode=jurnal)
+2026-10-16 10:50:54,943 | INFO | [41fda411] Proses convert selesai
+2026-10-16 10:50:56,596 | INFO | [41fda411] File siap | Size: 12874 bytes | Nama: hasil_bukpot_jurnal_masukan_6a57f87b.xlsx
+2026-10-16 10:57:14,567 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 10:57:14,631 | INFO | [b67c9284] Total PDF diterima: 53 | mode: jurnal
+2026-10-16 10:57:14,632 | INFO | [b67c9284] Proses convert dimulai (53 file, mode=jurnal)
+2026-10-16 10:57:27,898 | INFO | [b67c9284] Proses convert selesai
+2026-10-16 10:57:29,881 | INFO | [b67c9284] File siap | Size: 10554 bytes | Nama: hasil_bukpot_jurnal_masukan_faee007b.xlsx
+2026-10-16 11:00:05,197 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_893f9d11.xlsx
+2026-10-16 11:00:05,198 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_1ac7fd64.xlsx
+2026-10-16 11:09:06,297 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 11:09:06,404 | INFO | [09d28229] Total PDF diterima: 73 | mode: jurnal
+2026-10-16 11:09:06,406 | INFO | [09d28229] Proses convert dimulai (73 file, mode=jurnal)
+2026-10-16 11:09:24,846 | INFO | [09d28229] Proses convert selesai
+2026-10-16 11:09:26,779 | INFO | [09d28229] File siap | Size: 13107 bytes | Nama: hasil_bukpot_jurnal_masukan_7984f55c.xlsx
+2026-10-16 11:15:05,291 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_1d4f1f20.xlsx
+2026-10-16 11:15:05,292 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_e6fd9fb5.xlsx
+2026-10-16 11:18:39,733 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 11:18:39,850 | INFO | [91bdeaee] Total PDF diterima: 80 | mode: jurnal
+2026-10-16 11:18:39,851 | INFO | [91bdeaee] Proses convert dimulai (80 file, mode=jurnal)
+2026-10-16 11:19:00,106 | INFO | [91bdeaee] Proses convert selesai
+2026-10-16 11:19:00,884 | INFO | [91bdeaee] File siap | Size: 13815 bytes | Nama: hasil_bukpot_jurnal_masukan_08e971dc.xlsx
+2026-10-16 11:24:44,353 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 11:24:44,468 | INFO | [c086a00d] Total PDF diterima: 62 | mode: jurnal
+2026-10-16 11:24:44,469 | INFO | [c086a00d] Proses convert dimulai (62 file, mode=jurnal)
+2026-10-16 11:25:00,119 | INFO | [c086a00d] Proses convert selesai
+2026-10-16 11:25:01,608 | INFO | [c086a00d] File siap | Size: 11853 bytes | Nama: hasil_bukpot_jurnal_masukan_d3de4841.xlsx
+2026-10-16 11:30:05,385 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_0b00459d.xlsx
+2026-10-16 11:30:05,386 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_8f4e54c7.xlsx
+2026-10-16 11:30:05,386 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_90b978e4.xlsx
+2026-10-16 11:30:05,389 | INFO | [cleanup] Job JSON dihapus: 6594f518.json
+2026-10-16 11:45:05,463 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_bb86160b.xlsx
+2026-10-16 11:45:05,463 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_6a1fd909.xlsx
+2026-10-16 11:45:05,465 | INFO | [cleanup] Job JSON dihapus: a22f3a85.json
+2026-10-16 11:45:05,466 | INFO | [cleanup] Job JSON dihapus: 845d95b9.json
+2026-10-16 12:00:05,553 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_faee007b.xlsx
+2026-10-16 12:00:05,554 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_6a57f87b.xlsx
+2026-10-16 12:00:05,558 | INFO | [cleanup] Job JSON dihapus: 063b6256.json
+2026-10-16 12:15:05,649 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_7984f55c.xlsx
+2026-10-16 12:15:05,652 | INFO | [cleanup] Job JSON dihapus: 0190bec0.json
+2026-10-16 12:15:05,652 | INFO | [cleanup] Job JSON dihapus: 83287de8.json
+2026-10-16 12:15:05,652 | INFO | [cleanup] Job JSON dihapus: 1ef83bb7.json
+2026-10-16 12:15:05,653 | INFO | [cleanup] Job JSON dihapus: ef0fc4e8.json
+2026-10-16 12:30:05,753 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_08e971dc.xlsx
+2026-10-16 12:30:05,753 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_d3de4841.xlsx
+2026-10-16 12:30:05,754 | INFO | [cleanup] Job JSON dihapus: 70a98e9a.json
+2026-10-16 12:30:05,755 | INFO | [cleanup] Job JSON dihapus: 6eea79a2.json
+2026-10-16 13:00:05,809 | INFO | [cleanup] Job JSON dihapus: c79f5761.json
+2026-10-16 13:00:05,810 | INFO | [cleanup] Job JSON dihapus: 42c7a50e.json
+2026-10-16 13:08:41,961 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 13:08:41,975 | INFO | [ab927f37] Total PDF diterima: 4 | mode: jurnal
+2026-10-16 13:08:41,976 | INFO | [ab927f37] Proses convert dimulai (4 file, mode=jurnal)
+2026-10-16 13:08:43,003 | INFO | [ab927f37] Proses convert selesai
+2026-10-16 13:08:44,100 | INFO | [ab927f37] File siap | Size: 6064 bytes | Nama: hasil_bukpot_jurnal_masukan_120f2a87.xlsx
+2026-10-16 13:14:55,605 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 13:14:55,622 | INFO | [53b88b8a] Total PDF diterima: 5 | mode: jurnal
+2026-10-16 13:14:55,623 | INFO | [53b88b8a] Proses convert dimulai (5 file, mode=jurnal)
+2026-10-16 13:14:56,893 | INFO | [53b88b8a] Proses convert selesai
+2026-10-16 13:14:57,934 | INFO | [53b88b8a] File siap | Size: 6210 bytes | Nama: hasil_bukpot_jurnal_masukan_ff3e20f4.xlsx
+2026-10-16 13:15:05,906 | INFO | [cleanup] Job JSON dihapus: d0780e85.json
+2026-10-16 13:15:05,907 | INFO | [cleanup] Job JSON dihapus: 10b1984b.json
+2026-10-16 13:17:13,664 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 13:17:13,670 | INFO | [af1bc324] Total PDF diterima: 1 | mode: jurnal
+2026-10-16 13:17:13,671 | INFO | [af1bc324] Proses convert dimulai (1 file, mode=jurnal)
+2026-10-16 13:17:13,994 | INFO | [af1bc324] Proses convert selesai
+2026-10-16 13:17:14,837 | INFO | [af1bc324] File siap | Size: 5742 bytes | Nama: hasil_bukpot_jurnal_masukan_dff9a867.xlsx
+2026-10-16 13:30:05,925 | INFO | [cleanup] Job JSON dihapus: 3ffdc97f.json
+2026-10-16 13:30:05,925 | INFO | [cleanup] Job JSON dihapus: 5d8bf3ff.json
+2026-10-16 13:30:05,926 | INFO | [cleanup] Job JSON dihapus: a2f91324.json
+2026-10-16 13:38:05,022 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 13:38:05,028 | INFO | [cecafcfb] Total PDF diterima: 1 | mode: jurnal
+2026-10-16 13:38:05,040 | INFO | [cecafcfb] Proses convert dimulai (1 file, mode=jurnal)
+2026-10-16 13:38:05,305 | INFO | [cecafcfb] Proses convert selesai
+2026-10-16 13:38:06,583 | INFO | [cecafcfb] File siap | Size: 5598 bytes | Nama: hasil_bukpot_jurnal_masukan_7b171366.xlsx
+2026-10-16 13:42:14,811 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 13:42:14,817 | INFO | [8e6b38d7] Total PDF diterima: 1 | mode: jurnal
+2026-10-16 13:42:14,819 | INFO | [8e6b38d7] Proses convert dimulai (1 file, mode=jurnal)
+2026-10-16 13:42:15,085 | INFO | [8e6b38d7] Proses convert selesai
+2026-10-16 13:42:16,391 | INFO | [8e6b38d7] File siap | Size: 5592 bytes | Nama: hasil_bukpot_jurnal_masukan_793fa707.xlsx
+2026-10-16 13:43:39,685 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 13:43:39,691 | INFO | [ecfe403e] Total PDF diterima: 1 | mode: jurnal
+2026-10-16 13:43:39,692 | INFO | [ecfe403e] Proses convert dimulai (1 file, mode=jurnal)
+2026-10-16 13:43:39,965 | INFO | [ecfe403e] Proses convert selesai
+2026-10-16 13:43:40,631 | INFO | [ecfe403e] File siap | Size: 5584 bytes | Nama: hasil_bukpot_jurnal_masukan_c236ffe6.xlsx
+2026-10-16 13:44:18,664 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 13:44:18,671 | INFO | [c2afb970] Total PDF diterima: 1 | mode: jurnal
+2026-10-16 13:44:18,672 | INFO | [c2afb970] Proses convert dimulai (1 file, mode=jurnal)
+2026-10-16 13:44:18,992 | INFO | [c2afb970] Proses convert selesai
+2026-10-16 13:44:19,468 | INFO | [c2afb970] File siap | Size: 5730 bytes | Nama: hasil_bukpot_jurnal_masukan_f2689232.xlsx
+2026-10-16 13:45:05,977 | INFO | [cleanup] Job JSON dihapus: 7986277e.json
+2026-10-16 13:45:05,977 | INFO | [cleanup] Job JSON dihapus: 622dcb81.json
+2026-10-16 13:45:21,025 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 13:45:21,034 | INFO | [b00e250c] Total PDF diterima: 2 | mode: jurnal
+2026-10-16 13:45:21,035 | INFO | [b00e250c] Proses convert dimulai (2 file, mode=jurnal)
+2026-10-16 13:45:21,541 | INFO | [b00e250c] Proses convert selesai
+2026-10-16 13:45:22,989 | INFO | [b00e250c] File siap | Size: 5826 bytes | Nama: hasil_bukpot_jurnal_masukan_a5476e33.xlsx
+2026-10-16 13:50:46,751 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 13:50:46,781 | INFO | [a2e5b844] Total PDF diterima: 10 | mode: jurnal
+2026-10-16 13:50:46,782 | INFO | [a2e5b844] Proses convert dimulai (10 file, mode=jurnal)
+2026-10-16 13:50:49,376 | INFO | [a2e5b844] Proses convert selesai
+2026-10-16 13:50:49,935 | INFO | [a2e5b844] File siap | Size: 6883 bytes | Nama: hasil_bukpot_jurnal_masukan_ca5f9d21.xlsx
+2026-10-16 13:53:03,896 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 13:53:03,915 | INFO | [155f146c] Total PDF diterima: 6 | mode: jurnal
+2026-10-16 13:53:03,916 | INFO | [155f146c] Proses convert dimulai (6 file, mode=jurnal)
+2026-10-16 13:53:05,483 | INFO | [155f146c] Proses convert selesai
+2026-10-16 13:53:06,374 | INFO | [155f146c] File siap | Size: 6356 bytes | Nama: hasil_bukpot_jurnal_masukan_d5111596.xlsx
+2026-10-16 14:00:06,002 | INFO | [cleanup] Job JSON dihapus: b67c9284.json
+2026-10-16 14:00:06,002 | INFO | [cleanup] Job JSON dihapus: 41fda411.json
+2026-10-16 14:15:06,091 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_120f2a87.xlsx
+2026-10-16 14:15:06,092 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_ff3e20f4.xlsx
+2026-10-16 14:15:06,093 | INFO | [cleanup] Job JSON dihapus: 09d28229.json
+2026-10-16 14:18:02,200 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 14:18:02,211 | INFO | [43c35c4c] Total PDF diterima: 3 | mode: jurnal
+2026-10-16 14:18:02,212 | INFO | [43c35c4c] Proses convert dimulai (3 file, mode=jurnal)
+2026-10-16 14:18:02,935 | INFO | [43c35c4c] Proses convert selesai
+2026-10-16 14:18:04,106 | INFO | [43c35c4c] File siap | Size: 5780 bytes | Nama: hasil_bukpot_jurnal_masukan_c1249639.xlsx
+2026-10-16 14:19:47,271 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 14:19:47,284 | INFO | [2053825c] Total PDF diterima: 7 | mode: jurnal
+2026-10-16 14:19:47,285 | INFO | [2053825c] Proses convert dimulai (7 file, mode=jurnal)
+2026-10-16 14:19:49,048 | INFO | [2053825c] Proses convert selesai
+2026-10-16 14:19:50,253 | INFO | [2053825c] File siap | Size: 6168 bytes | Nama: hasil_bukpot_jurnal_masukan_2af8b8eb.xlsx
+2026-10-16 14:30:06,133 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_dff9a867.xlsx
+2026-10-16 14:30:06,134 | INFO | [cleanup] Job JSON dihapus: 91bdeaee.json
+2026-10-16 14:30:06,135 | INFO | [cleanup] Job JSON dihapus: c086a00d.json
+2026-10-16 14:30:43,444 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 14:30:43,456 | INFO | [0e0bf468] Total PDF diterima: 3 | mode: jurnal
+2026-10-16 14:30:43,457 | INFO | [0e0bf468] Proses convert dimulai (3 file, mode=jurnal)
+2026-10-16 14:30:44,251 | INFO | [0e0bf468] Proses convert selesai
+2026-10-16 14:30:45,052 | INFO | [0e0bf468] File siap | Size: 5909 bytes | Nama: hasil_bukpot_jurnal_masukan_efd762d5.xlsx
+2026-10-16 14:35:17,483 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 14:35:17,488 | INFO | [c939053f] Total PDF diterima: 2 | mode: keluaran_jurnal
+2026-10-16 14:35:17,488 | INFO | [c939053f] Proses convert dimulai (2 file, mode=keluaran_jurnal)
+2026-10-16 14:35:17,976 | INFO | [c939053f] Proses convert selesai
+2026-10-16 14:35:19,369 | INFO | [c939053f] File siap | Size: 5779 bytes | Nama: hasil_bukpot_jurnal_keluaran_0e49c36d.xlsx
+2026-10-16 14:36:35,589 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 14:36:35,598 | INFO | [00ff8620] Total PDF diterima: 2 | mode: keluaran_jurnal
+2026-10-16 14:36:35,599 | INFO | [00ff8620] Proses convert dimulai (2 file, mode=keluaran_jurnal)
+2026-10-16 14:36:36,234 | INFO | [00ff8620] Proses convert selesai
+2026-10-16 14:36:37,392 | INFO | [00ff8620] File siap | Size: 5778 bytes | Nama: hasil_bukpot_jurnal_keluaran_790bf11a.xlsx
+2026-10-16 14:38:29,487 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 14:38:29,502 | INFO | [d144897b] Total PDF diterima: 5 | mode: keluaran_jurnal
+2026-10-16 14:38:29,504 | INFO | [d144897b] Proses convert dimulai (5 file, mode=keluaran_jurnal)
+2026-10-16 14:38:30,744 | INFO | [d144897b] Proses convert selesai
+2026-10-16 14:38:31,509 | INFO | [d144897b] File siap | Size: 6112 bytes | Nama: hasil_bukpot_jurnal_keluaran_ee8d5a89.xlsx
+2026-10-16 14:45:06,208 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_793fa707.xlsx
+2026-10-16 14:45:06,208 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_7b171366.xlsx
+2026-10-16 14:45:06,209 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_c236ffe6.xlsx
+2026-10-16 14:45:06,210 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_f2689232.xlsx
+2026-10-16 14:49:03,250 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 14:49:03,259 | INFO | [21c8628b] Total PDF diterima: 2 | mode: jurnal
+2026-10-16 14:49:03,260 | INFO | [21c8628b] Proses convert dimulai (2 file, mode=jurnal)
+2026-10-16 14:49:03,807 | INFO | [21c8628b] Proses convert selesai
+2026-10-16 14:49:04,748 | INFO | [21c8628b] File siap | Size: 5815 bytes | Nama: hasil_bukpot_jurnal_masukan_024334d3.xlsx
+2026-10-16 14:54:31,509 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 14:54:31,532 | INFO | [fbe9514c] Total PDF diterima: 8 | mode: jurnal
+2026-10-16 14:54:31,534 | INFO | [fbe9514c] Proses convert dimulai (8 file, mode=jurnal)
+2026-10-16 14:54:33,533 | INFO | [fbe9514c] Proses convert selesai
+2026-10-16 14:54:34,363 | INFO | [fbe9514c] File siap | Size: 6408 bytes | Nama: hasil_bukpot_jurnal_masukan_0d895872.xlsx
+2026-10-16 15:00:06,267 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_a5476e33.xlsx
+2026-10-16 15:00:06,267 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_d5111596.xlsx
+2026-10-16 15:00:06,268 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_ca5f9d21.xlsx
+2026-10-16 15:01:21,746 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 15:01:21,762 | INFO | [b829c4f6] Total PDF diterima: 5 | mode: jurnal
+2026-10-16 15:01:21,763 | INFO | [b829c4f6] Proses convert dimulai (5 file, mode=jurnal)
+2026-10-16 15:01:23,024 | INFO | [b829c4f6] Proses convert selesai
+2026-10-16 15:01:23,876 | INFO | [b829c4f6] File siap | Size: 6100 bytes | Nama: hasil_bukpot_jurnal_masukan_11c03c5f.xlsx
+2026-10-16 15:03:57,537 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 15:03:57,558 | INFO | [eda694c3] Total PDF diterima: 8 | mode: jurnal
+2026-10-16 15:03:57,559 | INFO | [eda694c3] Proses convert dimulai (8 file, mode=jurnal)
+2026-10-16 15:03:59,576 | INFO | [eda694c3] Proses convert selesai
+2026-10-16 15:04:00,560 | INFO | [eda694c3] File siap | Size: 6394 bytes | Nama: hasil_bukpot_jurnal_masukan_1f812159.xlsx
+2026-10-16 15:30:06,431 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_2af8b8eb.xlsx
+2026-10-16 15:30:06,431 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_c1249639.xlsx
+2026-10-16 15:45:06,526 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_efd762d5.xlsx
+2026-10-16 15:45:06,526 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_790bf11a.xlsx
+2026-10-16 15:45:06,527 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_0e49c36d.xlsx
+2026-10-16 15:45:06,527 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_ee8d5a89.xlsx
+2026-10-16 16:00:06,577 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_024334d3.xlsx
+2026-10-16 16:00:06,578 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_0d895872.xlsx
+2026-10-16 16:15:06,681 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_1f812159.xlsx
+2026-10-16 16:15:06,682 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_11c03c5f.xlsx
+2026-10-16 16:15:06,684 | INFO | [cleanup] Job JSON dihapus: ab927f37.json
+2026-10-16 16:15:06,684 | INFO | [cleanup] Job JSON dihapus: 53b88b8a.json
+2026-10-16 16:30:06,788 | INFO | [cleanup] Job JSON dihapus: af1bc324.json
+2026-10-16 16:45:06,865 | INFO | [cleanup] Job JSON dihapus: c2afb970.json
+2026-10-16 16:45:06,866 | INFO | [cleanup] Job JSON dihapus: cecafcfb.json
+2026-10-16 16:45:06,867 | INFO | [cleanup] Job JSON dihapus: ecfe403e.json
+2026-10-16 16:45:06,870 | INFO | [cleanup] Job JSON dihapus: 8e6b38d7.json
+2026-10-16 17:00:06,970 | INFO | [cleanup] Job JSON dihapus: 155f146c.json
+2026-10-16 17:00:06,970 | INFO | [cleanup] Job JSON dihapus: b00e250c.json
+2026-10-16 17:00:06,971 | INFO | [cleanup] Job JSON dihapus: a2e5b844.json
+2026-10-16 17:30:07,117 | INFO | [cleanup] Job JSON dihapus: 2053825c.json
+2026-10-16 17:30:07,118 | INFO | [cleanup] Job JSON dihapus: 43c35c4c.json
+2026-10-16 17:45:07,218 | INFO | [cleanup] Job JSON dihapus: 0e0bf468.json
+2026-10-16 17:45:07,218 | INFO | [cleanup] Job JSON dihapus: c939053f.json
+2026-10-16 17:45:07,219 | INFO | [cleanup] Job JSON dihapus: 00ff8620.json
+2026-10-16 17:45:07,220 | INFO | [cleanup] Job JSON dihapus: d144897b.json
+2026-10-16 18:00:07,290 | INFO | [cleanup] Job JSON dihapus: fbe9514c.json
+2026-10-16 18:00:07,290 | INFO | [cleanup] Job JSON dihapus: 21c8628b.json
+2026-10-16 18:15:07,365 | INFO | [cleanup] Job JSON dihapus: b829c4f6.json
+2026-10-16 18:15:07,366 | INFO | [cleanup] Job JSON dihapus: eda694c3.json
+2026-11-17 13:35:44,976 | INFO | Upload request from IP: 127.0.0.1
+2026-11-17 13:35:45,053 | INFO | [6e6381bb] Total PDF diterima: 21 | mode: jurnal
+2026-11-17 13:35:45,055 | INFO | [6e6381bb] Proses convert dimulai (21 file, mode=jurnal)
+2026-11-17 13:35:53,076 | INFO | [6e6381bb] Proses convert selesai
+2026-11-17 13:35:54,198 | INFO | [6e6381bb] File siap | Size: 7926 bytes | Nama: hasil_bukpot_jurnal_masukan_22b7dcf1.xlsx
+2026-11-17 13:58:34,673 | INFO | Upload request from IP: 127.0.0.1
+2026-11-17 13:58:34,694 | INFO | [ff45456f] Total PDF diterima: 14 | mode: keluaran_jurnal
+2026-11-17 13:58:34,695 | INFO | [ff45456f] Proses convert dimulai (14 file, mode=keluaran_jurnal)
+2026-11-17 13:58:39,698 | INFO | [ff45456f] Proses convert selesai
+2026-11-17 13:58:41,106 | INFO | [ff45456f] File siap | Size: 7476 bytes | Nama: hasil_bukpot_jurnal_keluaran_06bb51d1.xlsx
+2026-11-17 14:02:29,800 | INFO | Upload request from IP: 127.0.0.1
+2026-11-17 14:02:29,805 | INFO | [3eda243e] Total PDF diterima: 2 | mode: keluaran_jurnal
+2026-11-17 14:02:29,806 | INFO | [3eda243e] Proses convert dimulai (2 file, mode=keluaran_jurnal)
+2026-11-17 14:02:30,621 | INFO | [3eda243e] Proses convert selesai
+2026-11-17 14:02:31,522 | INFO | [3eda243e] File siap | Size: 5920 bytes | Nama: hasil_bukpot_jurnal_keluaran_3d921209.xlsx
+2026-11-17 14:07:38,507 | INFO | Upload request from IP: 127.0.0.1
+2026-11-17 14:07:38,513 | INFO | [1a49e965] Total PDF diterima: 3 | mode: jurnal
+2026-11-17 14:07:38,514 | INFO | [1a49e965] Proses convert dimulai (3 file, mode=jurnal)
+2026-11-17 14:07:39,563 | INFO | [1a49e965] Proses convert selesai
+2026-11-17 14:07:40,537 | INFO | [1a49e965] File siap | Size: 5888 bytes | Nama: hasil_bukpot_jurnal_masukan_35167fb6.xlsx
+2026-11-17 14:15:36,407 | INFO | Upload request from IP: 127.0.0.1
+2026-11-17 14:15:36,433 | INFO | [018a37ce] Total PDF diterima: 3 | mode: keluaran_jurnal
+2026-11-17 14:15:36,434 | INFO | [018a37ce] Proses convert dimulai (3 file, mode=keluaran_jurnal)
+2026-11-17 14:15:37,587 | INFO | [018a37ce] Proses convert selesai
+2026-11-17 14:15:38,818 | INFO | [018a37ce] File siap | Size: 5865 bytes | Nama: hasil_bukpot_jurnal_keluaran_72485b7a.xlsx
+2026-11-17 14:16:32,476 | INFO | Upload request from IP: 127.0.0.1
+2026-11-17 14:16:32,493 | INFO | [0c5c6fd9] Total PDF diterima: 1 | mode: jurnal
+2026-11-17 14:16:32,494 | INFO | [0c5c6fd9] Proses convert dimulai (1 file, mode=jurnal)
+2026-11-17 14:16:32,876 | INFO | [0c5c6fd9] Proses convert selesai
+2026-11-17 14:16:34,278 | INFO | [0c5c6fd9] File siap | Size: 5672 bytes | Nama: hasil_bukpot_jurnal_masukan_4fbd9ce0.xlsx
+2026-11-17 14:39:22,897 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_22b7dcf1.xlsx
+2026-11-17 14:56:59,168 | INFO | Upload request from IP: 127.0.0.1
+2026-11-17 14:56:59,220 | INFO | [0e0dc307] Total PDF diterima: 7 | mode: jurnal
+2026-11-17 14:56:59,221 | INFO | [0e0dc307] Proses convert dimulai (7 file, mode=jurnal)
+2026-11-17 14:57:01,819 | INFO | [0e0dc307] Proses convert selesai
+2026-11-17 14:57:02,832 | INFO | [0e0dc307] File siap | Size: 6322 bytes | Nama: hasil_bukpot_jurnal_masukan_f8e9b802.xlsx
+2026-11-17 14:57:57,928 | INFO | Upload request from IP: 127.0.0.1
+2026-11-17 14:57:57,934 | INFO | [ff057360] Total PDF diterima: 2 | mode: keluaran_jurnal
+2026-11-17 14:57:57,935 | INFO | [ff057360] Proses convert dimulai (2 file, mode=keluaran_jurnal)
+2026-11-17 14:57:58,786 | INFO | [ff057360] Proses convert selesai
+2026-11-17 14:57:59,849 | INFO | [ff057360] File siap | Size: 5987 bytes | Nama: hasil_bukpot_jurnal_keluaran_f7d21a93.xlsx
+2026-11-17 14:58:44,191 | INFO | Upload request from IP: 127.0.0.1
+2026-11-17 14:58:44,196 | INFO | [20dd318b] Total PDF diterima: 2 | mode: keluaran_jurnal
+2026-11-17 14:58:44,197 | INFO | [20dd318b] Proses convert dimulai (2 file, mode=keluaran_jurnal)
+2026-11-17 14:58:44,930 | INFO | [20dd318b] Proses convert selesai
+2026-11-17 14:58:46,257 | INFO | [20dd318b] File siap | Size: 5876 bytes | Nama: hasil_bukpot_jurnal_keluaran_38114bbb.xlsx
+2026-11-17 15:09:23,121 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_35167fb6.xlsx
+2026-11-17 15:09:23,121 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_06bb51d1.xlsx
+2026-11-17 15:09:23,121 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_3d921209.xlsx
+2026-11-17 15:24:23,221 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_72485b7a.xlsx
+2026-11-17 15:24:23,221 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_4fbd9ce0.xlsx
+2026-11-17 16:09:23,505 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_38114bbb.xlsx
+2026-11-17 16:09:23,505 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_f7d21a93.xlsx
+2026-11-17 16:09:23,505 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_f8e9b802.xlsx
+2026-11-17 16:39:23,725 | INFO | [cleanup] Job JSON dihapus: 6e6381bb.json
+2026-11-17 17:09:23,889 | INFO | [cleanup] Job JSON dihapus: ff45456f.json
+2026-11-17 17:09:23,890 | INFO | [cleanup] Job JSON dihapus: 1a49e965.json
+2026-11-17 17:09:23,890 | INFO | [cleanup] Job JSON dihapus: 3eda243e.json
+2026-11-17 17:24:23,985 | INFO | [cleanup] Job JSON dihapus: 018a37ce.json
+2026-11-17 17:24:23,986 | INFO | [cleanup] Job JSON dihapus: 0c5c6fd9.json
+2026-11-17 18:09:24,217 | INFO | [cleanup] Job JSON dihapus: 20dd318b.json
+2026-11-17 18:09:24,218 | INFO | [cleanup] Job JSON dihapus: ff057360.json
+2026-11-17 18:09:24,218 | INFO | [cleanup] Job JSON dihapus: 0e0dc307.json
+2026-11-18 13:03:31,023 | INFO | Upload request from IP: 127.0.0.1
+2026-11-18 13:03:31,114 | INFO | [d48fa287] Total PDF diterima: 8 | mode: jurnal
+2026-11-18 13:03:31,115 | INFO | [d48fa287] Proses convert dimulai (8 file, mode=jurnal)
+2026-11-18 13:03:35,376 | INFO | [d48fa287] Proses convert selesai
+2026-11-18 13:03:36,479 | INFO | [d48fa287] File siap | Size: 6506 bytes | Nama: hasil_bukpot_jurnal_masukan_8aef0df2.xlsx
+2026-11-18 13:09:47,453 | INFO | Upload request from IP: 127.0.0.1
+2026-11-18 13:09:47,536 | INFO | [6ebed80d] Total PDF diterima: 43 | mode: jurnal
+2026-11-18 13:09:47,537 | INFO | [6ebed80d] Proses convert dimulai (43 file, mode=jurnal)
+2026-11-18 13:10:03,284 | INFO | [6ebed80d] Proses convert selesai
+2026-11-18 13:10:06,225 | INFO | [6ebed80d] File siap | Size: 9359 bytes | Nama: hasil_bukpot_jurnal_masukan_3be0e065.xlsx
+2026-11-18 13:14:56,789 | INFO | Upload request from IP: 127.0.0.1
+2026-11-18 13:14:56,827 | INFO | [54f68bd4] Total PDF diterima: 9 | mode: keluaran_jurnal
+2026-11-18 13:14:56,828 | INFO | [54f68bd4] Proses convert dimulai (9 file, mode=keluaran_jurnal)
+2026-11-18 13:14:59,810 | INFO | [54f68bd4] Proses convert selesai
+2026-11-18 13:15:01,379 | INFO | [54f68bd4] File siap | Size: 6567 bytes | Nama: hasil_bukpot_jurnal_keluaran_632a4424.xlsx
+2026-11-18 13:19:49,427 | INFO | Upload request from IP: 127.0.0.1
+2026-11-18 13:19:49,438 | INFO | [33c0a9e1] Total PDF diterima: 6 | mode: jurnal
+2026-11-18 13:19:49,439 | INFO | [33c0a9e1] Proses convert dimulai (6 file, mode=jurnal)
+2026-11-18 13:19:51,604 | INFO | [33c0a9e1] Proses convert selesai
+2026-11-18 13:19:52,903 | INFO | [33c0a9e1] File siap | Size: 6216 bytes | Nama: hasil_bukpot_jurnal_masukan_1faf064c.xlsx
+2026-11-18 13:28:18,454 | INFO | Upload request from IP: 127.0.0.1
+2026-11-18 13:28:18,459 | INFO | [a1eb2889] Total PDF diterima: 2 | mode: keluaran_jurnal
+2026-11-18 13:28:18,460 | INFO | [a1eb2889] Proses convert dimulai (2 file, mode=keluaran_jurnal)
+2026-11-18 13:28:19,295 | INFO | [a1eb2889] Proses convert selesai
+2026-11-18 13:28:20,625 | INFO | [a1eb2889] File siap | Size: 5876 bytes | Nama: hasil_bukpot_jurnal_keluaran_fe6ceba4.xlsx
+2026-11-18 13:51:01,644 | INFO | Upload request from IP: 127.0.0.1
+2026-11-18 13:51:01,679 | INFO | [77d9c149] Total PDF diterima: 26 | mode: jurnal
+2026-11-18 13:51:01,680 | INFO | [77d9c149] Proses convert dimulai (26 file, mode=jurnal)
+2026-11-18 13:51:11,637 | INFO | [77d9c149] Proses convert selesai
+2026-11-18 13:51:13,072 | INFO | [77d9c149] File siap | Size: 8459 bytes | Nama: hasil_bukpot_jurnal_masukan_40b4e1c5.xlsx
+2026-11-18 14:05:27,153 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_8aef0df2.xlsx
+2026-11-18 14:20:27,249 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_1faf064c.xlsx
+2026-11-18 14:20:27,249 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_632a4424.xlsx
+2026-11-18 14:20:27,249 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_3be0e065.xlsx
+2026-11-18 14:31:40,915 | INFO | Upload request from IP: 127.0.0.1
+2026-11-18 14:31:40,919 | INFO | [ea7ea171] Total PDF diterima: 1 | mode: jurnal
+2026-11-18 14:31:40,920 | INFO | [ea7ea171] Proses convert dimulai (1 file, mode=jurnal)
+2026-11-18 14:31:41,303 | INFO | [ea7ea171] Proses convert selesai
+2026-11-18 14:31:43,048 | INFO | [ea7ea171] File siap | Size: 5570 bytes | Nama: hasil_bukpot_jurnal_masukan_abb8b8c2.xlsx
+2026-11-18 14:35:27,345 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_fe6ceba4.xlsx
+2026-11-18 14:59:41,106 | INFO | Upload request from IP: 127.0.0.1
+2026-11-18 14:59:41,183 | INFO | [aa083701] Total PDF diterima: 35 | mode: jurnal
+2026-11-18 14:59:41,184 | INFO | [aa083701] Proses convert dimulai (35 file, mode=jurnal)
+2026-11-18 14:59:53,561 | INFO | [aa083701] Proses convert selesai
+2026-11-18 14:59:54,928 | INFO | [aa083701] File siap | Size: 9491 bytes | Nama: hasil_bukpot_jurnal_masukan_4d2d4a64.xlsx
+2026-11-18 15:05:27,541 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_40b4e1c5.xlsx
+2026-11-18 15:35:27,729 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_abb8b8c2.xlsx
+2026-11-18 16:05:27,921 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_4d2d4a64.xlsx
+2026-11-18 16:05:27,921 | INFO | [cleanup] Job JSON dihapus: d48fa287.json
+2026-11-18 16:20:28,017 | INFO | [cleanup] Job JSON dihapus: 54f68bd4.json
+2026-11-18 16:20:28,017 | INFO | [cleanup] Job JSON dihapus: 6ebed80d.json
+2026-11-18 16:20:28,018 | INFO | [cleanup] Job JSON dihapus: 33c0a9e1.json
+2026-11-18 16:35:28,117 | INFO | [cleanup] Job JSON dihapus: a1eb2889.json
+2026-11-18 17:05:28,305 | INFO | [cleanup] Job JSON dihapus: 77d9c149.json
+2026-11-18 17:35:28,401 | INFO | [cleanup] Job JSON dihapus: ea7ea171.json
+2026-11-18 18:05:28,593 | INFO | [cleanup] Job JSON dihapus: aa083701.json
+2026-11-19 08:15:13,799 | INFO | Upload request from IP: 127.0.0.1
+2026-11-19 08:15:15,359 | INFO | [1346ef54] Total PDF diterima: 3 | mode: jurnal
+2026-11-19 08:15:15,424 | INFO | [1346ef54] Proses convert dimulai (3 file, mode=jurnal)
+2026-11-19 08:15:38,151 | INFO | [1346ef54] Proses convert selesai
+2026-11-19 08:15:39,504 | INFO | [1346ef54] File siap | Size: 5980 bytes | Nama: hasil_bukpot_jurnal_masukan_0d5910fc.xlsx
+2026-11-19 08:25:33,164 | INFO | Upload request from IP: 127.0.0.1
+2026-11-19 08:25:33,342 | INFO | [700d5d2d] Total PDF diterima: 64 | mode: jurnal
+2026-11-19 08:25:33,343 | INFO | [700d5d2d] Proses convert dimulai (64 file, mode=jurnal)
+2026-11-19 08:26:04,424 | INFO | [700d5d2d] Proses convert selesai
+2026-11-19 08:26:05,893 | INFO | [700d5d2d] File siap | Size: 12284 bytes | Nama: hasil_bukpot_jurnal_masukan_59f63f7c.xlsx
+2026-11-19 08:27:16,665 | INFO | Upload request from IP: 127.0.0.1
+2026-11-19 08:27:16,697 | INFO | [0b316b51] Total PDF diterima: 2 | mode: keluaran_jurnal
+2026-11-19 08:27:16,698 | INFO | [0b316b51] Proses convert dimulai (2 file, mode=keluaran_jurnal)
+2026-11-19 08:27:17,734 | INFO | [0b316b51] Proses convert selesai
+2026-11-19 08:27:20,339 | INFO | [0b316b51] File siap | Size: 5812 bytes | Nama: hasil_bukpot_jurnal_keluaran_a9e3ab6c.xlsx
+2026-11-19 08:44:42,360 | INFO | Upload request from IP: 127.0.0.1
+2026-11-19 08:44:42,367 | INFO | [d06251a9] Total PDF diterima: 4 | mode: keluaran_jurnal
+2026-11-19 08:44:42,368 | INFO | [d06251a9] Proses convert dimulai (4 file, mode=keluaran_jurnal)
+2026-11-19 08:44:43,728 | INFO | [d06251a9] Proses convert selesai
+2026-11-19 08:44:44,548 | INFO | [d06251a9] File siap | Size: 6234 bytes | Nama: hasil_bukpot_jurnal_keluaran_f9aa86f1.xlsx
+2026-11-19 08:46:03,880 | INFO | Upload request from IP: 127.0.0.1
+2026-11-19 08:46:03,888 | INFO | [2720495e] Total PDF diterima: 4 | mode: jurnal
+2026-11-19 08:46:03,889 | INFO | [2720495e] Proses convert dimulai (4 file, mode=jurnal)
+2026-11-19 08:46:05,223 | INFO | [2720495e] Proses convert selesai
+2026-11-19 08:46:06,381 | INFO | [2720495e] File siap | Size: 6014 bytes | Nama: hasil_bukpot_jurnal_masukan_36aec23f.xlsx
+2026-11-19 09:00:03,663 | INFO | Upload request from IP: 127.0.0.1
+2026-11-19 09:00:03,700 | INFO | [6386cd11] Total PDF diterima: 8 | mode: jurnal
+2026-11-19 09:00:03,701 | INFO | [6386cd11] Proses convert dimulai (8 file, mode=jurnal)
+2026-11-19 09:00:06,320 | INFO | [6386cd11] Proses convert selesai
+2026-11-19 09:00:07,777 | INFO | [6386cd11] File siap | Size: 6530 bytes | Nama: hasil_bukpot_jurnal_masukan_fa97b59c.xlsx
+2026-11-19 09:20:12,017 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_0d5910fc.xlsx
+2026-11-19 09:35:12,117 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_59f63f7c.xlsx
+2026-11-19 09:35:12,117 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_a9e3ab6c.xlsx
+2026-11-19 09:50:12,217 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_f9aa86f1.xlsx
+2026-11-19 09:50:12,217 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_36aec23f.xlsx
+2026-11-19 09:58:52,561 | INFO | Upload request from IP: 127.0.0.1
+2026-11-19 09:58:52,567 | INFO | [d4453ee4] Total PDF diterima: 3 | mode: jurnal
+2026-11-19 09:58:52,568 | INFO | [d4453ee4] Proses convert dimulai (3 file, mode=jurnal)
+2026-11-19 09:58:53,591 | INFO | [d4453ee4] Proses convert selesai
+2026-11-19 09:58:54,530 | INFO | [d4453ee4] File siap | Size: 6115 bytes | Nama: hasil_bukpot_jurnal_masukan_2a992735.xlsx
+2026-11-19 10:01:30,768 | INFO | Upload request from IP: 127.0.0.1
+2026-11-19 10:01:30,774 | INFO | [4cd4c0de] Total PDF diterima: 3 | mode: jurnal
+2026-11-19 10:01:30,775 | INFO | [4cd4c0de] Proses convert dimulai (3 file, mode=jurnal)
+2026-11-19 10:01:31,775 | INFO | [4cd4c0de] Proses convert selesai
+2026-11-19 10:01:32,705 | INFO | [4cd4c0de] File siap | Size: 5971 bytes | Nama: hasil_bukpot_jurnal_masukan_87fe7926.xlsx
+2026-11-19 10:05:11,744 | INFO | Upload request from IP: 127.0.0.1
+2026-11-19 10:05:11,748 | INFO | [f6b6f018] Total PDF diterima: 1 | mode: jurnal
+2026-11-19 10:05:11,748 | INFO | [f6b6f018] Proses convert dimulai (1 file, mode=jurnal)
+2026-11-19 10:05:12,085 | INFO | [f6b6f018] Proses convert selesai
+2026-11-19 10:05:12,337 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_fa97b59c.xlsx
+2026-11-19 10:05:13,268 | INFO | [f6b6f018] File siap | Size: 5699 bytes | Nama: hasil_bukpot_jurnal_masukan_f404e523.xlsx
+2026-11-19 10:09:13,586 | INFO | Upload request from IP: 127.0.0.1
+2026-11-19 10:09:13,620 | INFO | [c7d9064a] Total PDF diterima: 6 | mode: jurnal
+2026-11-19 10:09:13,621 | INFO | [c7d9064a] Proses convert dimulai (6 file, mode=jurnal)
+2026-11-19 10:09:15,729 | INFO | [c7d9064a] Proses convert selesai
+2026-11-19 10:09:16,929 | INFO | [c7d9064a] File siap | Size: 6214 bytes | Nama: hasil_bukpot_jurnal_masukan_0ab326e4.xlsx
+2026-11-19 11:05:12,757 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_f404e523.xlsx
+2026-11-19 11:05:12,757 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_87fe7926.xlsx
+2026-11-19 11:05:12,757 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_2a992735.xlsx
+2026-11-19 11:20:12,817 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_0ab326e4.xlsx
+2026-11-19 11:20:12,819 | INFO | [cleanup] Job JSON dihapus: 1346ef54.json
+2026-11-19 11:35:12,917 | INFO | [cleanup] Job JSON dihapus: 0b316b51.json
+2026-11-19 11:35:12,918 | INFO | [cleanup] Job JSON dihapus: 700d5d2d.json
+2026-11-19 11:50:12,977 | INFO | [cleanup] Job JSON dihapus: d06251a9.json
+2026-11-19 11:50:12,977 | INFO | [cleanup] Job JSON dihapus: 2720495e.json
+2026-11-19 12:05:13,077 | INFO | [cleanup] Job JSON dihapus: 6386cd11.json
+2026-11-19 13:05:13,429 | INFO | [cleanup] Job JSON dihapus: 4cd4c0de.json
+2026-11-19 13:05:13,429 | INFO | [cleanup] Job JSON dihapus: d4453ee4.json
+2026-11-19 13:20:13,521 | INFO | [cleanup] Job JSON dihapus: f6b6f018.json
+2026-11-19 13:20:13,521 | INFO | [cleanup] Job JSON dihapus: c7d9064a.json
+2026-11-19 14:32:49,473 | INFO | Upload request from IP: 127.0.0.1
+2026-11-19 14:32:49,495 | INFO | [42f393a9] Total PDF diterima: 14 | mode: keluaran_jurnal
+2026-11-19 14:32:49,496 | INFO | [42f393a9] Proses convert dimulai (14 file, mode=keluaran_jurnal)
+2026-11-19 14:32:54,540 | INFO | [42f393a9] Proses convert selesai
+2026-11-19 14:32:55,994 | INFO | [42f393a9] File siap | Size: 7510 bytes | Nama: hasil_bukpot_jurnal_keluaran_133a7a6c.xlsx
+2026-11-19 14:36:08,101 | INFO | Upload request from IP: 127.0.0.1
+2026-11-19 14:36:08,105 | INFO | [8b78544d] Total PDF diterima: 1 | mode: jurnal
+2026-11-19 14:36:08,106 | INFO | [8b78544d] Proses convert dimulai (1 file, mode=jurnal)
+2026-11-19 14:36:08,584 | INFO | [8b78544d] Proses convert selesai
+2026-11-19 14:36:10,783 | INFO | [8b78544d] File siap | Size: 5637 bytes | Nama: hasil_bukpot_jurnal_masukan_5a162173.xlsx
+2026-11-19 14:41:18,081 | INFO | Upload request from IP: 127.0.0.1
+2026-11-19 14:41:18,086 | INFO | [9c43915a] Total PDF diterima: 2 | mode: keluaran_jurnal
+2026-11-19 14:41:18,087 | INFO | [9c43915a] Proses convert dimulai (2 file, mode=keluaran_jurnal)
+2026-11-19 14:41:18,824 | INFO | [9c43915a] Proses convert selesai
+2026-11-19 14:41:20,023 | INFO | [9c43915a] File siap | Size: 5924 bytes | Nama: hasil_bukpot_jurnal_keluaran_c49fa002.xlsx
+2026-11-19 14:43:55,960 | INFO | Upload request from IP: 127.0.0.1
+2026-11-19 14:43:55,966 | INFO | [d444c100] Total PDF diterima: 3 | mode: jurnal
+2026-11-19 14:43:55,967 | INFO | [d444c100] Proses convert dimulai (3 file, mode=jurnal)
+2026-11-19 14:43:57,142 | INFO | [d444c100] Proses convert selesai
+2026-11-19 14:43:58,259 | INFO | [d444c100] File siap | Size: 5888 bytes | Nama: hasil_bukpot_jurnal_masukan_55db5662.xlsx
+2026-11-19 15:35:14,297 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_133a7a6c.xlsx
+2026-11-19 15:35:46,818 | INFO | Upload request from IP: 127.0.0.1
+2026-11-19 15:35:46,830 | INFO | [28867692] Total PDF diterima: 8 | mode: jurnal
+2026-11-19 15:35:46,831 | INFO | [28867692] Proses convert dimulai (8 file, mode=jurnal)
+2026-11-19 15:35:49,515 | INFO | [28867692] Proses convert selesai
+2026-11-19 15:35:50,785 | INFO | [28867692] File siap | Size: 6501 bytes | Nama: hasil_bukpot_jurnal_masukan_5d5213f6.xlsx
+2026-11-19 15:50:14,417 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_55db5662.xlsx
+2026-11-19 15:50:14,417 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_5a162173.xlsx
+2026-11-19 15:50:14,417 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_c49fa002.xlsx
+2026-11-19 16:09:49,651 | INFO | Upload request from IP: 127.0.0.1
+2026-11-19 16:09:49,711 | INFO | [4c5c9184] Total PDF diterima: 43 | mode: jurnal
+2026-11-19 16:09:49,713 | INFO | [4c5c9184] Proses convert dimulai (43 file, mode=jurnal)
+2026-11-19 16:10:02,149 | INFO | [4c5c9184] Proses convert selesai
+2026-11-19 16:10:05,566 | INFO | [4c5c9184] File siap | Size: 9611 bytes | Nama: hasil_bukpot_jurnal_masukan_dffa7728.xlsx
+2026-11-19 16:37:28,470 | INFO | Upload request from IP: 127.0.0.1
+2026-11-19 16:37:28,530 | INFO | [fc06818d] Total PDF diterima: 26 | mode: jurnal
+2026-11-19 16:37:28,531 | INFO | [fc06818d] Proses convert dimulai (26 file, mode=jurnal)
+2026-11-19 16:37:36,971 | INFO | [fc06818d] Proses convert selesai
+2026-11-19 16:37:38,533 | INFO | [fc06818d] File siap | Size: 8450 bytes | Nama: hasil_bukpot_jurnal_masukan_a9037785.xlsx
+2026-11-19 16:50:15,057 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_5d5213f6.xlsx
+2026-11-19 17:20:15,257 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_dffa7728.xlsx
+2026-11-19 17:35:15,377 | INFO | [cleanup] Job JSON dihapus: 42f393a9.json
+2026-11-19 17:50:15,477 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_a9037785.xlsx
+2026-11-19 17:50:15,477 | INFO | [cleanup] Job JSON dihapus: 8b78544d.json
+2026-11-19 17:50:15,478 | INFO | [cleanup] Job JSON dihapus: d444c100.json
+2026-11-19 17:50:15,479 | INFO | [cleanup] Job JSON dihapus: 9c43915a.json
+2026-11-19 18:50:15,897 | INFO | [cleanup] Job JSON dihapus: 28867692.json
+2026-11-19 19:20:24,977 | INFO | [cleanup] Job JSON dihapus: 4c5c9184.json
+2026-11-19 19:50:25,137 | INFO | [cleanup] Job JSON dihapus: fc06818d.json
+2026-11-20 08:50:26,907 | INFO | Upload request from IP: 127.0.0.1
+2026-11-20 08:50:27,344 | INFO | [ea8dd73c] Total PDF diterima: 8 | mode: jurnal
+2026-11-20 08:50:27,389 | INFO | [ea8dd73c] Proses convert dimulai (8 file, mode=jurnal)
+2026-11-20 08:50:32,568 | INFO | [ea8dd73c] Proses convert selesai
+2026-11-20 08:50:34,367 | INFO | [ea8dd73c] File siap | Size: 6769 bytes | Nama: hasil_bukpot_jurnal_masukan_91c29901.xlsx
+2026-11-20 10:05:16,117 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_91c29901.xlsx
+2026-11-20 12:19:48,629 | INFO | [cleanup] Job JSON dihapus: ea8dd73c.json
+2026-11-20 13:19:06,230 | INFO | Upload request from IP: 127.0.0.1
+2026-11-20 13:19:06,325 | INFO | [50d0d1cf] Total PDF diterima: 35 | mode: jurnal
+2026-11-20 13:19:06,327 | INFO | [50d0d1cf] Proses convert dimulai (35 file, mode=jurnal)
+2026-11-20 13:19:18,943 | INFO | [50d0d1cf] Proses convert selesai
+2026-11-20 13:19:20,180 | INFO | [50d0d1cf] File siap | Size: 9475 bytes | Nama: hasil_bukpot_jurnal_masukan_1b816783.xlsx
+2026-11-20 14:19:43,057 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_1b816783.xlsx
+2026-11-20 16:19:43,881 | INFO | [cleanup] Job JSON dihapus: 50d0d1cf.json
+2026-11-23 16:11:23,087 | INFO | Upload request from IP: 127.0.0.1
+2026-11-23 16:11:23,268 | INFO | [47a85746] Total PDF diterima: 64 | mode: jurnal
+2026-11-23 16:11:23,269 | INFO | [47a85746] Proses convert dimulai (64 file, mode=jurnal)
+2026-11-23 16:11:46,710 | INFO | [47a85746] Proses convert selesai
+2026-11-23 16:11:47,554 | INFO | [47a85746] File siap | Size: 12294 bytes | Nama: hasil_bukpot_jurnal_masukan_41cacebe.xlsx
+2026-11-23 16:16:11,745 | INFO | Upload request from IP: 127.0.0.1
+2026-11-23 16:16:11,857 | INFO | [a4708fb3] Total PDF diterima: 64 | mode: jurnal
+2026-11-23 16:16:11,858 | INFO | [a4708fb3] Proses convert dimulai (64 file, mode=jurnal)
+2026-11-23 16:16:36,379 | INFO | [a4708fb3] Proses convert selesai
+2026-11-23 16:16:37,202 | INFO | [a4708fb3] File siap | Size: 12211 bytes | Nama: hasil_bukpot_jurnal_masukan_46bcecca.xlsx
+2026-11-23 16:17:13,889 | INFO | Upload request from IP: 127.0.0.1
+2026-11-23 16:17:13,894 | INFO | [07f4fb21] Total PDF diterima: 2 | mode: keluaran_jurnal
+2026-11-23 16:17:13,895 | INFO | [07f4fb21] Proses convert dimulai (2 file, mode=keluaran_jurnal)
+2026-11-23 16:17:14,489 | INFO | [07f4fb21] Proses convert selesai
+2026-11-23 16:17:15,271 | INFO | [07f4fb21] File siap | Size: 5812 bytes | Nama: hasil_bukpot_jurnal_keluaran_cf9d5860.xlsx
+2026-11-23 17:20:35,537 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_46bcecca.xlsx
+2026-11-23 17:20:35,537 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_cf9d5860.xlsx
+2026-11-23 17:20:35,537 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_41cacebe.xlsx
+2026-11-23 19:20:36,294 | INFO | [cleanup] Job JSON dihapus: 47a85746.json
+2026-11-23 19:20:36,298 | INFO | [cleanup] Job JSON dihapus: a4708fb3.json
+2026-11-23 19:20:36,299 | INFO | [cleanup] Job JSON dihapus: 07f4fb21.json
+2026-11-25 10:56:29,159 | INFO | Upload request from IP: 127.0.0.1
+2026-11-25 10:56:29,849 | INFO | [d75b2ca3] Total PDF diterima: 24 | mode: keluaran_jurnal
+2026-11-25 10:56:29,926 | INFO | [d75b2ca3] Proses convert dimulai (24 file, mode=keluaran_jurnal)
+2026-11-25 10:56:43,734 | INFO | [d75b2ca3] Proses convert selesai
+2026-11-25 10:56:44,774 | INFO | [d75b2ca3] File siap | Size: 8269 bytes | Nama: hasil_bukpot_jurnal_keluaran_1fcab183.xlsx
+2026-11-25 12:05:58,203 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_keluaran_1fcab183.xlsx
+2026-11-25 14:05:58,967 | INFO | [cleanup] Job JSON dihapus: d75b2ca3.json
+2026-11-25 14:08:22,604 | INFO | Upload request from IP: 127.0.0.1
+2026-11-25 14:08:22,614 | INFO | [bcfbf275] Total PDF diterima: 6 | mode: jurnal
+2026-11-25 14:08:22,616 | INFO | [bcfbf275] Proses convert dimulai (6 file, mode=jurnal)
+2026-11-25 14:08:24,909 | INFO | [bcfbf275] Proses convert selesai
+2026-11-25 14:08:26,287 | INFO | [bcfbf275] File siap | Size: 6340 bytes | Nama: hasil_bukpot_jurnal_masukan_66615ecc.xlsx
+2026-11-25 15:20:59,451 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_66615ecc.xlsx
+2026-11-25 15:54:14,620 | INFO | Upload request from IP: 127.0.0.1
+2026-11-25 15:54:14,716 | INFO | [a4fae0e6] Total PDF diterima: 27 | mode: jurnal
+2026-11-25 15:54:14,730 | INFO | [a4fae0e6] Proses convert dimulai (27 file, mode=jurnal)
+2026-11-25 15:54:24,574 | INFO | [a4fae0e6] Proses convert selesai
+2026-11-25 15:54:25,871 | INFO | [a4fae0e6] File siap | Size: 8264 bytes | Nama: hasil_bukpot_jurnal_masukan_07a4837d.xlsx
+2026-11-25 17:06:00,091 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_07a4837d.xlsx
+2026-11-25 17:21:00,157 | INFO | [cleanup] Job JSON dihapus: bcfbf275.json
+2026-11-25 19:06:00,791 | INFO | [cleanup] Job JSON dihapus: a4fae0e6.json
+2026-11-26 15:31:34,245 | INFO | Upload request from IP: 127.0.0.1
+2026-11-26 15:31:34,322 | INFO | [0eefa48d] Total PDF diterima: 34 | mode: jurnal
+2026-11-26 15:31:34,324 | INFO | [0eefa48d] Proses convert dimulai (34 file, mode=jurnal)
+2026-11-26 15:38:21,697 | INFO | Upload request from IP: 127.0.0.1
+2026-11-26 15:38:21,769 | INFO | [b938c41d] Total PDF diterima: 34 | mode: jurnal
+2026-11-26 15:38:21,770 | INFO | [b938c41d] Proses convert dimulai (34 file, mode=jurnal)
+2026-11-26 15:50:21,972 | INFO | [cleanup] Folder upload dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/upload/b938c41d
+2026-11-26 15:50:21,998 | INFO | [cleanup] Folder upload dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/upload/0eefa48d
+2026-11-26 17:35:45,930 | INFO | [cleanup] Job JSON dihapus: 0eefa48d.json
+2026-11-26 17:50:46,022 | INFO | [cleanup] Job JSON dihapus: b938c41d.json
+2026-12-09 14:32:27,790 | INFO | Upload request from IP: 127.0.0.1
+2026-12-09 14:32:30,727 | INFO | [111c9baa] Total PDF diterima: 50 | mode: jurnal
+2026-12-09 14:32:31,074 | INFO | [111c9baa] Proses convert dimulai (50 file, mode=jurnal)
+2026-12-09 14:33:34,055 | INFO | [111c9baa] Proses convert selesai
+2026-12-09 14:33:35,000 | INFO | [111c9baa] File siap | Size: 10162 bytes | Nama: hasil_bukpot_jurnal_masukan_8e8c9df6.xlsx
+2026-12-09 15:35:54,336 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bupot-pajak/users/cmrvsxlmo0006tyn8jcok2c8a/output/hasil_bukpot_jurnal_masukan_8e8c9df6.xlsx
+2026-12-09 17:35:55,100 | INFO | [cleanup] Job JSON dihapus: 111c9baa.json

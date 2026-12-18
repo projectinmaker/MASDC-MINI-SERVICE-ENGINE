@@ -1,0 +1,121 @@
+2026-07-17 14:41:14,219 | INFO | [5b21ac33] File disimpan: d6b519c4-f6c2-4ccf-9986-2c5d4bc97041.pdf (0.25 MB)
+2026-07-17 14:41:14,219 | INFO | [5b21ac33] Total 1 file diterima | IP: 127.0.0.1
+2026-07-17 14:41:14,220 | INFO | [5b21ac33] Proses convert dimulai (1 file) | IP: 127.0.0.1
+2026-07-17 14:41:18,501 | INFO | [5b21ac33] SUCCESS | 115 transaksi | 4.28s | Nama: mutasi_bni_b5868a2b.xlsx
+2026-07-17 15:00:22,104 | INFO | [a0270fea] File disimpan: 0b5b5076-47f7-4688-bfa4-f8584aa20900.pdf (0.25 MB)
+2026-07-17 15:00:22,104 | INFO | [a0270fea] Total 1 file diterima | IP: 127.0.0.1
+2026-07-17 15:00:22,105 | INFO | [a0270fea] Proses convert dimulai (1 file) | IP: 127.0.0.1
+2026-07-17 15:00:25,868 | INFO | [a0270fea] SUCCESS | 115 transaksi | 3.76s | Nama: mutasi_bni_562b3404.xlsx
+2026-07-17 15:53:58,073 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bni/users/cmroljb7d0006tyqlpq94z86w/output/mutasi_bni_b5868a2b.xlsx
+2026-07-17 16:08:58,174 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bni/users/cmrnqymzl0005tybr5w8re43w/output/mutasi_bni_562b3404.xlsx
+2026-07-17 17:53:58,713 | INFO | [cleanup] Job JSON dihapus: 5b21ac33.json
+2026-07-17 18:08:58,781 | INFO | [cleanup] Job JSON dihapus: a0270fea.json
+2026-07-21 16:44:07,675 | INFO | [defdd427] File disimpan: dece96bb-bf8d-4459-b2f6-9064f4cc1861.pdf (1.42 MB)
+2026-07-21 16:44:07,712 | INFO | [defdd427] Total 1 file diterima | IP: 127.0.0.1
+2026-07-21 16:44:07,713 | INFO | [defdd427] Proses convert dimulai (1 file) | IP: 127.0.0.1
+2026-07-21 16:44:07,770 | WARNING | [defdd427] Tidak ada transaksi ditemukan
+2026-07-21 17:04:06,701 | INFO | [cleanup] Folder upload dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bni/users/cmrugogn60009tyb7m46qwkth/upload/defdd427
+2026-07-21 17:35:32,562 | INFO | [11afdbde] File disimpan: 682db557-edc6-4803-b8a8-f28ea78da8cf.pdf (0.25 MB)
+2026-07-21 17:35:32,563 | INFO | [11afdbde] Total 1 file diterima | IP: 127.0.0.1
+2026-07-21 17:35:32,563 | INFO | [11afdbde] Proses convert dimulai (1 file) | IP: 127.0.0.1
+2026-07-21 17:35:37,124 | INFO | [11afdbde] SUCCESS | 115 transaksi | 4.56s | Nama: mutasi_bni_dac4dd42.xlsx
+2026-07-21 18:50:06,666 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bni/users/cmrsvr8jz0008tykih4hogsrz/output/mutasi_bni_dac4dd42.xlsx
+2026-07-21 18:50:06,667 | INFO | [cleanup] Job JSON dihapus: defdd427.json
+2026-07-21 20:50:07,441 | INFO | [cleanup] Job JSON dihapus: 11afdbde.json
+2026-07-30 16:16:57,676 | INFO | [15f1834b] File disimpan: 1e3308f9-ade6-4423-b492-53fbb576d69f.pdf (0.05 MB)
+2026-07-30 16:16:58,060 | INFO | [15f1834b] File disimpan: 5b47375e-32be-452c-a8bd-19e9c21b1782.pdf (0.05 MB)
+2026-07-30 16:16:58,060 | INFO | [15f1834b] Total 2 file diterima | IP: 127.0.0.1
+2026-07-30 16:16:58,456 | INFO | [15f1834b] Proses convert dimulai (2 file) | IP: 127.0.0.1
+2026-07-30 16:17:50,724 | INFO | [15f1834b] SUCCESS | 53 transaksi | 52.29s | Nama: mutasi_bni_793bbdf2.xlsx
+2026-07-30 17:21:13,912 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bni/users/cms7ar54o0032tyq7ijm3r1ve/output/mutasi_bni_793bbdf2.xlsx
+2026-07-30 19:21:14,536 | INFO | [cleanup] Job JSON dihapus: 15f1834b.json
+2026-08-05 16:32:55,927 | INFO | [fb44c786] File disimpan: 18421ad2-c91e-4bd1-89cd-7ff904334550.pdf (0.25 MB)
+2026-08-05 16:32:55,955 | INFO | [fb44c786] Total 1 file diterima | IP: 127.0.0.1
+2026-08-05 16:32:55,956 | INFO | [fb44c786] Proses convert dimulai (1 file) | IP: 127.0.0.1
+2026-08-05 16:33:01,140 | INFO | [fb44c786] SUCCESS | 123 transaksi | 5.18s | Nama: mutasi_bni_a80b977c.xlsx
+2026-08-05 16:40:46,026 | INFO | [dd1387aa] File disimpan: b7622ba3-bb3d-44e8-be7d-0ff0ee09ff0b.pdf (0.22 MB)
+2026-08-05 16:40:46,026 | INFO | [dd1387aa] Total 1 file diterima | IP: 127.0.0.1
+2026-08-05 16:40:46,027 | INFO | [dd1387aa] Proses convert dimulai (1 file) | IP: 127.0.0.1
+2026-08-05 16:40:49,643 | INFO | [dd1387aa] SUCCESS | 110 transaksi | 3.62s | Nama: mutasi_bni_66194383.xlsx
+2026-08-05 16:53:14,296 | INFO | [8625a28a] File disimpan: 182bfc0d-b351-4a35-b10d-0b3959502481.pdf (0.05 MB)
+2026-08-05 16:53:14,296 | INFO | [8625a28a] Total 1 file diterima | IP: 127.0.0.1
+2026-08-05 16:53:14,297 | INFO | [8625a28a] Proses convert dimulai (1 file) | IP: 127.0.0.1
+2026-08-05 16:53:15,711 | INFO | [8625a28a] SUCCESS | 14 transaksi | 1.41s | Nama: mutasi_bni_5d5b970c.xlsx
+2026-08-05 17:01:50,637 | INFO | [28ab2c92] File disimpan: 172c8306-bda7-47ad-b497-c4ea192d17ec.pdf (0.05 MB)
+2026-08-05 17:01:50,637 | INFO | [28ab2c92] Total 1 file diterima | IP: 127.0.0.1
+2026-08-05 17:01:50,638 | INFO | [28ab2c92] Proses convert dimulai (1 file) | IP: 127.0.0.1
+2026-08-05 17:01:52,270 | INFO | [28ab2c92] SUCCESS | 20 transaksi | 1.63s | Nama: mutasi_bni_0e1997ff.xlsx
+2026-08-05 17:05:59,827 | INFO | [3160511a] File disimpan: 317a9682-f70f-4c2d-bf8e-8d70d6507f87.pdf (0.05 MB)
+2026-08-05 17:05:59,827 | INFO | [3160511a] Total 1 file diterima | IP: 127.0.0.1
+2026-08-05 17:05:59,828 | INFO | [3160511a] Proses convert dimulai (1 file) | IP: 127.0.0.1
+2026-08-05 17:06:00,658 | INFO | [3160511a] SUCCESS | 14 transaksi | 0.83s | Nama: mutasi_bni_f0b7aa1d.xlsx
+2026-08-05 17:06:37,652 | INFO | [4737b79a] File disimpan: 9171b6c6-5fed-4f43-a386-549adfe1a3fb.pdf (0.05 MB)
+2026-08-05 17:06:37,652 | INFO | [4737b79a] Total 1 file diterima | IP: 127.0.0.1
+2026-08-05 17:06:37,652 | INFO | [4737b79a] Proses convert dimulai (1 file) | IP: 127.0.0.1
+2026-08-05 17:06:38,924 | INFO | [4737b79a] SUCCESS | 13 transaksi | 1.27s | Nama: mutasi_bni_ea3b0cdc.xlsx
+2026-08-05 17:45:05,287 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bni/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bni_a80b977c.xlsx
+2026-08-05 17:45:05,288 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bni/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bni_66194383.xlsx
+2026-08-05 18:00:05,380 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bni/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bni_5d5b970c.xlsx
+2026-08-05 18:15:05,456 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bni/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bni_f0b7aa1d.xlsx
+2026-08-05 18:15:05,457 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bni/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bni_0e1997ff.xlsx
+2026-08-05 18:15:05,457 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bni/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bni_ea3b0cdc.xlsx
+2026-08-05 19:45:05,859 | INFO | [cleanup] Job JSON dihapus: dd1387aa.json
+2026-08-05 19:45:05,860 | INFO | [cleanup] Job JSON dihapus: fb44c786.json
+2026-08-05 20:00:05,884 | INFO | [cleanup] Job JSON dihapus: 8625a28a.json
+2026-08-05 20:15:05,970 | INFO | [cleanup] Job JSON dihapus: 28ab2c92.json
+2026-08-05 20:15:05,971 | INFO | [cleanup] Job JSON dihapus: 4737b79a.json
+2026-08-05 20:15:05,971 | INFO | [cleanup] Job JSON dihapus: 3160511a.json
+2026-09-02 14:02:29,347 | INFO | [a4279389] File disimpan: 0f2c3d92-26d2-4737-8a4d-511f63676d3f.pdf (0.18 MB)
+2026-09-02 14:02:29,482 | INFO | [a4279389] Total 1 file diterima | IP: 127.0.0.1
+2026-09-02 14:02:29,635 | INFO | [a4279389] Proses convert dimulai (1 file) | IP: 127.0.0.1
+2026-09-02 14:02:36,260 | INFO | [a4279389] SUCCESS | 84 transaksi | 6.64s | Nama: mutasi_bni_26033091.xlsx
+2026-09-02 15:09:39,997 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bni/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bni_26033091.xlsx
+2026-09-02 17:09:40,649 | INFO | [cleanup] Job JSON dihapus: a4279389.json
+2026-10-07 09:58:44,750 | INFO | [7b484cf9] File disimpan: 1cb6fbc2-6ef3-4838-8a1c-1bbc0c235f8c.pdf (0.18 MB)
+2026-10-07 09:58:45,156 | INFO | [7b484cf9] Total 1 file diterima | IP: 127.0.0.1
+2026-10-07 09:58:46,048 | INFO | [7b484cf9] Proses convert dimulai (1 file) | IP: 127.0.0.1
+2026-10-07 10:00:29,922 | INFO | [7b484cf9] SUCCESS | 92 transaksi | 103.89s | Nama: mutasi_bni_96a5173b.xlsx
+2026-10-07 11:13:38,093 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bni/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bni_96a5173b.xlsx
+2026-10-07 13:13:38,492 | INFO | [cleanup] Job JSON dihapus: 7b484cf9.json
+2026-10-11 19:04:24,778 | INFO | [584cc2c1] File disimpan: 15966a21-5201-4329-b82d-ef0aa0c108c8.pdf (1.91 MB)
+2026-10-11 19:04:24,813 | INFO | [584cc2c1] Total 1 file diterima | IP: 127.0.0.1
+2026-10-11 19:04:24,986 | INFO | [584cc2c1] Proses convert dimulai (1 file) | IP: 127.0.0.1
+2026-10-11 19:05:02,010 | WARNING | [584cc2c1] Tidak ada transaksi ditemukan
+2026-10-11 19:05:13,697 | INFO | [2a0a9afa] File disimpan: 5e0dc001-972e-47c9-a3f6-dea59c40809a.pdf (1.91 MB)
+2026-10-11 19:05:13,697 | INFO | [2a0a9afa] Total 1 file diterima | IP: 127.0.0.1
+2026-10-11 19:05:13,698 | INFO | [2a0a9afa] Proses convert dimulai (1 file) | IP: 127.0.0.1
+2026-10-11 19:05:15,274 | WARNING | [2a0a9afa] Tidak ada transaksi ditemukan
+2026-10-11 19:14:55,085 | INFO | [448165e7] File disimpan: ebd23ebe-a1b5-4dfe-91fe-7048dc343172.pdf (1.91 MB)
+2026-10-11 19:14:55,086 | INFO | [448165e7] Total 1 file diterima | IP: 127.0.0.1
+2026-10-11 19:14:55,086 | INFO | [448165e7] Proses convert dimulai (1 file) | IP: 127.0.0.1
+2026-10-11 19:14:55,848 | WARNING | [448165e7] Tidak ada transaksi ditemukan
+2026-10-11 19:29:08,572 | INFO | [cleanup] Folder upload dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bni/users/cmv3ryrb600mntyp5z3skoe7s/upload/448165e7
+2026-10-11 19:29:08,574 | INFO | [cleanup] Folder upload dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bni/users/cmv3ryrb600mntyp5z3skoe7s/upload/584cc2c1
+2026-10-11 19:29:08,575 | INFO | [cleanup] Folder upload dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bni/users/cmv3ryrb600mntyp5z3skoe7s/upload/2a0a9afa
+2026-10-11 21:14:09,054 | INFO | [cleanup] Job JSON dihapus: 584cc2c1.json
+2026-10-11 21:14:09,055 | INFO | [cleanup] Job JSON dihapus: 2a0a9afa.json
+2026-10-11 21:29:09,156 | INFO | [cleanup] Job JSON dihapus: 448165e7.json
+2026-10-17 08:56:40,918 | INFO | [a39f1cd6] File disimpan: 6acf1a8e-3dee-40f1-8254-162639d7bd7f.pdf (0.02 MB)
+2026-10-17 08:56:41,031 | INFO | [a39f1cd6] Total 1 file diterima | IP: 127.0.0.1
+2026-10-17 08:56:41,295 | INFO | [a39f1cd6] Proses convert dimulai (1 file) | IP: 127.0.0.1
+2026-10-17 08:56:47,684 | WARNING | [a39f1cd6] Tidak ada transaksi ditemukan
+2026-10-17 09:14:46,241 | INFO | [cleanup] Folder upload dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bni/users/cmvbqw14e00tmtyp5px9no91l/upload/a39f1cd6
+2026-10-17 10:59:46,829 | INFO | [cleanup] Job JSON dihapus: a39f1cd6.json
+2026-10-18 17:18:21,091 | INFO | [6ef346bd] File disimpan: 9a0f67a7-e73c-4bd1-97c9-8634f38e990d.pdf (0.05 MB)
+2026-10-18 17:18:21,091 | INFO | [6ef346bd] Total 1 file diterima | IP: 127.0.0.1
+2026-10-18 17:18:21,133 | INFO | [6ef346bd] Proses convert dimulai (1 file) | IP: 127.0.0.1
+2026-10-18 17:18:27,812 | WARNING | [6ef346bd] Tidak ada transaksi ditemukan
+2026-10-18 17:29:55,537 | INFO | [cleanup] Folder upload dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bni/users/cmvdo9kr800txtyp5x3tz1hcl/upload/6ef346bd
+2026-10-18 19:29:56,018 | INFO | [cleanup] Job JSON dihapus: 6ef346bd.json
+2026-11-19 19:37:02,627 | INFO | [e067b677] File disimpan: 7d9172de-c74a-475f-bb79-2783e89ddbab.pdf (0.07 MB)
+2026-11-19 19:37:02,647 | INFO | [e067b677] Total 1 file diterima | IP: 127.0.0.1
+2026-11-19 19:37:02,647 | INFO | [e067b677] Proses convert dimulai (1 file) | IP: 127.0.0.1
+2026-11-19 19:37:02,983 | WARNING | [e067b677] Tidak ada transaksi ditemukan
+2026-11-19 19:37:28,578 | INFO | [00ca4aec] File disimpan: 025a0b7b-bae8-42ed-a130-9ff01b1af68a.pdf (0.07 MB)
+2026-11-19 19:37:28,578 | INFO | [00ca4aec] Total 1 file diterima | IP: 127.0.0.1
+2026-11-19 19:37:28,579 | INFO | [00ca4aec] Proses convert dimulai (1 file) | IP: 127.0.0.1
+2026-11-19 19:37:28,934 | WARNING | [00ca4aec] Tidak ada transaksi ditemukan
+2026-11-19 19:50:15,797 | INFO | [cleanup] Folder upload dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bni/users/cmwnja74e0004tywuzf0ijk3v/upload/00ca4aec
+2026-11-19 19:50:15,797 | INFO | [cleanup] Folder upload dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bni/users/cmwnja74e0004tywuzf0ijk3v/upload/e067b677
+2026-11-19 21:50:16,597 | INFO | [cleanup] Job JSON dihapus: e067b677.json
+2026-11-19 21:50:16,598 | INFO | [cleanup] Job JSON dihapus: 00ca4aec.json

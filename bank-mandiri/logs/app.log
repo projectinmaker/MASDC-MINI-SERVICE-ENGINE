@@ -1,0 +1,1190 @@
+2026-07-17 09:06:00,090 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-07-17 09:06:08,130 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-07-17 09:10:39,163 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-07-17 09:11:05,250 | INFO | Upload request from IP: 127.0.0.1
+2026-07-17 09:11:05,252 | INFO | [2d1fbe3b] Total PDF diterima: 1
+2026-07-17 09:11:05,253 | INFO | [2d1fbe3b] Proses convert dimulai (1 file)
+2026-07-17 09:11:05,254 | INFO | [2d1fbe3b] Parsing 0ec4a06e56204645a02e7569cec363be.pdf
+2026-07-17 09:11:05,925 | INFO | [2d1fbe3b] 0ec4a06e56204645a02e7569cec363be.pdf transaksi: 38
+2026-07-17 09:11:05,926 | INFO | [2d1fbe3b] Total file diproses: 1
+2026-07-17 09:11:05,927 | INFO | [2d1fbe3b] Generating Excel
+2026-07-17 09:11:06,689 | INFO | [2d1fbe3b] Success | Size: 7391 bytes | Nama: mutasi_mandiri_a50a1cb0.xlsx
+2026-07-17 09:11:06,690 | INFO | [2d1fbe3b] Workspace cleaned
+2026-07-17 09:52:31,768 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-07-17 09:53:07,763 | INFO | Upload request from IP: 127.0.0.1
+2026-07-17 09:53:07,765 | INFO | [18b03626] Total PDF diterima: 1
+2026-07-17 09:53:07,766 | INFO | [18b03626] Proses convert dimulai (1 file)
+2026-07-17 09:53:07,767 | INFO | [18b03626] Parsing c54ff5e9648147fb82c79a22bd3205db.pdf
+2026-07-17 09:53:08,440 | INFO | [18b03626] c54ff5e9648147fb82c79a22bd3205db.pdf transaksi: 38
+2026-07-17 09:53:08,441 | INFO | [18b03626] Total file diproses: 1
+2026-07-17 09:53:08,442 | INFO | [18b03626] Generating Excel
+2026-07-17 09:53:08,911 | INFO | [18b03626] Success | Size: 7392 bytes | Nama: mutasi_mandiri_69befef6.xlsx
+2026-07-17 09:53:08,911 | INFO | [18b03626] Workspace cleaned
+2026-07-17 09:56:58,601 | INFO | Upload request from IP: 127.0.0.1
+2026-07-17 09:56:58,630 | INFO | [7e034aad] Total PDF diterima: 1
+2026-07-17 09:56:58,631 | INFO | [7e034aad] Proses convert dimulai (1 file)
+2026-07-17 09:56:58,631 | INFO | [7e034aad] Parsing 1854a03f3e7c4705bfda8ef8534f61c3.pdf
+2026-07-17 09:57:07,097 | INFO | [7e034aad] 1854a03f3e7c4705bfda8ef8534f61c3.pdf transaksi: 742
+2026-07-17 09:57:07,097 | INFO | [7e034aad] Total file diproses: 1
+2026-07-17 09:57:07,097 | INFO | [7e034aad] Generating Excel
+2026-07-17 09:57:07,677 | INFO | [7e034aad] Success | Size: 40727 bytes | Nama: mutasi_mandiri_ca61355f.xlsx
+2026-07-17 09:57:07,678 | INFO | [7e034aad] Workspace cleaned
+2026-07-17 10:16:12,052 | INFO | Upload request from IP: 127.0.0.1
+2026-07-17 10:16:12,080 | INFO | [155b6d9f] Total PDF diterima: 1
+2026-07-17 10:16:12,081 | INFO | [155b6d9f] Proses convert dimulai (1 file)
+2026-07-17 10:16:12,081 | INFO | [155b6d9f] Parsing 3b2485487e97400d8c698b44fd0e21b3.pdf
+2026-07-17 10:16:20,422 | INFO | [155b6d9f] 3b2485487e97400d8c698b44fd0e21b3.pdf transaksi: 742
+2026-07-17 10:16:20,422 | INFO | [155b6d9f] Total file diproses: 1
+2026-07-17 10:16:20,423 | INFO | [155b6d9f] Generating Excel
+2026-07-17 10:16:21,340 | INFO | [155b6d9f] Success | Size: 40727 bytes | Nama: mutasi_mandiri_250d570c.xlsx
+2026-07-17 10:16:21,341 | INFO | [155b6d9f] Workspace cleaned
+2026-07-17 10:22:31,954 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrnqxrz80000tybrdysf0ifn/output/mutasi_mandiri_a50a1cb0.xlsx
+2026-07-17 11:07:32,260 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrobgd3l0004tyqxo8gzba2j/output/mutasi_mandiri_ca61355f.xlsx
+2026-07-17 11:07:32,268 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrobgd3l0004tyqxo8gzba2j/output/mutasi_mandiri_69befef6.xlsx
+2026-07-17 11:22:32,370 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrobgd3l0004tyqxo8gzba2j/output/mutasi_mandiri_250d570c.xlsx
+2026-07-17 12:22:32,668 | INFO | [cleanup] Job JSON dihapus: 2d1fbe3b.json
+2026-07-17 13:07:32,805 | INFO | [cleanup] Job JSON dihapus: 18b03626.json
+2026-07-17 13:07:32,805 | INFO | [cleanup] Job JSON dihapus: 7e034aad.json
+2026-07-17 13:22:32,889 | INFO | [cleanup] Job JSON dihapus: 155b6d9f.json
+2026-07-17 13:36:26,333 | INFO | Upload request from IP: 127.0.0.1
+2026-07-17 13:36:26,374 | INFO | [3e3adf0d] Total PDF diterima: 1
+2026-07-17 13:36:26,375 | INFO | [3e3adf0d] Proses convert dimulai (1 file)
+2026-07-17 13:36:26,375 | INFO | [3e3adf0d] Parsing cb43679e5ae640c993f3d2e051bf5f02.pdf
+2026-07-17 13:36:34,638 | INFO | [3e3adf0d] cb43679e5ae640c993f3d2e051bf5f02.pdf transaksi: 742
+2026-07-17 13:36:34,638 | INFO | [3e3adf0d] Total file diproses: 1
+2026-07-17 13:36:34,638 | INFO | [3e3adf0d] Generating Excel
+2026-07-17 13:36:35,285 | INFO | [3e3adf0d] Success | Size: 40728 bytes | Nama: mutasi_mandiri_9a510778.xlsx
+2026-07-17 13:36:35,286 | INFO | [3e3adf0d] Workspace cleaned
+2026-07-17 14:37:33,222 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrobgd3l0004tyqxo8gzba2j/output/mutasi_mandiri_9a510778.xlsx
+2026-07-17 14:48:54,546 | INFO | Upload request from IP: 127.0.0.1
+2026-07-17 14:48:54,575 | INFO | [09659535] Total PDF diterima: 1
+2026-07-17 14:48:54,576 | INFO | [09659535] Proses convert dimulai (1 file)
+2026-07-17 14:48:54,576 | INFO | [09659535] Parsing be1e618e8f274228ada987ae931c2c6f.pdf
+2026-07-17 14:49:02,997 | INFO | [09659535] be1e618e8f274228ada987ae931c2c6f.pdf transaksi: 742
+2026-07-17 14:49:02,997 | INFO | [09659535] Total file diproses: 1
+2026-07-17 14:49:02,997 | INFO | [09659535] Generating Excel
+2026-07-17 14:49:03,578 | INFO | [09659535] Success | Size: 40730 bytes | Nama: mutasi_mandiri_40432f20.xlsx
+2026-07-17 14:49:03,579 | INFO | [09659535] Workspace cleaned
+2026-07-17 15:01:08,566 | INFO | Upload request from IP: 127.0.0.1
+2026-07-17 15:01:08,595 | INFO | [2416c5ef] Total PDF diterima: 1
+2026-07-17 15:01:08,596 | INFO | [2416c5ef] Proses convert dimulai (1 file)
+2026-07-17 15:01:08,596 | INFO | [2416c5ef] Parsing 001381babe67427db0a0e44f04b91490.pdf
+2026-07-17 15:01:17,012 | INFO | [2416c5ef] 001381babe67427db0a0e44f04b91490.pdf transaksi: 742
+2026-07-17 15:01:17,013 | INFO | [2416c5ef] Total file diproses: 1
+2026-07-17 15:01:17,013 | INFO | [2416c5ef] Generating Excel
+2026-07-17 15:01:17,589 | INFO | [2416c5ef] Success | Size: 40727 bytes | Nama: mutasi_mandiri_21a7b4be.xlsx
+2026-07-17 15:01:17,589 | INFO | [2416c5ef] Workspace cleaned
+2026-07-17 15:23:57,715 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-07-17 15:53:57,857 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmroljb7d0006tyqlpq94z86w/output/mutasi_mandiri_40432f20.xlsx
+2026-07-17 16:08:57,938 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrnqymzl0005tybr5w8re43w/output/mutasi_mandiri_21a7b4be.xlsx
+2026-07-17 16:38:58,086 | INFO | [cleanup] Job JSON dihapus: 3e3adf0d.json
+2026-07-17 17:53:58,393 | INFO | [cleanup] Job JSON dihapus: 09659535.json
+2026-07-17 18:08:58,488 | INFO | [cleanup] Job JSON dihapus: 2416c5ef.json
+2026-07-19 15:27:33,933 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-07-20 09:48:55,356 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-07-20 11:55:05,058 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-07-20 11:56:47,252 | INFO | Upload request from IP: 127.0.0.1
+2026-07-20 11:56:47,254 | INFO | [4016e7d6] Total PDF diterima: 1
+2026-07-20 11:56:47,255 | INFO | [4016e7d6] Proses convert dimulai (1 file)
+2026-07-20 11:56:47,256 | INFO | [4016e7d6] Parsing 0083f30002de4f999878163e0436af04.pdf
+2026-07-20 11:56:47,583 | INFO | [4016e7d6] 0083f30002de4f999878163e0436af04.pdf transaksi: 15
+2026-07-20 11:56:47,584 | INFO | [4016e7d6] Total file diproses: 1
+2026-07-20 11:56:47,585 | INFO | [4016e7d6] Generating Excel
+2026-07-20 11:56:48,211 | INFO | [4016e7d6] Success | Size: 6027 bytes | Nama: mutasi_mandiri_f021d2d3.xlsx
+2026-07-20 11:56:48,212 | INFO | [4016e7d6] Workspace cleaned
+2026-07-20 13:10:05,453 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrsl8iae0000tyne3kn29bfh/output/mutasi_mandiri_f021d2d3.xlsx
+2026-07-20 13:39:26,898 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-07-20 15:12:07,813 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-07-20 15:24:50,512 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-07-20 15:39:50,611 | INFO | [cleanup] Job JSON dihapus: 4016e7d6.json
+2026-07-20 16:42:05,800 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-07-20 19:04:00,722 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-07-21 17:44:36,562 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-07-21 17:45:43,879 | INFO | Upload request from IP: 127.0.0.1
+2026-07-21 17:45:43,882 | INFO | [16788c5a] Total PDF diterima: 1
+2026-07-21 17:45:43,883 | INFO | [16788c5a] Proses convert dimulai (1 file)
+2026-07-21 17:45:43,884 | INFO | [16788c5a] Parsing a1fa3ff0187b45a9baa0d87154bc7a20.pdf
+2026-07-21 17:45:44,568 | INFO | [16788c5a] a1fa3ff0187b45a9baa0d87154bc7a20.pdf transaksi: 38
+2026-07-21 17:45:44,568 | INFO | [16788c5a] Total file diproses: 1
+2026-07-21 17:45:44,570 | INFO | [16788c5a] Generating Excel
+2026-07-21 17:45:45,077 | INFO | [16788c5a] Success | Size: 7392 bytes | Nama: mutasi_mandiri_efdd78ad.xlsx
+2026-07-21 17:45:45,078 | INFO | [16788c5a] Workspace cleaned
+2026-07-21 18:59:36,941 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrsvr8jz0008tykih4hogsrz/output/mutasi_mandiri_efdd78ad.xlsx
+2026-07-21 20:59:37,649 | INFO | [cleanup] Job JSON dihapus: 16788c5a.json
+2026-07-25 15:32:37,796 | INFO | Upload request from IP: 127.0.0.1
+2026-07-25 15:32:39,223 | INFO | [c159aaea] Total PDF diterima: 1
+2026-07-25 15:32:39,444 | INFO | [c159aaea] Proses convert dimulai (1 file)
+2026-07-25 15:32:39,486 | INFO | [c159aaea] Parsing f6186df7ca76485f803d8865e6a77148.pdf
+2026-07-25 15:32:44,385 | INFO | [c159aaea] f6186df7ca76485f803d8865e6a77148.pdf transaksi: 0
+2026-07-25 15:32:44,386 | INFO | [c159aaea] Total file diproses: 1
+2026-07-25 15:32:44,386 | INFO | [c159aaea] Generating Excel
+2026-07-25 15:32:44,931 | INFO | [c159aaea] Success | Size: 4948 bytes | Nama: mutasi_mandiri_5d935c05.xlsx
+2026-07-25 15:32:44,931 | INFO | [c159aaea] Workspace cleaned
+2026-07-25 16:45:08,375 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cms030heq000sty9snfjfw27a/output/mutasi_mandiri_5d935c05.xlsx
+2026-07-25 18:45:08,974 | INFO | [cleanup] Job JSON dihapus: c159aaea.json
+2026-07-27 08:36:53,473 | INFO | Upload request from IP: 127.0.0.1
+2026-07-27 08:36:53,515 | INFO | [a64215b6] Total PDF diterima: 1
+2026-07-27 08:36:53,516 | INFO | [a64215b6] Proses convert dimulai (1 file)
+2026-07-27 08:36:53,517 | INFO | [a64215b6] Parsing 8eccd03f1c234ec3bfbb4d9cbaf3b4ac.pdf
+2026-07-27 08:36:58,771 | INFO | [statement] Blocks: 244
+2026-07-27 08:36:58,778 | INFO | [a64215b6] 8eccd03f1c234ec3bfbb4d9cbaf3b4ac.pdf transaksi: 244
+2026-07-27 08:36:58,779 | INFO | [a64215b6] Total file diproses: 1
+2026-07-27 08:36:58,826 | INFO | [a64215b6] Generating Excel
+2026-07-27 08:36:59,482 | INFO | [a64215b6] Success | Size: 19812 bytes | Nama: mutasi_mandiri_0d4196f4.xlsx
+2026-07-27 08:36:59,482 | INFO | [a64215b6] Workspace cleaned
+2026-07-27 09:45:20,829 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_0d4196f4.xlsx
+2026-07-27 11:45:21,454 | INFO | [cleanup] Job JSON dihapus: a64215b6.json
+2026-07-28 13:25:00,532 | INFO | Upload request from IP: 127.0.0.1
+2026-07-28 13:25:00,572 | INFO | [83d2597b] Total PDF diterima: 1
+2026-07-28 13:25:00,573 | INFO | [83d2597b] Proses convert dimulai (1 file)
+2026-07-28 13:25:00,574 | INFO | [83d2597b] Parsing fde60660f78742e996499a18a1fb65f9.pdf
+2026-07-28 13:25:00,918 | INFO | [83d2597b] fde60660f78742e996499a18a1fb65f9.pdf transaksi: 9
+2026-07-28 13:25:00,918 | INFO | [83d2597b] Total file diproses: 1
+2026-07-28 13:25:00,919 | INFO | [83d2597b] Generating Excel
+2026-07-28 13:25:01,365 | INFO | [83d2597b] Success | Size: 5675 bytes | Nama: mutasi_mandiri_52ea55a1.xlsx
+2026-07-28 13:25:01,366 | INFO | [83d2597b] Workspace cleaned
+2026-07-28 14:30:29,772 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_52ea55a1.xlsx
+2026-07-28 16:30:30,406 | INFO | [cleanup] Job JSON dihapus: 83d2597b.json
+2026-08-04 12:44:26,860 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-08-05 08:36:50,116 | INFO | Upload request from IP: 127.0.0.1
+2026-08-05 08:36:50,142 | INFO | [c4c79755] Total PDF diterima: 1
+2026-08-05 08:36:50,144 | INFO | [c4c79755] Proses convert dimulai (1 file)
+2026-08-05 08:36:50,144 | INFO | [c4c79755] Parsing f6d07ce92eeb43bf9136e8ebf184485c.pdf
+2026-08-05 08:36:50,321 | INFO | [c4c79755] f6d07ce92eeb43bf9136e8ebf184485c.pdf transaksi: 4
+2026-08-05 08:36:50,321 | INFO | [c4c79755] Total file diproses: 1
+2026-08-05 08:36:50,323 | INFO | [c4c79755] Generating Excel
+2026-08-05 08:36:51,146 | INFO | [c4c79755] Success | Size: 5211 bytes | Nama: mutasi_mandiri_b10cc059.xlsx
+2026-08-05 08:36:51,147 | INFO | [c4c79755] Workspace cleaned
+2026-08-05 09:44:33,522 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_b10cc059.xlsx
+2026-08-05 11:44:34,034 | INFO | [cleanup] Job JSON dihapus: c4c79755.json
+2026-08-06 16:28:46,493 | INFO | Upload request from IP: 127.0.0.1
+2026-08-06 16:28:46,497 | INFO | [3f43e2ff] Total PDF diterima: 1
+2026-08-06 16:28:46,498 | INFO | [3f43e2ff] Proses convert dimulai (1 file)
+2026-08-06 16:28:46,499 | INFO | [3f43e2ff] Parsing 0383540ed54048469fe58382ade619e0.pdf
+2026-08-06 16:28:46,804 | INFO | [3f43e2ff] 0383540ed54048469fe58382ade619e0.pdf transaksi: 13
+2026-08-06 16:28:46,804 | INFO | [3f43e2ff] Total file diproses: 1
+2026-08-06 16:28:46,805 | INFO | [3f43e2ff] Generating Excel
+2026-08-06 16:28:47,766 | INFO | [3f43e2ff] Success | Size: 5887 bytes | Nama: mutasi_mandiri_37f23a27.xlsx
+2026-08-06 16:28:47,766 | INFO | [3f43e2ff] Workspace cleaned
+2026-08-06 17:29:42,956 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmsh7k6lb0005tyjwse0dz3q6/output/mutasi_mandiri_37f23a27.xlsx
+2026-08-06 19:29:43,625 | INFO | [cleanup] Job JSON dihapus: 3f43e2ff.json
+2026-08-09 20:50:28,800 | INFO | Upload request from IP: 127.0.0.1
+2026-08-09 20:50:28,868 | INFO | [938beac3] Total PDF diterima: 1
+2026-08-09 20:50:28,869 | INFO | [938beac3] Proses convert dimulai (1 file)
+2026-08-09 20:50:28,869 | INFO | [938beac3] Parsing a9d477478b944834b2e25be864643576.pdf
+2026-08-09 20:50:44,650 | INFO | [938beac3] a9d477478b944834b2e25be864643576.pdf transaksi: 753
+2026-08-09 20:50:44,650 | INFO | [938beac3] Total file diproses: 1
+2026-08-09 20:50:44,650 | INFO | [938beac3] Generating Excel
+2026-08-09 20:50:45,451 | INFO | [938beac3] Success | Size: 42261 bytes | Nama: mutasi_mandiri_dee40928.xlsx
+2026-08-09 20:50:45,452 | INFO | [938beac3] Workspace cleaned
+2026-08-09 21:06:50,136 | INFO | Upload request from IP: 127.0.0.1
+2026-08-09 21:06:50,164 | INFO | [78582dbf] Total PDF diterima: 1
+2026-08-09 21:06:50,165 | INFO | [78582dbf] Proses convert dimulai (1 file)
+2026-08-09 21:06:50,165 | INFO | [78582dbf] Parsing a98d388326e4441c9142783b118567dd.pdf
+2026-08-09 21:06:58,779 | INFO | [78582dbf] a98d388326e4441c9142783b118567dd.pdf transaksi: 753
+2026-08-09 21:06:58,779 | INFO | [78582dbf] Total file diproses: 1
+2026-08-09 21:06:58,779 | INFO | [78582dbf] Generating Excel
+2026-08-09 21:06:59,662 | INFO | [78582dbf] Success | Size: 42261 bytes | Nama: mutasi_mandiri_504274d6.xlsx
+2026-08-09 21:06:59,663 | INFO | [78582dbf] Workspace cleaned
+2026-08-09 22:00:06,038 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_dee40928.xlsx
+2026-08-09 22:15:06,098 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_504274d6.xlsx
+2026-08-10 00:00:06,528 | INFO | [cleanup] Job JSON dihapus: 938beac3.json
+2026-08-10 00:15:06,547 | INFO | [cleanup] Job JSON dihapus: 78582dbf.json
+2026-08-10 08:44:16,203 | INFO | Upload request from IP: 127.0.0.1
+2026-08-10 08:44:16,253 | INFO | [3ee0d581] Total PDF diterima: 1
+2026-08-10 08:44:16,255 | INFO | [3ee0d581] Proses convert dimulai (1 file)
+2026-08-10 08:44:16,255 | INFO | [3ee0d581] Parsing fd8af8c4fcaf48b581418850526ea87e.pdf
+2026-08-10 08:44:16,710 | INFO | [3ee0d581] fd8af8c4fcaf48b581418850526ea87e.pdf transaksi: 21
+2026-08-10 08:44:16,710 | INFO | [3ee0d581] Total file diproses: 1
+2026-08-10 08:44:16,711 | INFO | [3ee0d581] Generating Excel
+2026-08-10 08:44:17,795 | INFO | [3ee0d581] Success | Size: 6165 bytes | Nama: mutasi_mandiri_9c86e652.xlsx
+2026-08-10 08:44:17,795 | INFO | [3ee0d581] Workspace cleaned
+2026-08-10 09:45:09,138 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_9c86e652.xlsx
+2026-08-10 11:45:09,938 | INFO | [cleanup] Job JSON dihapus: 3ee0d581.json
+2026-08-10 13:06:42,071 | INFO | Upload request from IP: 127.0.0.1
+2026-08-10 13:06:42,074 | INFO | [fc107c91] Total PDF diterima: 1
+2026-08-10 13:06:42,075 | INFO | [fc107c91] Proses convert dimulai (1 file)
+2026-08-10 13:06:42,075 | INFO | [fc107c91] Parsing ab7f882f51904aa9934a1515aceacc2f.pdf
+2026-08-10 13:06:43,281 | INFO | [fc107c91] ab7f882f51904aa9934a1515aceacc2f.pdf transaksi: 74
+2026-08-10 13:06:43,281 | INFO | [fc107c91] Total file diproses: 1
+2026-08-10 13:06:43,281 | INFO | [fc107c91] Generating Excel
+2026-08-10 13:06:44,086 | INFO | [fc107c91] Success | Size: 9170 bytes | Nama: mutasi_mandiri_d9882dbf.xlsx
+2026-08-10 13:06:44,087 | INFO | [fc107c91] Workspace cleaned
+2026-08-10 14:15:10,914 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_d9882dbf.xlsx
+2026-08-10 15:18:59,673 | INFO | Upload request from IP: 127.0.0.1
+2026-08-10 15:18:59,680 | INFO | [4ddecf97] Total PDF diterima: 6
+2026-08-10 15:18:59,681 | INFO | [4ddecf97] Proses convert dimulai (6 file)
+2026-08-10 15:18:59,681 | INFO | [4ddecf97] Parsing 1b14b6eadf44496f82ef0155ad05c82c.pdf
+2026-08-10 15:19:00,123 | INFO | [4ddecf97] 1b14b6eadf44496f82ef0155ad05c82c.pdf transaksi: 0
+2026-08-10 15:19:00,123 | INFO | [4ddecf97] Parsing 2c747e501872442bb75c3d6504e83d37.pdf
+2026-08-10 15:19:00,491 | INFO | [4ddecf97] 2c747e501872442bb75c3d6504e83d37.pdf transaksi: 0
+2026-08-10 15:19:00,492 | INFO | [4ddecf97] Parsing 39454f689b4c44588e0e94c599010552.pdf
+2026-08-10 15:19:00,868 | INFO | [4ddecf97] 39454f689b4c44588e0e94c599010552.pdf transaksi: 0
+2026-08-10 15:19:00,868 | INFO | [4ddecf97] Parsing 665d74a56e5d4e2fafaafc8e43531501.pdf
+2026-08-10 15:19:10,884 | INFO | [4ddecf97] 665d74a56e5d4e2fafaafc8e43531501.pdf transaksi: 0
+2026-08-10 15:19:10,885 | INFO | [4ddecf97] Parsing f0e5a09cb7104082ab6034995b49f1d5.pdf
+2026-08-10 15:19:11,370 | INFO | [4ddecf97] f0e5a09cb7104082ab6034995b49f1d5.pdf transaksi: 0
+2026-08-10 15:19:11,371 | INFO | [4ddecf97] Parsing fa81362d86904010b8174c6919936bd4.pdf
+2026-08-10 15:19:11,835 | INFO | [4ddecf97] fa81362d86904010b8174c6919936bd4.pdf transaksi: 0
+2026-08-10 15:19:11,836 | INFO | [4ddecf97] Total file diproses: 6
+2026-08-10 15:19:11,836 | INFO | [4ddecf97] Generating Excel
+2026-08-10 15:19:12,879 | INFO | [4ddecf97] Success | Size: 5190 bytes | Nama: mutasi_mandiri_3cf88fab.xlsx
+2026-08-10 15:19:12,880 | INFO | [4ddecf97] Workspace cleaned
+2026-08-10 15:20:25,725 | INFO | Upload request from IP: 127.0.0.1
+2026-08-10 15:20:25,728 | INFO | [e00df131] Total PDF diterima: 1
+2026-08-10 15:20:25,729 | INFO | [e00df131] Proses convert dimulai (1 file)
+2026-08-10 15:20:25,754 | INFO | [e00df131] Parsing 66287dd7cf8c49c2aadc387c0c10f4d1.pdf
+2026-08-10 15:20:26,597 | INFO | [e00df131] 66287dd7cf8c49c2aadc387c0c10f4d1.pdf transaksi: 0
+2026-08-10 15:20:26,598 | INFO | [e00df131] Total file diproses: 1
+2026-08-10 15:20:26,598 | INFO | [e00df131] Generating Excel
+2026-08-10 15:20:27,782 | INFO | [e00df131] Success | Size: 4993 bytes | Nama: mutasi_mandiri_8b89323f.xlsx
+2026-08-10 15:20:27,782 | INFO | [e00df131] Workspace cleaned
+2026-08-10 16:15:11,678 | INFO | [cleanup] Job JSON dihapus: fc107c91.json
+2026-08-10 16:30:11,778 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmshdevjf0004tysf1jpvd7lc/output/mutasi_mandiri_8b89323f.xlsx
+2026-08-10 16:30:11,778 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmshdevjf0004tysf1jpvd7lc/output/mutasi_mandiri_3cf88fab.xlsx
+2026-08-10 18:30:12,586 | INFO | [cleanup] Job JSON dihapus: 4ddecf97.json
+2026-08-10 18:30:12,586 | INFO | [cleanup] Job JSON dihapus: e00df131.json
+2026-08-11 09:16:00,903 | INFO | Upload request from IP: 127.0.0.1
+2026-08-11 09:16:00,927 | INFO | [00fc3e0a] Total PDF diterima: 1
+2026-08-11 09:16:00,928 | INFO | [00fc3e0a] Proses convert dimulai (1 file)
+2026-08-11 09:16:00,928 | INFO | [00fc3e0a] Parsing 3c865a3101084cdca752a5c39173538a.pdf
+2026-08-11 09:16:01,505 | INFO | [00fc3e0a] 3c865a3101084cdca752a5c39173538a.pdf transaksi: 0
+2026-08-11 09:16:01,506 | INFO | [00fc3e0a] Total file diproses: 1
+2026-08-11 09:16:01,506 | INFO | [00fc3e0a] Generating Excel
+2026-08-11 09:16:02,405 | INFO | [00fc3e0a] Success | Size: 4997 bytes | Nama: mutasi_mandiri_bf0078c0.xlsx
+2026-08-11 09:16:02,405 | INFO | [00fc3e0a] Workspace cleaned
+2026-08-11 10:30:18,438 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_bf0078c0.xlsx
+2026-08-11 12:30:19,059 | INFO | [cleanup] Job JSON dihapus: 00fc3e0a.json
+2026-08-11 17:02:19,842 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-08-13 15:14:12,838 | INFO | Upload request from IP: 127.0.0.1
+2026-08-13 15:14:12,874 | INFO | [616913a5] Total PDF diterima: 1
+2026-08-13 15:14:12,875 | INFO | [616913a5] Proses convert dimulai (1 file)
+2026-08-13 15:14:12,876 | INFO | [616913a5] Parsing db452b6e491b4fbeb511df94fc81b146.pdf
+2026-08-13 15:14:15,099 | INFO | [616913a5] db452b6e491b4fbeb511df94fc81b146.pdf transaksi: 182
+2026-08-13 15:14:15,100 | INFO | [616913a5] Total file diproses: 1
+2026-08-13 15:14:15,103 | INFO | [616913a5] Generating Excel
+2026-08-13 15:14:17,081 | INFO | [616913a5] Success | Size: 15896 bytes | Nama: mutasi_mandiri_30ff36a5.xlsx
+2026-08-13 15:14:17,082 | INFO | [616913a5] Workspace cleaned
+2026-08-13 16:17:34,506 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_30ff36a5.xlsx
+2026-08-13 18:17:35,066 | INFO | [cleanup] Job JSON dihapus: 616913a5.json
+2026-08-14 09:37:13,190 | INFO | Upload request from IP: 127.0.0.1
+2026-08-14 09:37:13,230 | INFO | [63787773] Total PDF diterima: 1
+2026-08-14 09:37:13,231 | INFO | [63787773] Proses convert dimulai (1 file)
+2026-08-14 09:37:13,231 | INFO | [63787773] Parsing 5c0a9c2ebd2049f2815bbd39a4ff04eb.pdf
+2026-08-14 09:37:19,151 | INFO | [statement] Blocks: 287
+2026-08-14 09:37:19,159 | INFO | [63787773] 5c0a9c2ebd2049f2815bbd39a4ff04eb.pdf transaksi: 287
+2026-08-14 09:37:19,160 | INFO | [63787773] Total file diproses: 1
+2026-08-14 09:37:19,160 | INFO | [63787773] Generating Excel
+2026-08-14 09:37:19,946 | INFO | [63787773] Success | Size: 21910 bytes | Nama: mutasi_mandiri_cef070ec.xlsx
+2026-08-14 09:37:19,947 | INFO | [63787773] Workspace cleaned
+2026-08-14 10:47:39,967 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_cef070ec.xlsx
+2026-08-14 12:47:40,470 | INFO | [cleanup] Job JSON dihapus: 63787773.json
+2026-08-18 11:44:59,247 | INFO | Upload request from IP: 127.0.0.1
+2026-08-18 11:44:59,503 | INFO | [5d573811] Total PDF diterima: 1
+2026-08-18 11:44:59,731 | INFO | [5d573811] Proses convert dimulai (1 file)
+2026-08-18 11:44:59,732 | INFO | [5d573811] Parsing f2077495e12f4985a9777555b427dcfb.pdf
+2026-08-18 11:45:25,139 | INFO | [statement] Blocks: 287
+2026-08-18 11:45:25,147 | INFO | [5d573811] f2077495e12f4985a9777555b427dcfb.pdf transaksi: 287
+2026-08-18 11:45:25,147 | INFO | [5d573811] Total file diproses: 1
+2026-08-18 11:45:25,254 | INFO | [5d573811] Generating Excel
+2026-08-18 11:45:25,884 | INFO | [5d573811] Success | Size: 21911 bytes | Nama: mutasi_mandiri_c4675659.xlsx
+2026-08-18 11:45:25,884 | INFO | [5d573811] Workspace cleaned
+2026-08-18 12:48:09,908 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_c4675659.xlsx
+2026-08-18 14:48:10,294 | INFO | [cleanup] Job JSON dihapus: 5d573811.json
+2026-08-19 13:12:38,421 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-08-19 21:06:14,640 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-08-21 10:09:53,402 | INFO | Upload request from IP: 127.0.0.1
+2026-08-21 10:09:54,201 | INFO | [d6a77f57] Total PDF diterima: 1
+2026-08-21 10:09:54,315 | INFO | [d6a77f57] Proses convert dimulai (1 file)
+2026-08-21 10:09:54,396 | INFO | [d6a77f57] Parsing 584dbf87664a463fb86a5e3649d1fe4c.pdf
+2026-08-21 10:09:54,711 | ERROR | [d6a77f57] Convert failed: 
+Traceback (most recent call last):
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/venv/lib/python3.10/site-packages/pdfplumber/pdf.py", line 50, in __init__
+    self.doc = PDFDocument(PDFParser(stream), password=password or "")
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/venv/lib/python3.10/site-packages/pdfminer/pdfdocument.py", line 736, in __init__
+    self._initialize_password(password)
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/venv/lib/python3.10/site-packages/pdfminer/pdfdocument.py", line 761, in _initialize_password
+    handler = factory(docid, param, password)
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/venv/lib/python3.10/site-packages/pdfminer/pdfdocument.py", line 350, in __init__
+    self.init()
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/venv/lib/python3.10/site-packages/pdfminer/pdfdocument.py", line 357, in init
+    self.init_key()
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/venv/lib/python3.10/site-packages/pdfminer/pdfdocument.py", line 370, in init_key
+    raise PDFPasswordIncorrect
+pdfminer.pdfdocument.PDFPasswordIncorrect
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/app.py", line 204, in run_conversion
+    data = parse_mandiri_auto(file_path, logger=app.logger)
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/parse_mandiri_astatement.py", line 529, in parse_mandiri_auto
+    return parse_mandiri(pdf_path, debug=debug, logger=logger)
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/parse_mandiri21.py", line 378, in parse_mandiri
+    with pdfplumber.open(pdf_path) as pdf:
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/venv/lib/python3.10/site-packages/pdfplumber/pdf.py", line 107, in open
+    return cls(
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/venv/lib/python3.10/site-packages/pdfplumber/pdf.py", line 52, in __init__
+    raise PdfminerException(e)
+pdfplumber.utils.exceptions.PdfminerException
+2026-08-21 10:10:20,680 | INFO | Upload request from IP: 127.0.0.1
+2026-08-21 10:10:20,703 | INFO | [591e3734] Total PDF diterima: 1
+2026-08-21 10:10:20,704 | INFO | [591e3734] Proses convert dimulai (1 file)
+2026-08-21 10:10:20,705 | INFO | [591e3734] Parsing 53c47779fd534e86a39f698d03773c9e.pdf
+2026-08-21 10:10:20,717 | ERROR | [591e3734] Convert failed: 
+Traceback (most recent call last):
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/venv/lib/python3.10/site-packages/pdfplumber/pdf.py", line 50, in __init__
+    self.doc = PDFDocument(PDFParser(stream), password=password or "")
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/venv/lib/python3.10/site-packages/pdfminer/pdfdocument.py", line 736, in __init__
+    self._initialize_password(password)
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/venv/lib/python3.10/site-packages/pdfminer/pdfdocument.py", line 761, in _initialize_password
+    handler = factory(docid, param, password)
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/venv/lib/python3.10/site-packages/pdfminer/pdfdocument.py", line 350, in __init__
+    self.init()
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/venv/lib/python3.10/site-packages/pdfminer/pdfdocument.py", line 357, in init
+    self.init_key()
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/venv/lib/python3.10/site-packages/pdfminer/pdfdocument.py", line 370, in init_key
+    raise PDFPasswordIncorrect
+pdfminer.pdfdocument.PDFPasswordIncorrect
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/app.py", line 204, in run_conversion
+    data = parse_mandiri_auto(file_path, logger=app.logger)
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/parse_mandiri_astatement.py", line 529, in parse_mandiri_auto
+    return parse_mandiri(pdf_path, debug=debug, logger=logger)
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/parse_mandiri21.py", line 378, in parse_mandiri
+    with pdfplumber.open(pdf_path) as pdf:
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/venv/lib/python3.10/site-packages/pdfplumber/pdf.py", line 107, in open
+    return cls(
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/venv/lib/python3.10/site-packages/pdfplumber/pdf.py", line 52, in __init__
+    raise PdfminerException(e)
+pdfplumber.utils.exceptions.PdfminerException
+2026-08-21 10:21:25,936 | INFO | [cleanup] Folder upload dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmt2dec2p0009tyvx4encllsi/upload/d6a77f57
+2026-08-21 10:21:25,936 | INFO | [cleanup] Folder upload dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmt2dec2p0009tyvx4encllsi/upload/591e3734
+2026-08-21 12:21:26,613 | INFO | [cleanup] Job JSON dihapus: 591e3734.json
+2026-08-21 12:21:26,613 | INFO | [cleanup] Job JSON dihapus: d6a77f57.json
+2026-08-31 15:53:39,407 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-09-03 17:02:53,073 | INFO | Upload request from IP: 127.0.0.1
+2026-09-03 17:02:54,074 | INFO | [cc4eec28] Total PDF diterima: 1
+2026-09-03 17:02:54,309 | INFO | [cc4eec28] Proses convert dimulai (1 file)
+2026-09-03 17:02:54,351 | INFO | [cc4eec28] Parsing 3d9c0bc95f3e496fa207597968fd4a1c.pdf
+2026-09-03 17:02:55,561 | INFO | [cc4eec28] 3d9c0bc95f3e496fa207597968fd4a1c.pdf transaksi: 6
+2026-09-03 17:02:55,561 | INFO | [cc4eec28] Total file diproses: 1
+2026-09-03 17:02:55,597 | INFO | [cc4eec28] Generating Excel
+2026-09-03 17:02:56,715 | INFO | [cc4eec28] Success | Size: 5406 bytes | Nama: mutasi_mandiri_1fec5f01.xlsx
+2026-09-03 17:02:56,778 | INFO | [cc4eec28] Workspace cleaned
+2026-09-03 18:09:01,545 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_1fec5f01.xlsx
+2026-09-03 20:09:02,144 | INFO | [cleanup] Job JSON dihapus: cc4eec28.json
+2026-09-07 10:10:31,364 | INFO | Upload request from IP: 127.0.0.1
+2026-09-07 10:10:31,433 | INFO | [10880545] Total PDF diterima: 1
+2026-09-07 10:10:31,449 | INFO | [10880545] Proses convert dimulai (1 file)
+2026-09-07 10:10:31,449 | INFO | [10880545] Parsing ff9be0242d094e7fb5cae6be348f8afe.pdf
+2026-09-07 10:10:31,710 | INFO | [10880545] ff9be0242d094e7fb5cae6be348f8afe.pdf transaksi: 5
+2026-09-07 10:10:31,710 | INFO | [10880545] Total file diproses: 1
+2026-09-07 10:10:31,710 | INFO | [10880545] Generating Excel
+2026-09-07 10:10:33,516 | INFO | [10880545] Success | Size: 5279 bytes | Nama: mutasi_mandiri_43ca4b8c.xlsx
+2026-09-07 10:10:33,537 | INFO | [10880545] Workspace cleaned
+2026-09-07 10:11:02,300 | INFO | Upload request from IP: 127.0.0.1
+2026-09-07 10:11:02,316 | INFO | [06305a46] Total PDF diterima: 1
+2026-09-07 10:11:02,326 | INFO | [06305a46] Proses convert dimulai (1 file)
+2026-09-07 10:11:02,326 | INFO | [06305a46] Parsing 03585fe651d842f992c51b7cb9ece77a.pdf
+2026-09-07 10:11:02,522 | INFO | [06305a46] 03585fe651d842f992c51b7cb9ece77a.pdf transaksi: 6
+2026-09-07 10:11:02,522 | INFO | [06305a46] Total file diproses: 1
+2026-09-07 10:11:02,522 | INFO | [06305a46] Generating Excel
+2026-09-07 10:11:03,319 | INFO | [06305a46] Success | Size: 5373 bytes | Nama: mutasi_mandiri_86c838dc.xlsx
+2026-09-07 10:11:03,319 | INFO | [06305a46] Workspace cleaned
+2026-09-07 10:11:16,341 | INFO | Upload request from IP: 127.0.0.1
+2026-09-07 10:11:16,345 | INFO | [50de2fdb] Total PDF diterima: 1
+2026-09-07 10:11:16,389 | INFO | [50de2fdb] Proses convert dimulai (1 file)
+2026-09-07 10:11:16,389 | INFO | [50de2fdb] Parsing 4ca58ad7a5e34034b42ad18d1a5c3125.pdf
+2026-09-07 10:11:16,574 | INFO | [50de2fdb] 4ca58ad7a5e34034b42ad18d1a5c3125.pdf transaksi: 5
+2026-09-07 10:11:16,574 | INFO | [50de2fdb] Total file diproses: 1
+2026-09-07 10:11:16,575 | INFO | [50de2fdb] Generating Excel
+2026-09-07 10:11:17,328 | INFO | [50de2fdb] Success | Size: 5279 bytes | Nama: mutasi_mandiri_66d4e000.xlsx
+2026-09-07 10:11:17,329 | INFO | [50de2fdb] Workspace cleaned
+2026-09-07 10:11:25,502 | INFO | Upload request from IP: 127.0.0.1
+2026-09-07 10:11:25,506 | INFO | [9aa54dd1] Total PDF diterima: 1
+2026-09-07 10:11:25,507 | INFO | [9aa54dd1] Proses convert dimulai (1 file)
+2026-09-07 10:11:25,507 | INFO | [9aa54dd1] Parsing 40f0156ef8a749e597e50b4df94dbe92.pdf
+2026-09-07 10:11:35,939 | INFO | [9aa54dd1] 40f0156ef8a749e597e50b4df94dbe92.pdf transaksi: 6
+2026-09-07 10:11:35,940 | INFO | [9aa54dd1] Total file diproses: 1
+2026-09-07 10:11:35,940 | INFO | [9aa54dd1] Generating Excel
+2026-09-07 10:11:36,680 | INFO | [9aa54dd1] Success | Size: 5373 bytes | Nama: mutasi_mandiri_0a75a1cf.xlsx
+2026-09-07 10:11:36,680 | INFO | [9aa54dd1] Workspace cleaned
+2026-09-07 10:11:44,771 | INFO | Upload request from IP: 127.0.0.1
+2026-09-07 10:11:44,773 | INFO | [7857d110] Total PDF diterima: 1
+2026-09-07 10:11:44,774 | INFO | [7857d110] Proses convert dimulai (1 file)
+2026-09-07 10:11:44,774 | INFO | [7857d110] Parsing 24782545f9c04bc89fa94f56f889d942.pdf
+2026-09-07 10:11:44,966 | INFO | [7857d110] 24782545f9c04bc89fa94f56f889d942.pdf transaksi: 6
+2026-09-07 10:11:44,966 | INFO | [7857d110] Total file diproses: 1
+2026-09-07 10:11:44,967 | INFO | [7857d110] Generating Excel
+2026-09-07 10:11:45,706 | INFO | [7857d110] Success | Size: 5370 bytes | Nama: mutasi_mandiri_891f2576.xlsx
+2026-09-07 10:11:45,707 | INFO | [7857d110] Workspace cleaned
+2026-09-07 10:11:54,401 | INFO | Upload request from IP: 127.0.0.1
+2026-09-07 10:11:54,403 | INFO | [742e323a] Total PDF diterima: 1
+2026-09-07 10:11:54,403 | INFO | [742e323a] Proses convert dimulai (1 file)
+2026-09-07 10:11:54,404 | INFO | [742e323a] Parsing 749384199b564e1abb93fc5b4aba01a2.pdf
+2026-09-07 10:11:54,580 | INFO | [742e323a] 749384199b564e1abb93fc5b4aba01a2.pdf transaksi: 5
+2026-09-07 10:11:54,580 | INFO | [742e323a] Total file diproses: 1
+2026-09-07 10:11:54,580 | INFO | [742e323a] Generating Excel
+2026-09-07 10:11:54,713 | INFO | Upload request from IP: 127.0.0.1
+2026-09-07 10:11:54,715 | INFO | [3e9735fe] Total PDF diterima: 1
+2026-09-07 10:11:54,716 | INFO | [3e9735fe] Proses convert dimulai (1 file)
+2026-09-07 10:11:54,716 | INFO | [3e9735fe] Parsing 23724dc14ed143a8bd10f7c9bd260bdb.pdf
+2026-09-07 10:11:54,906 | INFO | [3e9735fe] 23724dc14ed143a8bd10f7c9bd260bdb.pdf transaksi: 6
+2026-09-07 10:11:54,906 | INFO | [3e9735fe] Total file diproses: 1
+2026-09-07 10:11:54,907 | INFO | [3e9735fe] Generating Excel
+2026-09-07 10:11:55,322 | INFO | [742e323a] Success | Size: 5323 bytes | Nama: mutasi_mandiri_2abd3a71.xlsx
+2026-09-07 10:11:55,323 | INFO | [742e323a] Workspace cleaned
+2026-09-07 10:11:55,350 | INFO | [3e9735fe] Success | Size: 5370 bytes | Nama: mutasi_mandiri_d2746f92.xlsx
+2026-09-07 10:11:55,351 | INFO | [3e9735fe] Workspace cleaned
+2026-09-07 10:12:03,205 | INFO | Upload request from IP: 127.0.0.1
+2026-09-07 10:12:03,209 | INFO | [730e3787] Total PDF diterima: 1
+2026-09-07 10:12:03,210 | INFO | [730e3787] Proses convert dimulai (1 file)
+2026-09-07 10:12:03,210 | INFO | [730e3787] Parsing 691aba0a2480487cab1dc760dd6ac525.pdf
+2026-09-07 10:12:03,459 | INFO | [730e3787] 691aba0a2480487cab1dc760dd6ac525.pdf transaksi: 9
+2026-09-07 10:12:03,459 | INFO | [730e3787] Total file diproses: 1
+2026-09-07 10:12:03,460 | INFO | [730e3787] Generating Excel
+2026-09-07 10:12:04,554 | INFO | [730e3787] Success | Size: 5559 bytes | Nama: mutasi_mandiri_77a5167d.xlsx
+2026-09-07 10:12:04,555 | INFO | [730e3787] Workspace cleaned
+2026-09-07 10:12:30,130 | INFO | Upload request from IP: 127.0.0.1
+2026-09-07 10:12:30,134 | INFO | [a836c711] Total PDF diterima: 1
+2026-09-07 10:12:30,135 | INFO | [a836c711] Proses convert dimulai (1 file)
+2026-09-07 10:12:30,135 | INFO | [a836c711] Parsing 98e4e02aea5342979e1840b5ca173d40.pdf
+2026-09-07 10:12:30,345 | INFO | [a836c711] 98e4e02aea5342979e1840b5ca173d40.pdf transaksi: 5
+2026-09-07 10:12:30,345 | INFO | [a836c711] Total file diproses: 1
+2026-09-07 10:12:30,346 | INFO | [a836c711] Generating Excel
+2026-09-07 10:12:31,574 | INFO | [a836c711] Success | Size: 5322 bytes | Nama: mutasi_mandiri_80c59e29.xlsx
+2026-09-07 10:12:31,575 | INFO | [a836c711] Workspace cleaned
+2026-09-07 10:12:58,695 | INFO | Upload request from IP: 127.0.0.1
+2026-09-07 10:12:58,697 | INFO | [99b855cf] Total PDF diterima: 1
+2026-09-07 10:12:58,698 | INFO | [99b855cf] Proses convert dimulai (1 file)
+2026-09-07 10:12:58,698 | INFO | [99b855cf] Parsing d721eb24de1749bcbf979cea646d8bea.pdf
+2026-09-07 10:12:58,959 | INFO | [99b855cf] d721eb24de1749bcbf979cea646d8bea.pdf transaksi: 9
+2026-09-07 10:12:58,960 | INFO | [99b855cf] Total file diproses: 1
+2026-09-07 10:12:58,960 | INFO | [99b855cf] Generating Excel
+2026-09-07 10:12:59,983 | INFO | [99b855cf] Success | Size: 5560 bytes | Nama: mutasi_mandiri_99bc3fa9.xlsx
+2026-09-07 10:12:59,984 | INFO | [99b855cf] Workspace cleaned
+2026-09-07 11:24:27,562 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_66d4e000.xlsx
+2026-09-07 11:24:27,563 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_77a5167d.xlsx
+2026-09-07 11:24:27,563 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_86c838dc.xlsx
+2026-09-07 11:24:27,563 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_0a75a1cf.xlsx
+2026-09-07 11:24:27,564 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_43ca4b8c.xlsx
+2026-09-07 11:24:27,565 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_80c59e29.xlsx
+2026-09-07 11:24:27,565 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_2abd3a71.xlsx
+2026-09-07 11:24:27,565 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_99bc3fa9.xlsx
+2026-09-07 11:24:27,565 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_d2746f92.xlsx
+2026-09-07 11:24:27,566 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_891f2576.xlsx
+2026-09-07 13:24:28,311 | INFO | [cleanup] Job JSON dihapus: 730e3787.json
+2026-09-07 13:24:28,312 | INFO | [cleanup] Job JSON dihapus: a836c711.json
+2026-09-07 13:24:28,312 | INFO | [cleanup] Job JSON dihapus: 742e323a.json
+2026-09-07 13:24:28,312 | INFO | [cleanup] Job JSON dihapus: 10880545.json
+2026-09-07 13:24:28,313 | INFO | [cleanup] Job JSON dihapus: 7857d110.json
+2026-09-07 13:24:28,313 | INFO | [cleanup] Job JSON dihapus: 3e9735fe.json
+2026-09-07 13:24:28,313 | INFO | [cleanup] Job JSON dihapus: 50de2fdb.json
+2026-09-07 13:24:28,314 | INFO | [cleanup] Job JSON dihapus: 9aa54dd1.json
+2026-09-07 13:24:28,314 | INFO | [cleanup] Job JSON dihapus: 06305a46.json
+2026-09-07 13:24:28,314 | INFO | [cleanup] Job JSON dihapus: 99b855cf.json
+2026-09-08 11:41:04,547 | INFO | Upload request from IP: 127.0.0.1
+2026-09-08 11:41:04,678 | INFO | [71c2216e] Total PDF diterima: 1
+2026-09-08 11:41:04,706 | INFO | [71c2216e] Proses convert dimulai (1 file)
+2026-09-08 11:41:04,706 | INFO | [71c2216e] Parsing ba78214e0f46452b8679167519d6dffa.pdf
+2026-09-08 11:41:13,565 | INFO | [71c2216e] ba78214e0f46452b8679167519d6dffa.pdf transaksi: 613
+2026-09-08 11:41:13,566 | INFO | [71c2216e] Total file diproses: 1
+2026-09-08 11:41:13,566 | INFO | [71c2216e] Generating Excel
+2026-09-08 11:41:15,100 | INFO | [71c2216e] Success | Size: 35705 bytes | Nama: mutasi_mandiri_be6fb737.xlsx
+2026-09-08 11:41:15,101 | INFO | [71c2216e] Workspace cleaned
+2026-09-08 12:54:35,474 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_be6fb737.xlsx
+2026-09-08 13:19:49,097 | INFO | Upload request from IP: 127.0.0.1
+2026-09-08 13:19:49,103 | INFO | [ca756f23] Total PDF diterima: 1
+2026-09-08 13:19:49,104 | INFO | [ca756f23] Proses convert dimulai (1 file)
+2026-09-08 13:19:49,104 | INFO | [ca756f23] Parsing 80be47fd29c6440db56fa183fe8cc129.pdf
+2026-09-08 13:19:49,606 | INFO | [ca756f23] 80be47fd29c6440db56fa183fe8cc129.pdf transaksi: 19
+2026-09-08 13:19:49,606 | INFO | [ca756f23] Total file diproses: 1
+2026-09-08 13:19:49,606 | INFO | [ca756f23] Generating Excel
+2026-09-08 13:19:50,384 | INFO | [ca756f23] Success | Size: 6071 bytes | Nama: mutasi_mandiri_ed5aaade.xlsx
+2026-09-08 13:19:50,384 | INFO | [ca756f23] Workspace cleaned
+2026-09-08 14:07:59,248 | INFO | Upload request from IP: 127.0.0.1
+2026-09-08 14:07:59,270 | INFO | [e11ba0a2] Total PDF diterima: 1
+2026-09-08 14:07:59,271 | INFO | [e11ba0a2] Proses convert dimulai (1 file)
+2026-09-08 14:07:59,271 | INFO | [e11ba0a2] Parsing 073f979dd2c3443aba646e0da5c23e42.pdf
+2026-09-08 14:07:59,644 | INFO | [e11ba0a2] 073f979dd2c3443aba646e0da5c23e42.pdf transaksi: 19
+2026-09-08 14:07:59,644 | INFO | [e11ba0a2] Total file diproses: 1
+2026-09-08 14:07:59,645 | INFO | [e11ba0a2] Generating Excel
+2026-09-08 14:08:00,472 | INFO | [e11ba0a2] Success | Size: 6071 bytes | Nama: mutasi_mandiri_4d1b7346.xlsx
+2026-09-08 14:08:00,473 | INFO | [e11ba0a2] Workspace cleaned
+2026-09-08 14:24:35,826 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_ed5aaade.xlsx
+2026-09-08 14:54:35,956 | INFO | [cleanup] Job JSON dihapus: 71c2216e.json
+2026-09-08 15:09:36,056 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_4d1b7346.xlsx
+2026-09-08 16:24:36,410 | INFO | [cleanup] Job JSON dihapus: ca756f23.json
+2026-09-08 17:09:36,709 | INFO | [cleanup] Job JSON dihapus: e11ba0a2.json
+2026-09-09 08:09:18,192 | INFO | Upload request from IP: 127.0.0.1
+2026-09-09 08:09:19,133 | INFO | [7a873f7f] Total PDF diterima: 1
+2026-09-09 08:09:19,183 | INFO | [7a873f7f] Proses convert dimulai (1 file)
+2026-09-09 08:09:19,184 | INFO | [7a873f7f] Parsing 31f3035a65b3461dac97f46d9d65ff18.pdf
+2026-09-09 08:09:33,458 | INFO | [7a873f7f] 31f3035a65b3461dac97f46d9d65ff18.pdf transaksi: 50
+2026-09-09 08:09:33,458 | INFO | [7a873f7f] Total file diproses: 1
+2026-09-09 08:09:33,458 | INFO | [7a873f7f] Generating Excel
+2026-09-09 08:09:34,485 | INFO | [7a873f7f] Success | Size: 7415 bytes | Nama: mutasi_mandiri_2897aa0e.xlsx
+2026-09-09 08:09:34,485 | INFO | [7a873f7f] Workspace cleaned
+2026-09-09 08:50:04,975 | INFO | Upload request from IP: 127.0.0.1
+2026-09-09 08:50:04,994 | INFO | [daeee913] Total PDF diterima: 1
+2026-09-09 08:50:04,995 | INFO | [daeee913] Proses convert dimulai (1 file)
+2026-09-09 08:50:04,996 | INFO | [daeee913] Parsing 64a4485ffc744e91ada0b1a21477a592.pdf
+2026-09-09 08:50:08,466 | INFO | [daeee913] 64a4485ffc744e91ada0b1a21477a592.pdf transaksi: 72
+2026-09-09 08:50:08,466 | INFO | [daeee913] Total file diproses: 1
+2026-09-09 08:50:08,466 | INFO | [daeee913] Generating Excel
+2026-09-09 08:50:09,922 | INFO | [daeee913] Success | Size: 8560 bytes | Nama: mutasi_mandiri_0c64a9b3.xlsx
+2026-09-09 08:50:09,923 | INFO | [daeee913] Workspace cleaned
+2026-09-09 09:09:41,427 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmtp6bsuj004ityp5zqdtbes9/output/mutasi_mandiri_2897aa0e.xlsx
+2026-09-09 09:22:08,754 | INFO | Upload request from IP: 127.0.0.1
+2026-09-09 09:22:08,764 | INFO | [ecf379ea] Total PDF diterima: 1
+2026-09-09 09:22:08,765 | INFO | [ecf379ea] Proses convert dimulai (1 file)
+2026-09-09 09:22:08,766 | INFO | [ecf379ea] Parsing 42e01489d6f944fc9e7a9f4ab18e3fe0.pdf
+2026-09-09 09:22:20,051 | INFO | [ecf379ea] 42e01489d6f944fc9e7a9f4ab18e3fe0.pdf transaksi: 193
+2026-09-09 09:22:20,051 | INFO | [ecf379ea] Total file diproses: 1
+2026-09-09 09:22:20,052 | INFO | [ecf379ea] Generating Excel
+2026-09-09 09:22:21,219 | INFO | [ecf379ea] Success | Size: 14572 bytes | Nama: mutasi_mandiri_944c6caf.xlsx
+2026-09-09 09:22:21,219 | INFO | [ecf379ea] Workspace cleaned
+2026-09-09 09:54:41,618 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmtp6bsuj004ityp5zqdtbes9/output/mutasi_mandiri_0c64a9b3.xlsx
+2026-09-09 10:24:41,773 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmtp6bsuj004ityp5zqdtbes9/output/mutasi_mandiri_944c6caf.xlsx
+2026-09-09 11:09:42,000 | INFO | [cleanup] Job JSON dihapus: 7a873f7f.json
+2026-09-09 11:36:54,036 | INFO | Upload request from IP: 127.0.0.1
+2026-09-09 11:36:54,040 | INFO | [666e04f2] Total PDF diterima: 1
+2026-09-09 11:36:54,041 | INFO | [666e04f2] Proses convert dimulai (1 file)
+2026-09-09 11:36:54,041 | INFO | [666e04f2] Parsing bf8fbb25a6074f65a7f603b4b29b25ad.pdf
+2026-09-09 11:36:57,810 | INFO | [666e04f2] bf8fbb25a6074f65a7f603b4b29b25ad.pdf transaksi: 0
+2026-09-09 11:36:57,811 | INFO | [666e04f2] Total file diproses: 1
+2026-09-09 11:36:57,811 | INFO | [666e04f2] Generating Excel
+2026-09-09 11:36:58,783 | INFO | [666e04f2] Success | Size: 4988 bytes | Nama: mutasi_mandiri_87546e14.xlsx
+2026-09-09 11:36:58,784 | INFO | [666e04f2] Workspace cleaned
+2026-09-09 11:40:11,025 | INFO | Upload request from IP: 127.0.0.1
+2026-09-09 11:40:11,029 | INFO | [1cdeaa36] Total PDF diterima: 1
+2026-09-09 11:40:11,030 | INFO | [1cdeaa36] Proses convert dimulai (1 file)
+2026-09-09 11:40:11,031 | INFO | [1cdeaa36] Parsing 02842fdf9edf4ff4ba79a4d957d7b818.pdf
+2026-09-09 11:40:13,125 | INFO | [1cdeaa36] 02842fdf9edf4ff4ba79a4d957d7b818.pdf transaksi: 0
+2026-09-09 11:40:13,125 | INFO | [1cdeaa36] Total file diproses: 1
+2026-09-09 11:40:13,125 | INFO | [1cdeaa36] Generating Excel
+2026-09-09 11:40:14,000 | INFO | [1cdeaa36] Success | Size: 4987 bytes | Nama: mutasi_mandiri_b9d26f6d.xlsx
+2026-09-09 11:40:14,000 | INFO | [1cdeaa36] Workspace cleaned
+2026-09-09 11:54:42,189 | INFO | [cleanup] Job JSON dihapus: daeee913.json
+2026-09-09 12:24:42,346 | INFO | [cleanup] Job JSON dihapus: ecf379ea.json
+2026-09-09 12:39:42,446 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmtp6bsuj004ityp5zqdtbes9/output/mutasi_mandiri_87546e14.xlsx
+2026-09-09 12:54:42,490 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmtp6bsuj004ityp5zqdtbes9/output/mutasi_mandiri_b9d26f6d.xlsx
+2026-09-09 14:39:42,930 | INFO | [cleanup] Job JSON dihapus: 666e04f2.json
+2026-09-09 14:54:43,029 | INFO | [cleanup] Job JSON dihapus: 1cdeaa36.json
+2026-09-11 09:14:22,458 | INFO | Upload request from IP: 127.0.0.1
+2026-09-11 09:14:22,508 | INFO | [8b67a304] Total PDF diterima: 1
+2026-09-11 09:14:22,519 | INFO | [8b67a304] Proses convert dimulai (1 file)
+2026-09-11 09:14:22,519 | INFO | [8b67a304] Parsing 4a85bf1d5eab4225a98621dfb6fba79e.pdf
+2026-09-11 09:14:29,984 | INFO | [8b67a304] 4a85bf1d5eab4225a98621dfb6fba79e.pdf transaksi: 159
+2026-09-11 09:14:29,984 | INFO | [8b67a304] Total file diproses: 1
+2026-09-11 09:14:29,984 | INFO | [8b67a304] Generating Excel
+2026-09-11 09:14:31,509 | INFO | [8b67a304] Success | Size: 12992 bytes | Nama: mutasi_mandiri_796d1bdc.xlsx
+2026-09-11 09:14:31,509 | INFO | [8b67a304] Workspace cleaned
+2026-09-11 10:24:55,274 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmtp6bsuj004ityp5zqdtbes9/output/mutasi_mandiri_796d1bdc.xlsx
+2026-09-11 12:24:55,772 | INFO | [cleanup] Job JSON dihapus: 8b67a304.json
+2026-09-14 14:48:59,585 | INFO | Upload request from IP: 127.0.0.1
+2026-09-14 14:48:59,635 | INFO | [7997a149] Total PDF diterima: 1
+2026-09-14 14:48:59,636 | INFO | [7997a149] Proses convert dimulai (1 file)
+2026-09-14 14:48:59,636 | INFO | [7997a149] Parsing 3e61a93eab644a08980b4e317dd982e1.pdf
+2026-09-14 14:49:01,634 | INFO | [7997a149] 3e61a93eab644a08980b4e317dd982e1.pdf transaksi: 0
+2026-09-14 14:49:01,634 | INFO | [7997a149] Total file diproses: 1
+2026-09-14 14:49:01,634 | INFO | [7997a149] Generating Excel
+2026-09-14 14:49:02,511 | INFO | [7997a149] Success | Size: 4992 bytes | Nama: mutasi_mandiri_a1f75e3e.xlsx
+2026-09-14 14:49:02,512 | INFO | [7997a149] Workspace cleaned
+2026-09-14 15:55:17,654 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_a1f75e3e.xlsx
+2026-09-14 17:55:18,290 | INFO | [cleanup] Job JSON dihapus: 7997a149.json
+2026-09-16 09:24:43,162 | INFO | Upload request from IP: 127.0.0.1
+2026-09-16 09:24:43,381 | INFO | [82289de1] Total PDF diterima: 1
+2026-09-16 09:24:43,392 | INFO | [82289de1] Proses convert dimulai (1 file)
+2026-09-16 09:24:43,392 | INFO | [82289de1] Parsing 235c2877ee8a466689f530bbc65778d3.pdf
+2026-09-16 09:25:42,587 | INFO | [82289de1] 235c2877ee8a466689f530bbc65778d3.pdf transaksi: 774
+2026-09-16 09:25:42,588 | INFO | [82289de1] Total file diproses: 1
+2026-09-16 09:25:42,588 | INFO | [82289de1] Generating Excel
+2026-09-16 09:25:43,435 | INFO | [82289de1] Success | Size: 43290 bytes | Nama: mutasi_mandiri_0db7e17d.xlsx
+2026-09-16 09:25:43,436 | INFO | [82289de1] Workspace cleaned
+2026-09-16 10:40:30,546 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_0db7e17d.xlsx
+2026-09-16 12:40:31,010 | INFO | [cleanup] Job JSON dihapus: 82289de1.json
+2026-09-18 15:18:41,136 | INFO | Upload request from IP: 127.0.0.1
+2026-09-18 15:18:41,643 | INFO | [447e888c] Total PDF diterima: 1
+2026-09-18 15:18:41,697 | INFO | [447e888c] Proses convert dimulai (1 file)
+2026-09-18 15:18:41,704 | INFO | [447e888c] Parsing bed9c1bdc1b944009aa44429cb6d7eed.pdf
+2026-09-18 15:20:00,184 | INFO | [statement] Blocks: 302
+2026-09-18 15:20:00,192 | INFO | [447e888c] bed9c1bdc1b944009aa44429cb6d7eed.pdf transaksi: 302
+2026-09-18 15:20:00,192 | INFO | [447e888c] Total file diproses: 1
+2026-09-18 15:20:00,193 | INFO | [447e888c] Generating Excel
+2026-09-18 15:20:00,863 | INFO | [447e888c] Success | Size: 23260 bytes | Nama: mutasi_mandiri_8109f9eb.xlsx
+2026-09-18 15:20:00,864 | INFO | [447e888c] Workspace cleaned
+2026-09-18 16:25:46,955 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_8109f9eb.xlsx
+2026-09-18 17:03:04,618 | INFO | Upload request from IP: 127.0.0.1
+2026-09-18 17:03:04,625 | INFO | [05a777c0] Total PDF diterima: 1
+2026-09-18 17:03:04,626 | INFO | [05a777c0] Proses convert dimulai (1 file)
+2026-09-18 17:03:04,627 | INFO | [05a777c0] Parsing 43d6a85e0b9741e0b531abd82f2b2a3b.pdf
+2026-09-18 17:03:10,982 | INFO | [statement] Blocks: 302
+2026-09-18 17:03:10,991 | INFO | [05a777c0] 43d6a85e0b9741e0b531abd82f2b2a3b.pdf transaksi: 302
+2026-09-18 17:03:10,992 | INFO | [05a777c0] Total file diproses: 1
+2026-09-18 17:03:10,992 | INFO | [05a777c0] Generating Excel
+2026-09-18 17:03:11,900 | INFO | [05a777c0] Success | Size: 23262 bytes | Nama: mutasi_mandiri_c228f7b6.xlsx
+2026-09-18 17:03:11,901 | INFO | [05a777c0] Workspace cleaned
+2026-09-18 18:10:47,597 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_c228f7b6.xlsx
+2026-09-18 18:25:47,698 | INFO | [cleanup] Job JSON dihapus: 447e888c.json
+2026-09-18 20:10:48,243 | INFO | [cleanup] Job JSON dihapus: 05a777c0.json
+2026-09-22 10:52:13,299 | INFO | Upload request from IP: 127.0.0.1
+2026-09-22 10:52:13,418 | INFO | [157d4074] Total PDF diterima: 1
+2026-09-22 10:52:13,510 | INFO | [157d4074] Proses convert dimulai (1 file)
+2026-09-22 10:52:13,511 | INFO | [157d4074] Parsing 0ce5912bde8f4a06a97c9c522b9673eb.pdf
+2026-09-22 10:52:34,036 | INFO | [157d4074] 0ce5912bde8f4a06a97c9c522b9673eb.pdf transaksi: 241
+2026-09-22 10:52:34,037 | INFO | [157d4074] Total file diproses: 1
+2026-09-22 10:52:34,037 | INFO | [157d4074] Generating Excel
+2026-09-22 10:52:35,105 | INFO | [157d4074] Success | Size: 19013 bytes | Nama: mutasi_mandiri_021d3c4b.xlsx
+2026-09-22 10:52:35,106 | INFO | [157d4074] Workspace cleaned
+2026-09-22 10:52:58,534 | INFO | Upload request from IP: 127.0.0.1
+2026-09-22 10:52:58,541 | INFO | [f37b6ad9] Total PDF diterima: 1
+2026-09-22 10:52:58,541 | INFO | [f37b6ad9] Proses convert dimulai (1 file)
+2026-09-22 10:52:58,542 | INFO | [f37b6ad9] Parsing a6ad1b429a1b40a4af7b19eae801fb88.pdf
+2026-09-22 10:53:02,016 | INFO | [f37b6ad9] a6ad1b429a1b40a4af7b19eae801fb88.pdf transaksi: 286
+2026-09-22 10:53:02,017 | INFO | [f37b6ad9] Total file diproses: 1
+2026-09-22 10:53:02,017 | INFO | [f37b6ad9] Generating Excel
+2026-09-22 10:53:02,759 | INFO | [f37b6ad9] Success | Size: 21524 bytes | Nama: mutasi_mandiri_1035a332.xlsx
+2026-09-22 10:53:02,760 | INFO | [f37b6ad9] Workspace cleaned
+2026-09-22 10:53:44,386 | INFO | Upload request from IP: 127.0.0.1
+2026-09-22 10:53:44,397 | INFO | [e43d1eca] Total PDF diterima: 1
+2026-09-22 10:53:44,399 | INFO | [e43d1eca] Proses convert dimulai (1 file)
+2026-09-22 10:53:44,399 | INFO | [e43d1eca] Parsing 499dd33075e44b7fb9c9f756a7650524.pdf
+2026-09-22 10:53:48,267 | INFO | [e43d1eca] 499dd33075e44b7fb9c9f756a7650524.pdf transaksi: 249
+2026-09-22 10:53:48,267 | INFO | [e43d1eca] Total file diproses: 1
+2026-09-22 10:53:48,268 | INFO | [e43d1eca] Generating Excel
+2026-09-22 10:53:48,736 | INFO | [e43d1eca] Success | Size: 18880 bytes | Nama: mutasi_mandiri_a6a9926e.xlsx
+2026-09-22 10:53:48,736 | INFO | [e43d1eca] Workspace cleaned
+2026-09-22 11:56:12,650 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_1035a332.xlsx
+2026-09-22 11:56:12,651 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_021d3c4b.xlsx
+2026-09-22 11:56:12,651 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_a6a9926e.xlsx
+2026-09-22 13:56:13,303 | INFO | [cleanup] Job JSON dihapus: 157d4074.json
+2026-09-22 13:56:13,303 | INFO | [cleanup] Job JSON dihapus: f37b6ad9.json
+2026-09-22 13:56:13,304 | INFO | [cleanup] Job JSON dihapus: e43d1eca.json
+2026-09-23 11:01:48,627 | INFO | Upload request from IP: 127.0.0.1
+2026-09-23 11:01:48,672 | INFO | [44f59134] Total PDF diterima: 1
+2026-09-23 11:01:48,702 | INFO | [44f59134] Proses convert dimulai (1 file)
+2026-09-23 11:01:48,702 | INFO | [44f59134] Parsing 409ed22c27d14b67aa8573fdd2895387.pdf
+2026-09-23 11:01:51,190 | INFO | [44f59134] 409ed22c27d14b67aa8573fdd2895387.pdf transaksi: 189
+2026-09-23 11:01:51,191 | INFO | [44f59134] Total file diproses: 1
+2026-09-23 11:01:51,191 | INFO | [44f59134] Generating Excel
+2026-09-23 11:01:52,156 | INFO | [44f59134] Success | Size: 16183 bytes | Nama: mutasi_mandiri_dafcb87b.xlsx
+2026-09-23 11:01:52,157 | INFO | [44f59134] Workspace cleaned
+2026-09-23 12:11:20,014 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_dafcb87b.xlsx
+2026-09-23 14:11:20,506 | INFO | [cleanup] Job JSON dihapus: 44f59134.json
+2026-09-25 14:14:37,260 | INFO | Upload request from IP: 127.0.0.1
+2026-09-25 14:14:37,906 | INFO | [7c7d2593] Total PDF diterima: 1
+2026-09-25 14:14:38,021 | INFO | [7c7d2593] Proses convert dimulai (1 file)
+2026-09-25 14:14:38,021 | INFO | [7c7d2593] Parsing 7c2f39a61c18486c94d5b6144884010b.pdf
+2026-09-25 14:15:35,768 | INFO | [7c7d2593] 7c2f39a61c18486c94d5b6144884010b.pdf transaksi: 519
+2026-09-25 14:15:35,769 | INFO | [7c7d2593] Total file diproses: 1
+2026-09-25 14:15:35,769 | INFO | [7c7d2593] Generating Excel
+2026-09-25 14:15:36,922 | INFO | [7c7d2593] Success | Size: 31461 bytes | Nama: mutasi_mandiri_77a9c585.xlsx
+2026-09-25 14:15:36,923 | INFO | [7c7d2593] Workspace cleaned
+2026-09-25 15:26:34,774 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_77a9c585.xlsx
+2026-09-25 17:26:35,346 | INFO | [cleanup] Job JSON dihapus: 7c7d2593.json
+2026-10-02 08:36:12,512 | INFO | Upload request from IP: 127.0.0.1
+2026-10-02 08:36:13,665 | INFO | [eb7f2709] Total PDF diterima: 1
+2026-10-02 08:36:14,685 | INFO | [eb7f2709] Proses convert dimulai (1 file)
+2026-10-02 08:36:14,685 | INFO | [eb7f2709] Parsing 2ecfbce2a85e426eb0f2ea640114a971.pdf
+2026-10-02 08:38:13,713 | INFO | [eb7f2709] 2ecfbce2a85e426eb0f2ea640114a971.pdf transaksi: 54
+2026-10-02 08:38:13,713 | INFO | [eb7f2709] Total file diproses: 1
+2026-10-02 08:38:13,763 | INFO | [eb7f2709] Generating Excel
+2026-10-02 08:38:14,553 | INFO | [eb7f2709] Success | Size: 7932 bytes | Nama: mutasi_mandiri_cb90c08a.xlsx
+2026-10-02 08:38:14,554 | INFO | [eb7f2709] Workspace cleaned
+2026-10-02 09:42:21,614 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_cb90c08a.xlsx
+2026-10-02 11:42:22,199 | INFO | [cleanup] Job JSON dihapus: eb7f2709.json
+2026-10-05 08:24:39,697 | INFO | Upload request from IP: 127.0.0.1
+2026-10-05 08:24:39,784 | INFO | [8b8fff85] Total PDF diterima: 1
+2026-10-05 08:24:39,854 | INFO | [8b8fff85] Proses convert dimulai (1 file)
+2026-10-05 08:24:39,855 | INFO | [8b8fff85] Parsing b571171081b942fea909349bb6787874.pdf
+2026-10-05 08:24:41,771 | INFO | [8b8fff85] b571171081b942fea909349bb6787874.pdf transaksi: 0
+2026-10-05 08:24:41,771 | INFO | [8b8fff85] Total file diproses: 1
+2026-10-05 08:24:41,771 | INFO | [8b8fff85] Generating Excel
+2026-10-05 08:24:42,962 | INFO | [8b8fff85] Success | Size: 4990 bytes | Nama: mutasi_mandiri_502e40db.xlsx
+2026-10-05 08:24:43,000 | INFO | [8b8fff85] Workspace cleaned
+2026-10-05 09:27:42,322 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_502e40db.xlsx
+2026-10-05 11:27:42,867 | INFO | [cleanup] Job JSON dihapus: 8b8fff85.json
+2026-10-07 14:14:16,181 | INFO | Upload request from IP: 127.0.0.1
+2026-10-07 14:14:16,270 | INFO | [712d00d8] Total PDF diterima: 1
+2026-10-07 14:14:16,271 | INFO | [712d00d8] Proses convert dimulai (1 file)
+2026-10-07 14:14:16,272 | INFO | [712d00d8] Parsing 2e2ac825d14e4ae49291b4e4fcaa1a23.pdf
+2026-10-07 14:14:29,575 | INFO | [712d00d8] 2e2ac825d14e4ae49291b4e4fcaa1a23.pdf transaksi: 21
+2026-10-07 14:14:29,576 | INFO | [712d00d8] Total file diproses: 1
+2026-10-07 14:14:29,583 | INFO | [712d00d8] Generating Excel
+2026-10-07 14:14:30,492 | INFO | [712d00d8] Success | Size: 6277 bytes | Nama: mutasi_mandiri_47a586dc.xlsx
+2026-10-07 14:14:30,492 | INFO | [712d00d8] Workspace cleaned
+2026-10-07 15:27:57,863 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_47a586dc.xlsx
+2026-10-07 17:27:58,426 | INFO | [cleanup] Job JSON dihapus: 712d00d8.json
+2026-10-16 18:41:54,134 | INFO | Upload request from IP: 127.0.0.1
+2026-10-16 18:41:54,514 | INFO | [9a0dc6ee] Total PDF diterima: 1
+2026-10-16 18:41:54,560 | INFO | [9a0dc6ee] Proses convert dimulai (1 file)
+2026-10-16 18:41:54,567 | INFO | [9a0dc6ee] Parsing e6bfe261469843f8bf26ce8322b374fe.pdf
+2026-10-16 18:42:18,080 | INFO | [9a0dc6ee] e6bfe261469843f8bf26ce8322b374fe.pdf transaksi: 0
+2026-10-16 18:42:18,080 | INFO | [9a0dc6ee] Total file diproses: 1
+2026-10-16 18:42:18,080 | INFO | [9a0dc6ee] Generating Excel
+2026-10-16 18:42:19,563 | INFO | [9a0dc6ee] Success | Size: 4947 bytes | Nama: mutasi_mandiri_04432638.xlsx
+2026-10-16 18:42:19,564 | INFO | [9a0dc6ee] Workspace cleaned
+2026-10-16 19:44:01,957 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmvawd37h00t5typ5ow6vtfow/output/mutasi_mandiri_04432638.xlsx
+2026-10-16 21:44:02,474 | INFO | [cleanup] Job JSON dihapus: 9a0dc6ee.json
+2026-10-18 19:56:35,196 | INFO | Upload request from IP: 127.0.0.1
+2026-10-18 19:56:35,223 | INFO | [5649cb1a] Total PDF diterima: 1
+2026-10-18 19:56:35,224 | INFO | [5649cb1a] Proses convert dimulai (1 file)
+2026-10-18 19:56:35,225 | INFO | [5649cb1a] Parsing 55ed551b667c4d0daadc2bdfe1611dcf.pdf
+2026-10-18 19:56:56,224 | INFO | [5649cb1a] 55ed551b667c4d0daadc2bdfe1611dcf.pdf transaksi: 0
+2026-10-18 19:56:56,224 | INFO | [5649cb1a] Total file diproses: 1
+2026-10-18 19:56:56,225 | INFO | [5649cb1a] Generating Excel
+2026-10-18 19:56:56,872 | INFO | [5649cb1a] Success | Size: 4947 bytes | Nama: mutasi_mandiri_f55ef807.xlsx
+2026-10-18 19:56:56,872 | INFO | [5649cb1a] Workspace cleaned
+2026-10-18 20:59:16,218 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmvdo9kr800txtyp5x3tz1hcl/output/mutasi_mandiri_f55ef807.xlsx
+2026-10-18 22:59:16,712 | INFO | [cleanup] Job JSON dihapus: 5649cb1a.json
+2026-10-19 08:22:05,788 | INFO | Upload request from IP: 127.0.0.1
+2026-10-19 08:22:05,866 | INFO | [e67b58d5] Total PDF diterima: 1
+2026-10-19 08:22:05,867 | INFO | [e67b58d5] Proses convert dimulai (1 file)
+2026-10-19 08:22:05,867 | INFO | [e67b58d5] Parsing 21fc70a9ec57432c8585d27d9173fcc3.pdf
+2026-10-19 08:22:06,324 | INFO | [e67b58d5] 21fc70a9ec57432c8585d27d9173fcc3.pdf transaksi: 8
+2026-10-19 08:22:06,324 | INFO | [e67b58d5] Total file diproses: 1
+2026-10-19 08:22:06,325 | INFO | [e67b58d5] Generating Excel
+2026-10-19 08:22:07,769 | INFO | [e67b58d5] Success | Size: 5516 bytes | Nama: mutasi_mandiri_7effbceb.xlsx
+2026-10-19 08:22:07,770 | INFO | [e67b58d5] Workspace cleaned
+2026-10-19 08:51:03,892 | INFO | Upload request from IP: 127.0.0.1
+2026-10-19 08:51:03,895 | INFO | [44bb5628] Total PDF diterima: 1
+2026-10-19 08:51:03,895 | INFO | [44bb5628] Proses convert dimulai (1 file)
+2026-10-19 08:51:03,896 | INFO | [44bb5628] Parsing ff43d113428c4c90a3021b333c184e9a.pdf
+2026-10-19 08:51:04,953 | INFO | [44bb5628] ff43d113428c4c90a3021b333c184e9a.pdf transaksi: 4
+2026-10-19 08:51:04,953 | INFO | [44bb5628] Total file diproses: 1
+2026-10-19 08:51:04,953 | INFO | [44bb5628] Generating Excel
+2026-10-19 08:51:05,952 | INFO | [44bb5628] Success | Size: 5302 bytes | Nama: mutasi_mandiri_7b8d9031.xlsx
+2026-10-19 08:51:05,953 | INFO | [44bb5628] Workspace cleaned
+2026-10-19 09:29:19,492 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_7effbceb.xlsx
+2026-10-19 09:59:19,649 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_7b8d9031.xlsx
+2026-10-19 10:15:23,930 | INFO | Upload request from IP: 127.0.0.1
+2026-10-19 10:15:24,104 | INFO | [698e878a] Total PDF diterima: 1
+2026-10-19 10:15:24,105 | INFO | [698e878a] Proses convert dimulai (1 file)
+2026-10-19 10:15:24,106 | INFO | [698e878a] Parsing ac3ee3619dec401e91b7fc5879a0b586.pdf
+2026-10-19 10:15:25,043 | INFO | [698e878a] ac3ee3619dec401e91b7fc5879a0b586.pdf transaksi: 41
+2026-10-19 10:15:25,044 | INFO | [698e878a] Total file diproses: 1
+2026-10-19 10:15:25,044 | INFO | [698e878a] Generating Excel
+2026-10-19 10:15:25,935 | INFO | [698e878a] Success | Size: 7082 bytes | Nama: mutasi_mandiri_34c5397a.xlsx
+2026-10-19 10:15:25,935 | INFO | [698e878a] Workspace cleaned
+2026-10-19 11:29:20,179 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_34c5397a.xlsx
+2026-10-19 11:29:20,180 | INFO | [cleanup] Job JSON dihapus: e67b58d5.json
+2026-10-19 11:59:20,382 | INFO | [cleanup] Job JSON dihapus: 44bb5628.json
+2026-10-19 13:29:20,728 | INFO | [cleanup] Job JSON dihapus: 698e878a.json
+2026-10-20 08:28:33,375 | INFO | Upload request from IP: 127.0.0.1
+2026-10-20 08:28:33,379 | INFO | [94fc7bad] Total PDF diterima: 1
+2026-10-20 08:28:33,380 | INFO | [94fc7bad] Proses convert dimulai (1 file)
+2026-10-20 08:28:33,381 | INFO | [94fc7bad] Parsing 3b4f53d21b7f48528347424a4c3a2349.pdf
+2026-10-20 08:28:34,024 | INFO | [94fc7bad] 3b4f53d21b7f48528347424a4c3a2349.pdf transaksi: 0
+2026-10-20 08:28:34,024 | INFO | [94fc7bad] Total file diproses: 1
+2026-10-20 08:28:34,024 | INFO | [94fc7bad] Generating Excel
+2026-10-20 08:28:35,000 | INFO | [94fc7bad] Success | Size: 4993 bytes | Nama: mutasi_mandiri_61784062.xlsx
+2026-10-20 08:28:35,000 | INFO | [94fc7bad] Workspace cleaned
+2026-10-20 09:29:26,472 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_61784062.xlsx
+2026-10-20 11:29:27,137 | INFO | [cleanup] Job JSON dihapus: 94fc7bad.json
+2026-10-20 15:59:53,687 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-10-22 10:55:17,475 | INFO | Upload request from IP: 127.0.0.1
+2026-10-22 10:55:18,755 | INFO | [13db1f8a] Total PDF diterima: 1
+2026-10-22 10:55:18,892 | INFO | [13db1f8a] Proses convert dimulai (1 file)
+2026-10-22 10:55:18,908 | INFO | [13db1f8a] Parsing 6478cab3b2dc4894844886e396981734.pdf
+2026-10-22 10:55:32,113 | INFO | [13db1f8a] 6478cab3b2dc4894844886e396981734.pdf transaksi: 201
+2026-10-22 10:55:32,113 | INFO | [13db1f8a] Total file diproses: 1
+2026-10-22 10:55:32,305 | INFO | [13db1f8a] Generating Excel
+2026-10-22 10:55:33,355 | INFO | [13db1f8a] Success | Size: 16302 bytes | Nama: mutasi_mandiri_832db779.xlsx
+2026-10-22 10:55:33,356 | INFO | [13db1f8a] Workspace cleaned
+2026-10-22 10:57:42,410 | INFO | Upload request from IP: 127.0.0.1
+2026-10-22 10:57:42,427 | INFO | [afd05fcb] Total PDF diterima: 1
+2026-10-22 10:57:42,428 | INFO | [afd05fcb] Proses convert dimulai (1 file)
+2026-10-22 10:57:42,428 | INFO | [afd05fcb] Parsing 5000597ac9e5487891ea114cf60c72a4.pdf
+2026-10-22 10:57:48,448 | INFO | [afd05fcb] 5000597ac9e5487891ea114cf60c72a4.pdf transaksi: 519
+2026-10-22 10:57:48,449 | INFO | [afd05fcb] Total file diproses: 1
+2026-10-22 10:57:48,449 | INFO | [afd05fcb] Generating Excel
+2026-10-22 10:57:49,296 | INFO | [afd05fcb] Success | Size: 31461 bytes | Nama: mutasi_mandiri_42081e49.xlsx
+2026-10-22 10:57:49,296 | INFO | [afd05fcb] Workspace cleaned
+2026-10-22 12:00:07,710 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_832db779.xlsx
+2026-10-22 12:00:07,710 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_42081e49.xlsx
+2026-10-22 14:00:08,299 | INFO | [cleanup] Job JSON dihapus: 13db1f8a.json
+2026-10-22 14:00:08,300 | INFO | [cleanup] Job JSON dihapus: afd05fcb.json
+2026-10-23 08:54:28,641 | INFO | Upload request from IP: 127.0.0.1
+2026-10-23 08:54:28,746 | INFO | [45a689c7] Total PDF diterima: 1
+2026-10-23 08:54:28,815 | INFO | [45a689c7] Proses convert dimulai (1 file)
+2026-10-23 08:54:28,827 | INFO | [45a689c7] Parsing 3b4e0687bfe6429ab8e7621957f85657.pdf
+2026-10-23 08:54:54,593 | INFO | [statement] Blocks: 345
+2026-10-23 08:54:54,603 | INFO | [45a689c7] 3b4e0687bfe6429ab8e7621957f85657.pdf transaksi: 345
+2026-10-23 08:54:54,603 | INFO | [45a689c7] Total file diproses: 1
+2026-10-23 08:54:54,603 | INFO | [45a689c7] Generating Excel
+2026-10-23 08:54:56,132 | INFO | [45a689c7] Success | Size: 25597 bytes | Nama: mutasi_mandiri_03ba47c3.xlsx
+2026-10-23 08:54:56,133 | INFO | [45a689c7] Workspace cleaned
+2026-10-23 09:31:36,827 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-10-23 10:01:36,934 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_03ba47c3.xlsx
+2026-10-23 12:01:37,330 | INFO | [cleanup] Job JSON dihapus: 45a689c7.json
+2026-11-04 09:30:12,054 | INFO | Upload request from IP: 127.0.0.1
+2026-11-04 09:30:14,054 | INFO | [291d30ce] Total PDF diterima: 1
+2026-11-04 09:30:14,234 | INFO | [291d30ce] Proses convert dimulai (1 file)
+2026-11-04 09:30:14,266 | INFO | [291d30ce] Parsing c699ff6d26bf4553b190f48599cec23a.pdf
+2026-11-04 09:30:28,283 | INFO | [291d30ce] c699ff6d26bf4553b190f48599cec23a.pdf transaksi: 86
+2026-11-04 09:30:28,284 | INFO | [291d30ce] Total file diproses: 1
+2026-11-04 09:30:28,380 | INFO | [291d30ce] Generating Excel
+2026-11-04 09:30:29,794 | INFO | [291d30ce] Success | Size: 9021 bytes | Nama: mutasi_mandiri_015132cc.xlsx
+2026-11-04 09:30:29,794 | INFO | [291d30ce] Workspace cleaned
+2026-11-04 09:40:31,145 | INFO | Upload request from IP: 127.0.0.1
+2026-11-04 09:40:31,147 | INFO | [d913a2a8] Total PDF diterima: 1
+2026-11-04 09:40:31,148 | INFO | [d913a2a8] Proses convert dimulai (1 file)
+2026-11-04 09:40:31,148 | INFO | [d913a2a8] Parsing ebdbebdcc1944e6eb2c5f70833755def.pdf
+2026-11-04 09:40:31,418 | INFO | [d913a2a8] ebdbebdcc1944e6eb2c5f70833755def.pdf transaksi: 11
+2026-11-04 09:40:31,418 | INFO | [d913a2a8] Total file diproses: 1
+2026-11-04 09:40:31,418 | INFO | [d913a2a8] Generating Excel
+2026-11-04 09:40:32,893 | INFO | [d913a2a8] Success | Size: 5577 bytes | Nama: mutasi_mandiri_1eb6a946.xlsx
+2026-11-04 09:40:32,893 | INFO | [d913a2a8] Workspace cleaned
+2026-11-04 10:33:05,314 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_015132cc.xlsx
+2026-11-04 10:48:05,394 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_1eb6a946.xlsx
+2026-11-04 12:33:05,906 | INFO | [cleanup] Job JSON dihapus: 291d30ce.json
+2026-11-04 12:48:06,006 | INFO | [cleanup] Job JSON dihapus: d913a2a8.json
+2026-11-04 14:46:29,487 | INFO | Upload request from IP: 127.0.0.1
+2026-11-04 14:46:29,515 | INFO | [73509014] Total PDF diterima: 1
+2026-11-04 14:46:29,516 | INFO | [73509014] Proses convert dimulai (1 file)
+2026-11-04 14:46:29,517 | INFO | [73509014] Parsing d94b031a73e54015b8c9d113db628e2d.pdf
+2026-11-04 14:46:29,909 | INFO | [73509014] d94b031a73e54015b8c9d113db628e2d.pdf transaksi: 27
+2026-11-04 14:46:29,910 | INFO | [73509014] Total file diproses: 1
+2026-11-04 14:46:29,910 | INFO | [73509014] Generating Excel
+2026-11-04 14:46:30,728 | INFO | [73509014] Success | Size: 6029 bytes | Nama: mutasi_mandiri_743ed4a1.xlsx
+2026-11-04 14:46:30,729 | INFO | [73509014] Workspace cleaned
+2026-11-04 15:48:06,919 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmw1tabbv000ltyuqost0hhfm/output/mutasi_mandiri_743ed4a1.xlsx
+2026-11-04 17:48:07,523 | INFO | [cleanup] Job JSON dihapus: 73509014.json
+2026-11-06 08:52:48,387 | INFO | Upload request from IP: 127.0.0.1
+2026-11-06 08:52:48,436 | INFO | [b6ae3d58] Total PDF diterima: 1
+2026-11-06 08:52:48,447 | INFO | [b6ae3d58] Proses convert dimulai (1 file)
+2026-11-06 08:52:48,448 | INFO | [b6ae3d58] Parsing eb70268d39ea4980a1038b4ff4da1c16.pdf
+2026-11-06 08:53:12,023 | INFO | [b6ae3d58] eb70268d39ea4980a1038b4ff4da1c16.pdf transaksi: 10
+2026-11-06 08:53:12,023 | INFO | [b6ae3d58] Total file diproses: 1
+2026-11-06 08:53:12,023 | INFO | [b6ae3d58] Generating Excel
+2026-11-06 08:53:13,137 | INFO | [b6ae3d58] Success | Size: 5604 bytes | Nama: mutasi_mandiri_7ec98e91.xlsx
+2026-11-06 08:53:13,138 | INFO | [b6ae3d58] Workspace cleaned
+2026-11-06 10:03:20,094 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_7ec98e91.xlsx
+2026-11-06 12:03:20,717 | INFO | [cleanup] Job JSON dihapus: b6ae3d58.json
+2026-11-07 05:25:27,839 | INFO | Upload request from IP: 127.0.0.1
+2026-11-07 05:25:27,871 | INFO | [84be4853] Total PDF diterima: 1
+2026-11-07 05:25:27,872 | INFO | [84be4853] Proses convert dimulai (1 file)
+2026-11-07 05:25:27,872 | INFO | [84be4853] Parsing 8791f0a28abd40728a5ccd66843f8ad3.pdf
+2026-11-07 05:25:31,164 | INFO | [84be4853] 8791f0a28abd40728a5ccd66843f8ad3.pdf transaksi: 204
+2026-11-07 05:25:31,164 | INFO | [84be4853] Total file diproses: 1
+2026-11-07 05:25:31,164 | INFO | [84be4853] Generating Excel
+2026-11-07 05:25:35,170 | INFO | [84be4853] Success | Size: 15381 bytes | Nama: mutasi_mandiri_e90db707.xlsx
+2026-11-07 05:25:35,171 | INFO | [84be4853] Workspace cleaned
+2026-11-07 06:33:26,236 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmtp6bsuj004ityp5zqdtbes9/output/mutasi_mandiri_e90db707.xlsx
+2026-11-07 08:33:26,994 | INFO | [cleanup] Job JSON dihapus: 84be4853.json
+2026-11-07 09:46:36,331 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-07 10:31:36,399 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-07 10:46:30,031 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-07 11:01:41,183 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-07 11:16:34,278 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-07 11:46:56,548 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-07 12:16:36,429 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-07 12:31:32,748 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-07 13:16:31,381 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-07 13:31:22,308 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-07 14:01:37,464 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-07 14:31:32,261 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-07 15:16:38,004 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-07 15:46:58,644 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-07 16:01:32,065 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-07 16:16:35,548 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-07 16:31:37,690 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-07 18:01:26,583 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-07 18:16:25,896 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-07 18:31:27,926 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-07 19:46:32,824 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-07 20:16:27,607 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-07 20:31:38,272 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-07 20:47:03,966 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-07 21:01:48,275 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-07 21:46:52,060 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-07 23:01:53,631 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-07 23:17:24,768 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-07 23:46:37,391 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-08 00:16:36,673 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-08 00:31:36,102 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-08 00:46:24,842 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-08 01:32:19,632 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-08 02:02:05,887 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-08 02:16:36,125 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-08 02:31:41,645 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-08 02:46:31,594 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-08 03:01:33,183 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-09 10:02:58,973 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-09 11:04:10,583 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-09 13:32:18,770 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-09 13:47:20,255 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-09 15:17:49,033 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-09 16:02:45,075 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-09 16:32:42,981 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-09 17:03:19,445 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-09 19:33:08,154 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-09 20:17:22,663 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-09 22:32:59,393 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-10 01:18:18,340 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-10 03:03:13,998 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-10 03:18:18,140 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-10 03:33:12,120 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-10 04:02:47,619 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-10 04:32:49,268 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-10 06:03:09,085 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-10 06:32:36,868 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-10 06:48:02,472 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-10 07:03:17,811 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-10 07:33:00,527 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-10 09:18:14,894 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-10 10:18:07,777 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-10 10:24:00,549 | INFO | Upload request from IP: 127.0.0.1
+2026-11-10 10:24:00,634 | INFO | [7cc273d4] Total PDF diterima: 1
+2026-11-10 10:24:00,635 | INFO | [7cc273d4] Proses convert dimulai (1 file)
+2026-11-10 10:24:00,635 | INFO | [7cc273d4] Parsing 15be1d8a74614a8a927401b1cf902d78.pdf
+2026-11-10 10:24:04,799 | INFO | [7cc273d4] 15be1d8a74614a8a927401b1cf902d78.pdf transaksi: 230
+2026-11-10 10:24:04,799 | INFO | [7cc273d4] Total file diproses: 1
+2026-11-10 10:24:04,801 | INFO | [7cc273d4] Generating Excel
+2026-11-10 10:24:06,984 | INFO | [7cc273d4] Success | Size: 16913 bytes | Nama: mutasi_mandiri_84ab83a3.xlsx
+2026-11-10 10:24:06,985 | INFO | [7cc273d4] Workspace cleaned
+2026-11-10 10:29:41,479 | INFO | Upload request from IP: 127.0.0.1
+2026-11-10 10:29:41,486 | INFO | [d9ceea8a] Total PDF diterima: 1
+2026-11-10 10:29:41,486 | INFO | [d9ceea8a] Proses convert dimulai (1 file)
+2026-11-10 10:29:41,487 | INFO | [d9ceea8a] Parsing b16be5f091f545a2a5ffa8e2c71e48d0.pdf
+2026-11-10 10:29:45,382 | INFO | [d9ceea8a] b16be5f091f545a2a5ffa8e2c71e48d0.pdf transaksi: 224
+2026-11-10 10:29:45,382 | INFO | [d9ceea8a] Total file diproses: 1
+2026-11-10 10:29:45,382 | INFO | [d9ceea8a] Generating Excel
+2026-11-10 10:29:47,773 | INFO | [d9ceea8a] Success | Size: 16591 bytes | Nama: mutasi_mandiri_b8bb3563.xlsx
+2026-11-10 10:29:47,773 | INFO | [d9ceea8a] Workspace cleaned
+2026-11-10 10:37:42,826 | INFO | Upload request from IP: 127.0.0.1
+2026-11-10 10:37:42,828 | INFO | [5fac3c8b] Total PDF diterima: 1
+2026-11-10 10:37:42,829 | INFO | [5fac3c8b] Proses convert dimulai (1 file)
+2026-11-10 10:37:42,829 | INFO | [5fac3c8b] Parsing 93da5b3dee8949ddb711cb58f909aadf.pdf
+2026-11-10 10:37:43,208 | INFO | [5fac3c8b] 93da5b3dee8949ddb711cb58f909aadf.pdf transaksi: 6
+2026-11-10 10:37:43,208 | INFO | [5fac3c8b] Total file diproses: 1
+2026-11-10 10:37:43,208 | INFO | [5fac3c8b] Generating Excel
+2026-11-10 10:37:44,145 | INFO | [5fac3c8b] Success | Size: 5308 bytes | Nama: mutasi_mandiri_5a3289a4.xlsx
+2026-11-10 10:37:44,146 | INFO | [5fac3c8b] Workspace cleaned
+2026-11-10 11:02:34,879 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-10 11:32:35,084 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_b8bb3563.xlsx
+2026-11-10 11:32:35,084 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_84ab83a3.xlsx
+2026-11-10 11:47:35,177 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_5a3289a4.xlsx
+2026-11-10 12:18:12,056 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-10 12:32:25,820 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-10 12:47:50,667 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-10 13:32:51,018 | INFO | [cleanup] Job JSON dihapus: 7cc273d4.json
+2026-11-10 13:32:51,018 | INFO | [cleanup] Job JSON dihapus: d9ceea8a.json
+2026-11-10 13:47:51,235 | INFO | [cleanup] Job JSON dihapus: 5fac3c8b.json
+2026-11-10 18:33:25,155 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-11 01:32:33,519 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-11 02:33:12,361 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-11 06:32:57,129 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-11 09:33:53,535 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-11 16:03:37,450 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-11 17:03:31,957 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-11 19:03:59,622 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-11 19:33:29,809 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-11 22:03:37,043 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-11 22:33:35,274 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-12 02:33:37,877 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-12 09:03:49,042 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-12 12:33:47,892 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-12 13:03:57,967 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-12 14:04:21,800 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-12 14:46:37,753 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-12 15:01:04,934 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-12 17:34:12,283 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-12 19:34:24,218 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-12 20:04:05,697 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-12 20:34:24,317 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-13 01:04:42,133 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-13 03:04:23,804 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-13 04:34:08,423 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-13 06:34:31,254 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-13 09:04:40,498 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-13 10:04:20,928 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-13 11:03:58,964 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-13 15:21:06,716 | INFO | Upload request from IP: 127.0.0.1
+2026-11-13 15:21:06,752 | INFO | [854f2dc6] Total PDF diterima: 1
+2026-11-13 15:21:06,753 | INFO | [854f2dc6] Proses convert dimulai (1 file)
+2026-11-13 15:21:06,753 | INFO | [854f2dc6] Parsing cda638f1c79047a198953d3755b632e3.pdf
+2026-11-13 15:21:07,434 | INFO | [854f2dc6] cda638f1c79047a198953d3755b632e3.pdf transaksi: 0
+2026-11-13 15:21:07,435 | INFO | [854f2dc6] Total file diproses: 1
+2026-11-13 15:21:07,435 | INFO | [854f2dc6] Generating Excel
+2026-11-13 15:21:08,544 | INFO | [854f2dc6] Success | Size: 4997 bytes | Nama: mutasi_mandiri_67fc581f.xlsx
+2026-11-13 15:21:08,545 | INFO | [854f2dc6] Workspace cleaned
+2026-11-13 16:34:01,041 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_67fc581f.xlsx
+2026-11-13 18:04:49,566 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-13 18:34:49,765 | INFO | [cleanup] Job JSON dihapus: 854f2dc6.json
+2026-11-14 07:04:38,224 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-14 12:04:28,727 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-14 14:34:45,471 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-14 15:04:48,292 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-14 15:34:59,236 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-14 16:04:41,206 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-14 20:34:46,216 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-14 22:04:27,943 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-15 00:34:27,935 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-15 04:05:20,078 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-15 04:34:23,879 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-15 09:34:31,334 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-15 11:34:48,114 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-15 14:04:45,303 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-15 14:34:42,453 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-15 16:04:36,535 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-15 17:34:33,053 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-15 20:34:35,564 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-16 02:34:20,016 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-16 03:34:36,131 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-16 05:04:29,488 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-16 06:34:28,194 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-16 13:04:37,075 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-16 13:32:01,545 | INFO | Upload request from IP: 127.0.0.1
+2026-11-16 13:32:01,591 | INFO | [157c6bc6] Total PDF diterima: 1
+2026-11-16 13:32:01,617 | INFO | [157c6bc6] Proses convert dimulai (1 file)
+2026-11-16 13:32:01,618 | INFO | [157c6bc6] Parsing 9bed4d1cb73f4b39a5088186b781ec65.pdf
+2026-11-16 13:32:10,357 | INFO | [statement] Blocks: 297
+2026-11-16 13:32:10,366 | INFO | [157c6bc6] 9bed4d1cb73f4b39a5088186b781ec65.pdf transaksi: 297
+2026-11-16 13:32:10,367 | INFO | [157c6bc6] Total file diproses: 1
+2026-11-16 13:32:10,369 | INFO | [157c6bc6] Generating Excel
+2026-11-16 13:32:12,023 | INFO | [157c6bc6] Success | Size: 22634 bytes | Nama: mutasi_mandiri_758533a7.xlsx
+2026-11-16 13:32:12,024 | INFO | [157c6bc6] Workspace cleaned
+2026-11-16 14:34:37,941 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_758533a7.xlsx
+2026-11-16 16:34:14,368 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-16 16:49:14,481 | INFO | [cleanup] Job JSON dihapus: 157c6bc6.json
+2026-11-16 18:04:44,099 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-16 19:04:30,379 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-16 20:34:29,243 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-17 02:34:27,246 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-17 03:04:38,957 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-17 04:34:34,205 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-17 05:04:53,581 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-17 05:34:49,110 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-17 10:34:55,229 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-17 13:24:20,533 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-17 19:05:29,748 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-17 21:05:02,775 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-17 23:05:23,342 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-18 00:05:32,461 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-18 03:35:24,760 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-18 05:05:23,108 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-18 21:45:39,011 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-18 22:35:11,495 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-18 23:04:54,284 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-19 00:05:07,631 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-19 19:05:08,586 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-20 02:04:34,905 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-20 06:04:54,263 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-20 11:05:02,687 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-20 12:04:48,225 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-20 13:34:42,231 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-20 20:05:40,658 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-20 21:04:52,286 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-20 22:05:26,701 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-21 02:35:00,997 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-21 03:04:47,953 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-21 07:35:31,409 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-21 11:05:24,849 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-21 14:35:16,618 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-21 21:35:45,069 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-22 10:35:19,891 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-22 11:05:30,535 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-22 13:35:14,636 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-22 14:05:25,929 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-23 01:05:37,735 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-23 03:05:03,752 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-23 04:35:42,903 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-23 05:05:21,938 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-23 06:35:37,448 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-23 07:05:18,326 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-23 07:35:36,219 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-23 12:05:19,329 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-23 13:05:32,851 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-23 14:05:33,699 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-24 11:35:41,976 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-24 14:05:10,310 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-24 16:14:50,486 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-24 16:50:31,512 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-24 16:56:10,264 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-24 18:05:06,662 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-24 22:34:53,762 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-25 01:35:07,128 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-25 06:05:52,351 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-25 11:35:44,918 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-25 20:35:52,973 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-25 21:05:15,272 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-26 04:05:18,193 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-26 07:05:28,841 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-26 13:05:30,855 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-26 15:05:47,672 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-26 15:35:21,649 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-26 16:35:45,173 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-27 00:35:44,809 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-27 01:34:51,909 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-27 05:05:17,654 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-27 07:35:40,781 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-27 08:05:37,470 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-27 12:35:34,788 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-27 15:35:50,336 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-27 19:05:27,750 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-27 20:35:02,742 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-27 21:35:23,838 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-27 22:35:34,196 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-28 00:35:23,448 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-28 16:51:33,126 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-29 22:41:23,819 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-30 04:34:36,190 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-30 10:04:55,048 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-30 11:04:38,147 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-30 20:04:48,023 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-30 22:34:26,660 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-11-30 23:34:39,035 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-12-01 00:04:42,140 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-12-01 01:34:46,339 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-12-01 03:34:30,377 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-12-01 05:04:41,766 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-12-01 11:04:48,663 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-12-01 12:34:40,546 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-12-01 15:35:05,190 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-12-01 21:34:46,026 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-12-01 22:34:54,767 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-12-02 02:04:56,067 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-12-02 06:34:51,649 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-12-02 07:04:57,743 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-12-02 10:05:00,803 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-12-02 12:04:54,993 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-12-03 00:05:07,358 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-12-03 02:34:54,147 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-12-03 03:34:52,051 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-12-03 05:04:53,004 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-12-03 09:20:54,448 | INFO | Upload request from IP: 127.0.0.1
+2026-12-03 09:20:54,543 | INFO | [170211be] Total PDF diterima: 1
+2026-12-03 09:20:54,544 | INFO | [170211be] Proses convert dimulai (1 file)
+2026-12-03 09:20:54,544 | INFO | [170211be] Parsing d5c1ed51b977413291884ad2ed71ee1c.pdf
+2026-12-03 09:20:54,854 | INFO | [170211be] d5c1ed51b977413291884ad2ed71ee1c.pdf transaksi: 7
+2026-12-03 09:20:54,854 | INFO | [170211be] Total file diproses: 1
+2026-12-03 09:20:54,865 | INFO | [170211be] Generating Excel
+2026-12-03 09:20:55,793 | INFO | [170211be] Success | Size: 5455 bytes | Nama: mutasi_mandiri_4234b8b7.xlsx
+2026-12-03 09:20:55,794 | INFO | [170211be] Workspace cleaned
+2026-12-03 10:34:55,613 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_4234b8b7.xlsx
+2026-12-03 11:04:57,895 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-12-03 12:34:58,593 | INFO | [cleanup] Job JSON dihapus: 170211be.json
+2026-12-03 15:04:57,184 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-12-11 08:22:26,899 | INFO | Upload request from IP: 127.0.0.1
+2026-12-11 08:22:32,881 | INFO | [c313934c] Total PDF diterima: 1
+2026-12-11 08:22:33,404 | INFO | [c313934c] Proses convert dimulai (1 file)
+2026-12-11 08:22:33,536 | INFO | [c313934c] Parsing 3e9b4a1d49214c85a07bddeeb632d660.pdf
+2026-12-11 08:22:48,347 | INFO | [c313934c] 3e9b4a1d49214c85a07bddeeb632d660.pdf transaksi: 20
+2026-12-11 08:22:48,347 | INFO | [c313934c] Total file diproses: 1
+2026-12-11 08:22:49,456 | INFO | [c313934c] Generating Excel
+2026-12-11 08:22:55,196 | INFO | [c313934c] Success | Size: 6214 bytes | Nama: mutasi_mandiri_2e58f132.xlsx
+2026-12-11 08:22:55,222 | INFO | [c313934c] Workspace cleaned
+2026-12-11 09:36:08,357 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-mandiri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_mandiri_2e58f132.xlsx
+2026-12-11 11:36:09,093 | INFO | [cleanup] Job JSON dihapus: c313934c.json
+2026-12-12 12:36:15,875 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-12-12 14:06:01,484 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-12-12 15:05:26,398 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-12-12 16:05:25,207 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-12-13 05:35:37,955 | INFO | === Mandiri Converter Service Started (port 5004) ===
+2026-12-13 09:06:11,326 | INFO | === Mandiri Converter Service Started (port 5004) ===

@@ -1,0 +1,2303 @@
+[2026-07-16 11:40:59 +0700] [2799879] [INFO] Starting gunicorn 26.0.0
+[2026-07-16 11:40:59 +0700] [2799879] [INFO] Listening at: http://127.0.0.1:5001 (2799879)
+[2026-07-16 11:40:59 +0700] [2799879] [INFO] Using worker: sync
+[2026-07-16 11:40:59 +0700] [2799880] [INFO] Booting worker with pid: 2799880
+[2026-07-16 11:40:59 +0700] [2799879] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-07-16 12:03:50 +0700] [2799879] [INFO] Handling signal: term
+[2026-07-16 12:03:50 +0700] [2799880] [INFO] Worker exiting (pid: 2799880)
+[2026-07-16 12:03:51 +0700] [2799879] [INFO] Worker (pid:2799880) was sent SIGTERM!
+[2026-07-16 12:03:51 +0700] [2799879] [INFO] Shutting down: Master
+[2026-07-16 13:25:46 +0700] [2819347] [INFO] Starting gunicorn 26.0.0
+[2026-07-16 13:25:46 +0700] [2819347] [INFO] Listening at: http://127.0.0.1:5001 (2819347)
+[2026-07-16 13:25:46 +0700] [2819347] [INFO] Using worker: sync
+[2026-07-16 13:25:46 +0700] [2819348] [INFO] Booting worker with pid: 2819348
+[2026-07-16 13:25:46 +0700] [2819347] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-07-16 13:25:46 +0700] [2819348] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/venv/lib/python3.10/site-packages/gunicorn/arbiter.py", line 713, in spawn_worker
+    worker.init_process()
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/venv/lib/python3.10/site-packages/gunicorn/workers/base.py", line 136, in init_process
+    self.load_wsgi()
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/venv/lib/python3.10/site-packages/gunicorn/workers/base.py", line 148, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/venv/lib/python3.10/site-packages/gunicorn/app/base.py", line 66, in wsgi
+    self.callable = self.load()
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/venv/lib/python3.10/site-packages/gunicorn/app/wsgiapp.py", line 57, in load
+    return self.load_wsgiapp()
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/venv/lib/python3.10/site-packages/gunicorn/app/wsgiapp.py", line 47, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/venv/lib/python3.10/site-packages/gunicorn/util.py", line 411, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/app.py", line 6, in <module>
+    from flask import Flask, request, jsonify
+ModuleNotFoundError: No module named 'flask'
+[2026-07-16 13:25:46 +0700] [2819348] [INFO] Worker exiting (pid: 2819348)
+[2026-07-16 13:25:46 +0700] [2819347] [ERROR] Worker (pid:2819348) exited with code 3.
+[2026-07-16 13:25:46 +0700] [2819347] [ERROR] Shutting down: Master
+[2026-07-16 13:25:46 +0700] [2819347] [ERROR] Reason: Worker failed to boot.
+[2026-07-16 13:25:51 +0700] [2819358] [INFO] Starting gunicorn 26.0.0
+[2026-07-16 13:25:51 +0700] [2819358] [INFO] Listening at: http://127.0.0.1:5001 (2819358)
+[2026-07-16 13:25:51 +0700] [2819358] [INFO] Using worker: sync
+[2026-07-16 13:25:51 +0700] [2819359] [INFO] Booting worker with pid: 2819359
+[2026-07-16 13:25:51 +0700] [2819359] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/venv/lib/python3.10/site-packages/gunicorn/arbiter.py", line 713, in spawn_worker
+    worker.init_process()
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/venv/lib/python3.10/site-packages/gunicorn/workers/base.py", line 136, in init_process
+    self.load_wsgi()
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/venv/lib/python3.10/site-packages/gunicorn/workers/base.py", line 148, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/venv/lib/python3.10/site-packages/gunicorn/app/base.py", line 66, in wsgi
+    self.callable = self.load()
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/venv/lib/python3.10/site-packages/gunicorn/app/wsgiapp.py", line 57, in load
+    return self.load_wsgiapp()
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/venv/lib/python3.10/site-packages/gunicorn/app/wsgiapp.py", line 47, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/venv/lib/python3.10/site-packages/gunicorn/util.py", line 411, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/app.py", line 6, in <module>
+    from flask import Flask, request, jsonify
+ModuleNotFoundError: No module named 'flask'
+[2026-07-16 13:25:51 +0700] [2819359] [INFO] Worker exiting (pid: 2819359)
+[2026-07-16 13:25:51 +0700] [2819358] [ERROR] Worker (pid:2819359) exited with code 3.
+[2026-07-16 13:25:51 +0700] [2819358] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-07-16 13:25:53 +0700] [2819358] [ERROR] Shutting down: Master
+[2026-07-16 13:25:53 +0700] [2819358] [ERROR] Reason: Worker failed to boot.
+[2026-07-16 13:25:58 +0700] [2819365] [INFO] Starting gunicorn 26.0.0
+[2026-07-16 13:25:58 +0700] [2819365] [INFO] Listening at: http://127.0.0.1:5001 (2819365)
+[2026-07-16 13:25:58 +0700] [2819365] [INFO] Using worker: sync
+[2026-07-16 13:25:58 +0700] [2819366] [INFO] Booting worker with pid: 2819366
+[2026-07-16 13:25:58 +0700] [2819365] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-07-16 13:25:58 +0700] [2819366] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/venv/lib/python3.10/site-packages/gunicorn/arbiter.py", line 713, in spawn_worker
+    worker.init_process()
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/venv/lib/python3.10/site-packages/gunicorn/workers/base.py", line 136, in init_process
+    self.load_wsgi()
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/venv/lib/python3.10/site-packages/gunicorn/workers/base.py", line 148, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/venv/lib/python3.10/site-packages/gunicorn/app/base.py", line 66, in wsgi
+    self.callable = self.load()
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/venv/lib/python3.10/site-packages/gunicorn/app/wsgiapp.py", line 57, in load
+    return self.load_wsgiapp()
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/venv/lib/python3.10/site-packages/gunicorn/app/wsgiapp.py", line 47, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/venv/lib/python3.10/site-packages/gunicorn/util.py", line 411, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/app.py", line 16, in <module>
+    from rename_gine import rename_faktur_pdf
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/rename_gine.py", line 3, in <module>
+    import pdfplumber
+ModuleNotFoundError: No module named 'pdfplumber'
+[2026-07-16 13:25:58 +0700] [2819366] [INFO] Worker exiting (pid: 2819366)
+[2026-07-16 13:25:58 +0700] [2819365] [ERROR] Worker (pid:2819366) exited with code 3.
+[2026-07-16 13:25:58 +0700] [2819365] [ERROR] Shutting down: Master
+[2026-07-16 13:25:58 +0700] [2819365] [ERROR] Reason: Worker failed to boot.
+[2026-07-16 13:26:03 +0700] [2819400] [INFO] Starting gunicorn 26.0.0
+[2026-07-16 13:26:03 +0700] [2819400] [INFO] Listening at: http://127.0.0.1:5001 (2819400)
+[2026-07-16 13:26:03 +0700] [2819400] [INFO] Using worker: sync
+[2026-07-16 13:26:03 +0700] [2819401] [INFO] Booting worker with pid: 2819401
+[2026-07-16 13:26:03 +0700] [2819400] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-07-16 13:26:03 +0700] [2819401] [ERROR] Exception in worker process
+Traceback (most recent call last):
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/venv/lib/python3.10/site-packages/gunicorn/arbiter.py", line 713, in spawn_worker
+    worker.init_process()
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/venv/lib/python3.10/site-packages/gunicorn/workers/base.py", line 136, in init_process
+    self.load_wsgi()
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/venv/lib/python3.10/site-packages/gunicorn/workers/base.py", line 148, in load_wsgi
+    self.wsgi = self.app.wsgi()
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/venv/lib/python3.10/site-packages/gunicorn/app/base.py", line 66, in wsgi
+    self.callable = self.load()
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/venv/lib/python3.10/site-packages/gunicorn/app/wsgiapp.py", line 57, in load
+    return self.load_wsgiapp()
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/venv/lib/python3.10/site-packages/gunicorn/app/wsgiapp.py", line 47, in load_wsgiapp
+    return util.import_app(self.app_uri)
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/venv/lib/python3.10/site-packages/gunicorn/util.py", line 411, in import_app
+    mod = importlib.import_module(module)
+  File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/app.py", line 16, in <module>
+    from rename_gine import rename_faktur_pdf
+  File "/home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/rename-faktur/rename_gine.py", line 3, in <module>
+    import pdfplumber
+ModuleNotFoundError: No module named 'pdfplumber'
+[2026-07-16 13:26:03 +0700] [2819401] [INFO] Worker exiting (pid: 2819401)
+[2026-07-16 13:26:03 +0700] [2819400] [ERROR] Worker (pid:2819401) exited with code 3.
+[2026-07-16 13:26:03 +0700] [2819400] [ERROR] Shutting down: Master
+[2026-07-16 13:26:03 +0700] [2819400] [ERROR] Reason: Worker failed to boot.
+[2026-07-16 13:26:09 +0700] [2819405] [INFO] Starting gunicorn 26.0.0
+[2026-07-16 13:26:09 +0700] [2819405] [INFO] Listening at: http://127.0.0.1:5001 (2819405)
+[2026-07-16 13:26:09 +0700] [2819405] [INFO] Using worker: sync
+[2026-07-16 13:26:09 +0700] [2819406] [INFO] Booting worker with pid: 2819406
+[2026-07-16 13:26:09 +0700] [2819405] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-07-16 13:26:26 +0700] [2819405] [INFO] Handling signal: term
+[2026-07-16 13:26:26 +0700] [2819406] [INFO] Worker exiting (pid: 2819406)
+[2026-07-16 13:26:26 +0700] [2819405] [INFO] Worker (pid:2819406) was sent SIGTERM!
+[2026-07-16 13:26:26 +0700] [2819405] [INFO] Shutting down: Master
+[2026-07-16 13:26:33 +0700] [2819544] [INFO] Starting gunicorn 26.0.0
+[2026-07-16 13:26:33 +0700] [2819544] [INFO] Listening at: http://127.0.0.1:5001 (2819544)
+[2026-07-16 13:26:33 +0700] [2819544] [INFO] Using worker: sync
+[2026-07-16 13:26:33 +0700] [2819545] [INFO] Booting worker with pid: 2819545
+[2026-07-16 13:26:33 +0700] [2819544] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-07-16 13:26:53,035] INFO in app: Upload request from IP: 127.0.0.1
+[2026-07-16 13:26:53,038] INFO in app: [3a65313b] Total PDF diterima: 1
+[2026-07-16 14:08:57 +0700] [2819544] [INFO] Handling signal: term
+[2026-07-16 14:08:57 +0700] [2819545] [INFO] Worker exiting (pid: 2819545)
+[2026-07-16 14:08:57 +0700] [2819544] [INFO] Worker (pid:2819545) was sent SIGTERM!
+[2026-07-16 14:08:58 +0700] [2819544] [INFO] Shutting down: Master
+[2026-07-16 14:09:06 +0700] [2828460] [INFO] Starting gunicorn 26.0.0
+[2026-07-16 14:09:06 +0700] [2828460] [INFO] Listening at: http://127.0.0.1:5001 (2828460)
+[2026-07-16 14:09:06 +0700] [2828460] [INFO] Using worker: sync
+[2026-07-16 14:09:06 +0700] [2828461] [INFO] Booting worker with pid: 2828461
+[2026-07-16 14:09:06 +0700] [2828460] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-07-16 16:02:46 +0700] [2828461] [INFO] Worker exiting (pid: 2828461)
+[2026-07-16 16:02:46 +0700] [2828460] [INFO] Handling signal: term
+[2026-07-16 16:02:47 +0700] [2828460] [INFO] Worker (pid:2828461) was sent SIGTERM!
+[2026-07-16 16:02:47 +0700] [2828460] [INFO] Shutting down: Master
+[2026-07-16 16:02:57 +0700] [2855369] [INFO] Starting gunicorn 26.0.0
+[2026-07-16 16:02:57 +0700] [2855369] [INFO] Listening at: http://127.0.0.1:5001 (2855369)
+[2026-07-16 16:02:57 +0700] [2855369] [INFO] Using worker: sync
+[2026-07-16 16:02:57 +0700] [2855370] [INFO] Booting worker with pid: 2855370
+[2026-07-16 16:02:57 +0700] [2855369] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-07-16 21:08:07 +0700] [2855369] [INFO] Handling signal: term
+[2026-07-16 21:08:07 +0700] [2855370] [INFO] Worker exiting (pid: 2855370)
+[2026-07-16 21:08:08 +0700] [2855369] [INFO] Worker (pid:2855370) was sent SIGTERM!
+[2026-07-16 21:08:08 +0700] [2855369] [INFO] Shutting down: Master
+[2026-07-16 21:08:44 +0700] [2899569] [INFO] Starting gunicorn 26.0.0
+[2026-07-16 21:08:44 +0700] [2899569] [INFO] Listening at: http://127.0.0.1:5001 (2899569)
+[2026-07-16 21:08:44 +0700] [2899569] [INFO] Using worker: sync
+[2026-07-16 21:08:44 +0700] [2899570] [INFO] Booting worker with pid: 2899570
+[2026-07-16 21:08:44 +0700] [2899569] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-07-16 21:46:57 +0700] [2899569] [INFO] Handling signal: term
+[2026-07-16 21:46:57 +0700] [2899570] [INFO] Worker exiting (pid: 2899570)
+[2026-07-16 21:46:58 +0700] [2899569] [INFO] Shutting down: Master
+[2026-07-16 21:47:06 +0700] [2910619] [INFO] Starting gunicorn 26.0.0
+[2026-07-16 21:47:06 +0700] [2910619] [INFO] Listening at: http://127.0.0.1:5001 (2910619)
+[2026-07-16 21:47:06 +0700] [2910619] [INFO] Using worker: sync
+[2026-07-16 21:47:06 +0700] [2910620] [INFO] Booting worker with pid: 2910620
+[2026-07-16 21:47:06 +0700] [2910619] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-07-16 22:00:19,244] INFO in app: Upload request from IP: 127.0.0.1
+[2026-07-16 22:00:19,284] INFO in app: [9574a307] Total PDF diterima: 1
+[2026-07-16 22:52:45 +0700] [2910619] [INFO] Handling signal: term
+[2026-07-16 22:52:45 +0700] [2910620] [INFO] Worker exiting (pid: 2910620)
+[2026-07-16 22:52:45 +0700] [2910619] [INFO] Worker (pid:2910620) was sent SIGTERM!
+[2026-07-16 22:52:45 +0700] [2910619] [INFO] Shutting down: Master
+[2026-07-16 22:52:52 +0700] [2922488] [INFO] Starting gunicorn 26.0.0
+[2026-07-16 22:52:52 +0700] [2922488] [INFO] Listening at: http://127.0.0.1:5001 (2922488)
+[2026-07-16 22:52:52 +0700] [2922488] [INFO] Using worker: sync
+[2026-07-16 22:52:52 +0700] [2922489] [INFO] Booting worker with pid: 2922489
+[2026-07-16 22:52:52 +0700] [2922488] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-07-16 22:55:00,968] INFO in app: Upload request from IP: 127.0.0.1
+[2026-07-16 22:55:00,975] INFO in app: [7aff2938] Total PDF diterima: 4
+[2026-07-16 23:11:23 +0700] [2922488] [INFO] Handling signal: term
+[2026-07-16 23:11:23 +0700] [2922489] [INFO] Worker exiting (pid: 2922489)
+[2026-07-16 23:11:23 +0700] [2922488] [INFO] Worker (pid:2922489) was sent SIGTERM!
+[2026-07-16 23:11:23 +0700] [2922488] [INFO] Shutting down: Master
+[2026-07-16 23:11:29 +0700] [2927063] [INFO] Starting gunicorn 26.0.0
+[2026-07-16 23:11:29 +0700] [2927063] [INFO] Listening at: http://127.0.0.1:5001 (2927063)
+[2026-07-16 23:11:29 +0700] [2927063] [INFO] Using worker: sync
+[2026-07-16 23:11:29 +0700] [2927068] [INFO] Booting worker with pid: 2927068
+[2026-07-16 23:11:29 +0700] [2927063] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-07-16 23:18:11 +0700] [2927063] [INFO] Handling signal: term
+[2026-07-16 23:18:11 +0700] [2927068] [INFO] Worker exiting (pid: 2927068)
+[2026-07-16 23:18:11 +0700] [2927063] [INFO] Worker (pid:2927068) was sent SIGTERM!
+[2026-07-16 23:18:11 +0700] [2927063] [INFO] Shutting down: Master
+[2026-07-16 23:18:17 +0700] [2928375] [INFO] Starting gunicorn 26.0.0
+[2026-07-16 23:18:17 +0700] [2928375] [INFO] Listening at: http://127.0.0.1:5001 (2928375)
+[2026-07-16 23:18:17 +0700] [2928375] [INFO] Using worker: sync
+[2026-07-16 23:18:17 +0700] [2928380] [INFO] Booting worker with pid: 2928380
+[2026-07-16 23:18:17 +0700] [2928375] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-07-16 23:21:06,485] INFO in app: Upload request from IP: 127.0.0.1
+[2026-07-16 23:21:06,505] INFO in app: [88fd31fd] Total PDF diterima: 2
+[2026-07-16 23:39:32 +0700] [2928375] [INFO] Handling signal: term
+[2026-07-16 23:39:32 +0700] [2928380] [INFO] Worker exiting (pid: 2928380)
+[2026-07-16 23:39:33 +0700] [2928375] [INFO] Worker (pid:2928380) was sent SIGTERM!
+[2026-07-16 23:39:33 +0700] [2928375] [INFO] Shutting down: Master
+[2026-07-16 23:39:40 +0700] [2933689] [INFO] Starting gunicorn 26.0.0
+[2026-07-16 23:39:40 +0700] [2933689] [INFO] Listening at: http://127.0.0.1:5001 (2933689)
+[2026-07-16 23:39:40 +0700] [2933689] [INFO] Using worker: sync
+[2026-07-16 23:39:40 +0700] [2933690] [INFO] Booting worker with pid: 2933690
+[2026-07-16 23:39:40 +0700] [2933689] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-07-16 23:50:34 +0700] [2933690] [INFO] Worker exiting (pid: 2933690)
+[2026-07-16 23:50:34 +0700] [2933689] [INFO] Handling signal: term
+[2026-07-16 23:50:34 +0700] [2933689] [INFO] Worker (pid:2933690) was sent SIGTERM!
+[2026-07-16 23:50:34 +0700] [2933689] [INFO] Shutting down: Master
+[2026-07-16 23:50:43 +0700] [2937174] [INFO] Starting gunicorn 26.0.0
+[2026-07-16 23:50:43 +0700] [2937174] [INFO] Listening at: http://127.0.0.1:5001 (2937174)
+[2026-07-16 23:50:43 +0700] [2937174] [INFO] Using worker: sync
+[2026-07-16 23:50:43 +0700] [2937179] [INFO] Booting worker with pid: 2937179
+[2026-07-16 23:50:43 +0700] [2937174] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-07-16 23:56:10,983] INFO in app: Upload request from IP: 127.0.0.1
+[2026-07-16 23:56:10,994] INFO in app: [5cd91863] Total PDF diterima: 7
+[2026-07-17 15:02:14,834] INFO in app: Upload request from IP: 127.0.0.1
+[2026-07-17 15:02:14,863] INFO in app: [74653053] Total PDF diterima: 7
+[2026-07-17 15:22:50 +0700] [2937179] [INFO] Worker exiting (pid: 2937179)
+[2026-07-17 15:22:50 +0700] [2937174] [INFO] Handling signal: term
+[2026-07-17 15:22:50 +0700] [2937174] [INFO] Worker (pid:2937179) was sent SIGTERM!
+[2026-07-17 15:22:50 +0700] [2937174] [INFO] Shutting down: Master
+[2026-07-17 15:23:53 +0700] [3136736] [INFO] Starting gunicorn 26.0.0
+[2026-07-17 15:23:53 +0700] [3136736] [INFO] Listening at: http://127.0.0.1:5001 (3136736)
+[2026-07-17 15:23:53 +0700] [3136736] [INFO] Using worker: sync
+[2026-07-17 15:23:53 +0700] [3136739] [INFO] Booting worker with pid: 3136739
+[2026-07-17 15:23:54 +0700] [3136736] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-07-19 15:26:16 +0700] [841] [INFO] Starting gunicorn 26.0.0
+[2026-07-19 15:26:17 +0700] [841] [INFO] Listening at: http://127.0.0.1:5001 (841)
+[2026-07-19 15:26:17 +0700] [841] [INFO] Using worker: sync
+[2026-07-19 15:26:17 +0700] [1013] [INFO] Booting worker with pid: 1013
+[2026-07-19 15:26:21 +0700] [841] [ERROR] Control server error: [Errno 2] No such file or directory: '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl'
+[2026-07-20 09:47:49 +0700] [848] [INFO] Starting gunicorn 26.0.0
+[2026-07-20 09:47:49 +0700] [848] [INFO] Listening at: http://127.0.0.1:5001 (848)
+[2026-07-20 09:47:49 +0700] [848] [INFO] Using worker: sync
+[2026-07-20 09:47:49 +0700] [1069] [INFO] Booting worker with pid: 1069
+[2026-07-20 09:47:56 +0700] [848] [ERROR] Control server error: [Errno 2] No such file or directory: '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl'
+[2026-07-24 11:25:01,358] INFO in app: Upload request from IP: 127.0.0.1
+[2026-07-24 11:25:01,727] INFO in app: [28ae933d] Total PDF diterima: 49
+[2026-07-24 11:27:59,370] INFO in app: Upload request from IP: 127.0.0.1
+[2026-07-24 11:27:59,439] INFO in app: [eeeedc57] Total PDF diterima: 39
+[2026-07-31 09:14:11,667] INFO in app: Upload request from IP: 127.0.0.1
+[2026-07-31 09:14:11,825] INFO in app: [5c94b945] Total PDF diterima: 70
+[2026-07-31 09:16:56,366] INFO in app: Upload request from IP: 127.0.0.1
+[2026-07-31 09:16:56,375] INFO in app: [faab4cd0] Total PDF diterima: 3
+[2026-07-31 09:17:23,958] INFO in app: Upload request from IP: 127.0.0.1
+[2026-07-31 09:17:23,970] INFO in app: [59948312] Total PDF diterima: 3
+[2026-07-31 09:22:02,954] INFO in app: Upload request from IP: 127.0.0.1
+[2026-07-31 09:22:03,144] INFO in app: [67ba3d64] Total PDF diterima: 125
+[2026-07-31 13:52:38,451] INFO in app: Upload request from IP: 127.0.0.1
+[2026-07-31 13:52:38,567] INFO in app: [bbbb360e] Total PDF diterima: 34
+[2026-07-31 13:54:24,179] INFO in app: Upload request from IP: 127.0.0.1
+[2026-07-31 13:54:24,264] INFO in app: [0854482c] Total PDF diterima: 34
+[2026-07-31 14:01:31,804] INFO in app: Upload request from IP: 127.0.0.1
+[2026-07-31 14:01:31,919] INFO in app: [0d27d876] Total PDF diterima: 62
+[2026-07-31 14:08:47,935] INFO in app: Upload request from IP: 127.0.0.1
+[2026-07-31 14:08:47,998] INFO in app: [2426990a] Total PDF diterima: 24
+[2026-07-31 14:12:00,901] INFO in app: Upload request from IP: 127.0.0.1
+[2026-07-31 14:12:00,913] INFO in app: [ff515005] Total PDF diterima: 3
+[2026-07-31 14:14:37,052] INFO in app: Upload request from IP: 127.0.0.1
+[2026-07-31 14:14:37,150] INFO in app: [74be9f71] Total PDF diterima: 46
+[2026-07-31 14:30:02,170] INFO in app: Upload request from IP: 127.0.0.1
+[2026-07-31 14:30:02,182] INFO in app: [0dd3506e] Total PDF diterima: 9
+[2026-07-31 14:33:03,574] INFO in app: Upload request from IP: 127.0.0.1
+[2026-07-31 14:33:03,582] INFO in app: [fdb92c79] Total PDF diterima: 2
+[2026-07-31 14:34:25,679] INFO in app: Upload request from IP: 127.0.0.1
+[2026-07-31 14:34:25,690] INFO in app: [5c5e1d83] Total PDF diterima: 3
+[2026-07-31 14:42:29,930] INFO in app: Upload request from IP: 127.0.0.1
+[2026-07-31 14:42:29,982] INFO in app: [179342c7] Total PDF diterima: 19
+[2026-07-31 14:48:30,697] INFO in app: Upload request from IP: 127.0.0.1
+[2026-07-31 14:48:30,710] INFO in app: [3e8d3690] Total PDF diterima: 5
+[2026-07-31 14:53:05,914] INFO in app: Upload request from IP: 127.0.0.1
+[2026-07-31 14:53:05,976] INFO in app: [c870c396] Total PDF diterima: 30
+[2026-07-31 14:58:01,034] INFO in app: Upload request from IP: 127.0.0.1
+[2026-07-31 14:58:01,156] INFO in app: [e7cde99a] Total PDF diterima: 71
+[2026-07-31 15:02:31,250] INFO in app: Upload request from IP: 127.0.0.1
+[2026-07-31 15:02:31,272] INFO in app: [45fcc25a] Total PDF diterima: 8
+[2026-07-31 15:04:31,875] INFO in app: Upload request from IP: 127.0.0.1
+[2026-07-31 15:04:31,887] INFO in app: [dd9bae25] Total PDF diterima: 5
+[2026-07-31 15:05:19,391] INFO in app: Upload request from IP: 127.0.0.1
+[2026-07-31 15:05:19,406] INFO in app: [b8c2a9c9] Total PDF diterima: 5
+[2026-07-31 15:08:35,500] INFO in app: Upload request from IP: 127.0.0.1
+[2026-07-31 15:08:35,545] INFO in app: [e63781ac] Total PDF diterima: 26
+[2026-07-31 15:14:30,824] INFO in app: Upload request from IP: 127.0.0.1
+[2026-07-31 15:14:30,837] INFO in app: [b762b268] Total PDF diterima: 4
+[2026-08-04 09:01:57,976] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-04 09:01:58,007] INFO in app: [bf734a3d] Total PDF diterima: 4
+[2026-08-04 09:03:23,729] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-04 09:03:23,736] INFO in app: [4250ff5d] Total PDF diterima: 2
+[2026-08-04 09:07:48,455] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-04 09:07:48,499] INFO in app: [53114e07] Total PDF diterima: 23
+[2026-08-04 09:12:21,025] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-04 09:12:21,030] INFO in app: [a70174f6] Total PDF diterima: 1
+[2026-08-04 09:15:46,238] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-04 09:15:46,253] INFO in app: [44df4d51] Total PDF diterima: 5
+[2026-08-04 09:17:48,577] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-04 09:17:48,581] INFO in app: [d0ee1c47] Total PDF diterima: 1
+[2026-08-04 09:24:22,142] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-04 09:24:22,250] INFO in app: [dfb6a564] Total PDF diterima: 69
+[2026-08-04 09:28:04,552] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-04 09:28:04,608] INFO in app: [c784a038] Total PDF diterima: 21
+[2026-08-04 09:41:14,759] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-04 09:41:14,861] INFO in app: [dc434205] Total PDF diterima: 51
+[2026-08-04 09:46:52,140] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-04 09:46:52,208] INFO in app: [34cc9d3a] Total PDF diterima: 28
+[2026-08-04 12:43:13 +0700] [844] [INFO] Starting gunicorn 26.0.0
+[2026-08-04 12:43:14 +0700] [844] [INFO] Listening at: http://127.0.0.1:5001 (844)
+[2026-08-04 12:43:14 +0700] [844] [INFO] Using worker: sync
+[2026-08-04 12:43:14 +0700] [1008] [INFO] Booting worker with pid: 1008
+[2026-08-04 12:43:20 +0700] [844] [ERROR] Control server error: [Errno 2] No such file or directory: '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl'
+[2026-08-04 13:12:08,957] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-04 13:12:09,116] INFO in app: [675fe5ba] Total PDF diterima: 100
+[2026-08-04 13:17:20,903] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-04 13:17:21,053] INFO in app: [460e73fc] Total PDF diterima: 100
+[2026-08-04 13:25:28,879] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-04 13:25:28,996] INFO in app: [1828dedc] Total PDF diterima: 77
+[2026-08-04 13:32:35,673] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-04 13:32:35,774] INFO in app: [8fbe9458] Total PDF diterima: 59
+[2026-08-04 14:27:44,854] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-04 14:27:44,994] INFO in app: [82503de4] Total PDF diterima: 106
+[2026-08-04 14:47:47,806] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-04 14:47:47,870] INFO in app: [813ba473] Total PDF diterima: 30
+[2026-08-04 17:02:54,789] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-04 17:02:54,795] INFO in app: [89b654d8] Total PDF diterima: 3
+[2026-08-04 17:08:46,890] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-04 17:08:46,909] INFO in app: [1f15d859] Total PDF diterima: 5
+[2026-08-05 09:04:09,177] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-05 09:04:09,204] INFO in app: [f33d934c] Total PDF diterima: 5
+[2026-08-05 09:08:50,764] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-05 09:08:50,863] INFO in app: [e8accd72] Total PDF diterima: 52
+[2026-08-05 09:16:22,411] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-05 09:16:22,422] INFO in app: [8d370e52] Total PDF diterima: 7
+[2026-08-05 09:21:23,536] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-05 09:21:23,547] INFO in app: [d32b114e] Total PDF diterima: 7
+[2026-08-05 10:40:05,940] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-05 10:40:05,953] INFO in app: [d60878e4] Total PDF diterima: 7
+[2026-08-05 10:44:49,884] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-05 10:44:49,956] INFO in app: [40627b2b] Total PDF diterima: 33
+[2026-08-05 10:47:24,329] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-05 10:47:24,348] INFO in app: [0892995a] Total PDF diterima: 15
+[2026-08-05 10:49:45,402] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-05 10:49:45,405] INFO in app: [f76dabc5] Total PDF diterima: 1
+[2026-08-05 10:57:43,444] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-05 10:57:43,561] INFO in app: [5dfc7f52] Total PDF diterima: 83
+[2026-08-05 14:33:14,307] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-05 14:33:14,313] INFO in app: [93dde6a9] Total PDF diterima: 1
+[2026-08-06 11:21:35,963] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-06 11:21:35,987] INFO in app: [488586e1] Total PDF diterima: 1
+[2026-08-10 09:58:24,472] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-10 09:58:24,768] INFO in app: [3e80c885] Total PDF diterima: 15
+[2026-08-10 10:01:05,831] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-10 10:01:05,843] INFO in app: [289fe7f0] Total PDF diterima: 8
+[2026-08-11 17:01:07 +0700] [846] [INFO] Starting gunicorn 26.0.0
+[2026-08-11 17:01:07 +0700] [846] [INFO] Listening at: http://127.0.0.1:5001 (846)
+[2026-08-11 17:01:07 +0700] [846] [INFO] Using worker: sync
+[2026-08-11 17:01:07 +0700] [1000] [INFO] Booting worker with pid: 1000
+[2026-08-11 17:01:14 +0700] [846] [ERROR] Control server error: [Errno 2] No such file or directory: '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl'
+[2026-08-14 10:11:54,053] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-14 10:11:54,364] INFO in app: [ef8f45a0] Total PDF diterima: 1
+[2026-08-14 10:12:52,574] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-14 10:12:52,580] INFO in app: [1a4d53b8] Total PDF diterima: 1
+[2026-08-14 10:15:47,515] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-14 10:15:47,546] INFO in app: [505e9965] Total PDF diterima: 11
+[2026-08-14 10:18:28,603] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-14 10:18:28,608] INFO in app: [5e253fe0] Total PDF diterima: 1
+[2026-08-14 10:26:53,290] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-14 10:26:53,296] INFO in app: [5ceedc2c] Total PDF diterima: 1
+[2026-08-14 10:51:47,632] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-14 10:51:47,680] INFO in app: [1f50c537] Total PDF diterima: 30
+[2026-08-14 10:53:56,692] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-14 10:53:56,729] INFO in app: [dfffb2cd] Total PDF diterima: 19
+[2026-08-19 13:07:40 +0700] [1000] [INFO] Worker exiting (pid: 1000)
+[2026-08-19 13:07:42 +0700] [846] [INFO] Handling signal: term
+[2026-08-19 13:08:03 +0700] [846] [INFO] Worker (pid:1000) was sent SIGTERM!
+[2026-08-19 13:08:04 +0700] [846] [INFO] Shutting down: Master
+[2026-08-19 13:11:43 +0700] [839] [INFO] Starting gunicorn 26.0.0
+[2026-08-19 13:11:43 +0700] [839] [INFO] Listening at: http://127.0.0.1:5001 (839)
+[2026-08-19 13:11:43 +0700] [839] [INFO] Using worker: sync
+[2026-08-19 13:11:43 +0700] [995] [INFO] Booting worker with pid: 995
+[2026-08-19 13:11:49 +0700] [839] [ERROR] Control server error: [Errno 98] Address '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl' is already in use
+[2026-08-19 21:04:49 +0700] [851] [INFO] Starting gunicorn 26.0.0
+[2026-08-19 21:04:49 +0700] [851] [INFO] Listening at: http://127.0.0.1:5001 (851)
+[2026-08-19 21:04:49 +0700] [851] [INFO] Using worker: sync
+[2026-08-19 21:04:49 +0700] [991] [INFO] Booting worker with pid: 991
+[2026-08-19 21:04:54 +0700] [851] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-08-20 22:43:30,424] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-20 22:43:30,719] INFO in app: [cc897003] Total PDF diterima: 82
+[2026-08-20 22:50:53,080] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-20 22:50:53,186] INFO in app: [33c8e8d0] Total PDF diterima: 65
+[2026-08-21 09:32:09,773] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-21 09:32:09,864] INFO in app: [8e40b05b] Total PDF diterima: 51
+[2026-08-21 09:38:43,002] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-21 09:38:43,054] INFO in app: [baa41bc5] Total PDF diterima: 35
+[2026-08-21 09:43:07,574] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-21 09:43:07,663] INFO in app: [98f22b07] Total PDF diterima: 34
+[2026-08-21 10:16:23,869] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-21 10:16:24,000] INFO in app: [5946896d] Total PDF diterima: 80
+[2026-08-21 10:37:26,011] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-21 10:37:26,054] INFO in app: [8be9da57] Total PDF diterima: 30
+[2026-08-21 10:41:48,482] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-21 10:41:48,565] INFO in app: [f34b3954] Total PDF diterima: 65
+[2026-08-21 11:00:33,268] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-21 11:00:33,279] INFO in app: [4a340d84] Total PDF diterima: 3
+[2026-08-21 11:02:43,612] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-21 11:02:43,633] INFO in app: [ef90561f] Total PDF diterima: 9
+[2026-08-21 11:04:00,905] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-21 11:04:00,914] INFO in app: [70a1d5fc] Total PDF diterima: 2
+[2026-08-21 11:05:19,837] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-21 11:05:19,844] INFO in app: [4eb4f51c] Total PDF diterima: 4
+[2026-08-21 11:09:58,584] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-21 11:09:58,642] INFO in app: [35351403] Total PDF diterima: 20
+[2026-08-21 11:17:02,252] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-21 11:17:02,300] INFO in app: [c8378420] Total PDF diterima: 37
+[2026-08-21 11:17:52,217] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-21 11:17:52,298] INFO in app: [8bcfa61a] Total PDF diterima: 37
+[2026-08-24 09:05:45,345] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-24 09:05:45,414] INFO in app: [94791d2a] Total PDF diterima: 26
+[2026-08-24 09:07:15,812] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-24 09:07:15,826] INFO in app: [a2b4e65e] Total PDF diterima: 4
+[2026-08-24 09:43:08,856] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-24 09:43:08,871] INFO in app: [da95052e] Total PDF diterima: 4
+[2026-08-24 09:58:17,859] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-24 09:58:17,913] INFO in app: [d2313fee] Total PDF diterima: 21
+[2026-08-24 10:02:52,143] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-24 10:02:52,149] INFO in app: [29bead6a] Total PDF diterima: 2
+[2026-08-24 10:09:38,403] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-24 10:09:38,531] INFO in app: [b67812aa] Total PDF diterima: 79
+[2026-08-24 10:11:57,706] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-24 10:11:57,759] INFO in app: [5e9020e6] Total PDF diterima: 21
+[2026-08-24 10:22:53,347] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-24 10:22:53,452] INFO in app: [afa6eff8] Total PDF diterima: 51
+[2026-08-24 10:26:59,940] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-24 10:27:00,002] INFO in app: [be40a427] Total PDF diterima: 30
+[2026-08-24 11:07:22,380] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-24 11:07:22,529] INFO in app: [178d4847] Total PDF diterima: 105
+[2026-08-24 11:12:04,388] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-24 11:12:04,441] INFO in app: [df7f6e26] Total PDF diterima: 34
+[2026-08-24 11:15:02,412] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-24 11:15:02,422] INFO in app: [22edbe22] Total PDF diterima: 6
+[2026-08-24 14:31:31,292] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-24 14:31:31,404] INFO in app: [dc8fa3d8] Total PDF diterima: 58
+[2026-08-24 15:07:00,720] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-24 15:07:00,770] INFO in app: [bc9849b9] Total PDF diterima: 33
+[2026-08-24 15:11:38,941] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-24 15:11:38,944] INFO in app: [0571e4e6] Total PDF diterima: 1
+[2026-08-24 15:15:34,521] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-24 15:15:34,541] INFO in app: [257e3770] Total PDF diterima: 15
+[2026-08-24 15:27:27,769] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-24 15:27:27,926] INFO in app: [480eab0a] Total PDF diterima: 120
+[2026-08-26 09:33:21,747] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-26 09:33:21,895] INFO in app: [ca066af8] Total PDF diterima: 41
+[2026-08-26 09:37:56,796] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-26 09:37:56,919] INFO in app: [939e0222] Total PDF diterima: 90
+[2026-08-27 17:02:10,665] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-27 17:02:10,746] INFO in app: [b6ab6ea8] Total PDF diterima: 63
+[2026-08-28 10:44:38,972] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-28 10:44:39,083] INFO in app: [f276785d] Total PDF diterima: 54
+[2026-08-28 10:47:33,310] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-28 10:47:33,397] INFO in app: [6a60154d] Total PDF diterima: 43
+[2026-08-31 11:30:49,977] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-31 11:30:50,244] INFO in app: [28c0327e] Total PDF diterima: 64
+[2026-08-31 11:34:01,829] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-31 11:34:01,926] INFO in app: [7e0f5678] Total PDF diterima: 50
+[2026-08-31 11:37:47,772] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-31 11:37:47,869] INFO in app: [3ba8a926] Total PDF diterima: 50
+[2026-08-31 11:42:14,465] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-31 11:42:14,488] INFO in app: [2f12d3e9] Total PDF diterima: 12
+[2026-08-31 13:13:28,188] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-31 13:13:28,267] INFO in app: [d738dd14] Total PDF diterima: 59
+[2026-08-31 13:19:35,252] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-31 13:19:35,287] INFO in app: [86fafd5f] Total PDF diterima: 23
+[2026-08-31 13:26:51,058] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-31 13:26:51,093] INFO in app: [e4214614] Total PDF diterima: 28
+[2026-08-31 13:51:35,426] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-31 13:51:35,430] INFO in app: [481c33b1] Total PDF diterima: 2
+[2026-08-31 13:53:58,435] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-31 13:53:58,443] INFO in app: [62397671] Total PDF diterima: 5
+[2026-08-31 13:55:26,053] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-31 13:55:26,057] INFO in app: [6da60d9c] Total PDF diterima: 2
+[2026-08-31 13:59:53,125] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-31 13:59:53,153] INFO in app: [813942a2] Total PDF diterima: 8
+[2026-08-31 14:12:11,412] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-31 14:12:11,445] INFO in app: [1d5bbbb7] Total PDF diterima: 12
+[2026-08-31 14:15:45,906] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-31 14:15:45,925] INFO in app: [d0bf7677] Total PDF diterima: 12
+[2026-08-31 15:03:47,941] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-31 15:03:47,945] INFO in app: [68c9b3ab] Total PDF diterima: 2
+[2026-08-31 15:08:22,815] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-31 15:08:22,855] INFO in app: [f2de6425] Total PDF diterima: 33
+[2026-08-31 15:18:43,045] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-31 15:18:43,142] INFO in app: [31f959a9] Total PDF diterima: 58
+[2026-08-31 15:52:16 +0700] [904] [INFO] Starting gunicorn 26.0.0
+[2026-08-31 15:52:16 +0700] [904] [INFO] Listening at: http://127.0.0.1:5001 (904)
+[2026-08-31 15:52:16 +0700] [904] [INFO] Using worker: sync
+[2026-08-31 15:52:16 +0700] [1084] [INFO] Booting worker with pid: 1084
+[2026-08-31 15:52:20 +0700] [904] [ERROR] Control server error: [Errno 2] No such file or directory: '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl'
+[2026-08-31 16:09:10,095] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-31 16:09:10,104] INFO in app: [b56cff9c] Total PDF diterima: 2
+[2026-08-31 16:19:15,052] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-31 16:19:15,098] INFO in app: [1557e529] Total PDF diterima: 28
+[2026-08-31 16:22:53,605] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-31 16:22:53,618] INFO in app: [fba9cc3b] Total PDF diterima: 4
+[2026-08-31 16:28:55,777] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-31 16:28:55,795] INFO in app: [67614f94] Total PDF diterima: 9
+[2026-08-31 16:30:21,707] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-31 16:30:21,712] INFO in app: [8bb41cd2] Total PDF diterima: 1
+[2026-08-31 16:33:01,679] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-31 16:33:01,727] INFO in app: [cefdbde4] Total PDF diterima: 25
+[2026-08-31 16:34:46,457] INFO in app: Upload request from IP: 127.0.0.1
+[2026-08-31 16:34:46,463] INFO in app: [683b9f3f] Total PDF diterima: 3
+[2026-09-01 09:04:03,448] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-01 09:04:03,593] INFO in app: [0294c1b5] Total PDF diterima: 67
+[2026-09-01 09:07:02,360] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-01 09:07:02,399] INFO in app: [6f55a931] Total PDF diterima: 12
+[2026-09-01 09:14:06,266] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-01 09:14:06,365] INFO in app: [973095fa] Total PDF diterima: 53
+[2026-09-01 09:18:18,244] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-01 09:18:18,297] INFO in app: [8e72f05b] Total PDF diterima: 23
+[2026-09-01 09:24:19,534] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-01 09:24:19,657] INFO in app: [4d9591c6] Total PDF diterima: 73
+[2026-09-01 09:36:04,222] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-01 09:36:04,272] INFO in app: [43717f9e] Total PDF diterima: 22
+[2026-09-01 09:40:22,998] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-01 09:40:23,006] INFO in app: [720f6045] Total PDF diterima: 2
+[2026-09-01 09:45:54,348] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-01 09:45:54,354] INFO in app: [3d1b014d] Total PDF diterima: 1
+[2026-09-01 09:49:09,648] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-01 09:49:09,721] INFO in app: [89dd9489] Total PDF diterima: 37
+[2026-09-01 10:04:10,975] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-01 10:04:11,038] INFO in app: [54ff7217] Total PDF diterima: 34
+[2026-09-01 10:07:03,727] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-01 10:07:03,754] INFO in app: [fce38c4c] Total PDF diterima: 11
+[2026-09-01 11:26:40,859] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-01 11:26:40,956] INFO in app: [55cd832b] Total PDF diterima: 75
+[2026-09-01 14:33:18,548] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-01 14:33:18,568] INFO in app: [2b1d1223] Total PDF diterima: 11
+[2026-09-01 14:38:19,992] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-01 14:38:20,013] INFO in app: [9ef4e39e] Total PDF diterima: 7
+[2026-09-07 13:21:32,648] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-07 13:21:33,129] INFO in app: [b3df39c3] Total PDF diterima: 3
+[2026-09-07 13:23:14,470] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-07 13:23:14,533] INFO in app: [8d685f52] Total PDF diterima: 11
+[2026-09-08 10:56:13,966] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-08 10:56:13,971] INFO in app: [71f8f2b1] Total PDF diterima: 2
+[2026-09-08 14:28:49,981] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-08 14:28:50,022] INFO in app: [f9ec3913] Total PDF diterima: 9
+[2026-09-09 12:06:45,496] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-09 12:06:45,515] INFO in app: [31fb4fb6] Total PDF diterima: 6
+[2026-09-10 15:29:44,572] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-10 15:29:44,578] INFO in app: [cd70a75e] Total PDF diterima: 1
+[2026-09-14 15:16:55,598] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-14 15:16:55,847] INFO in app: [6b78b997] Total PDF diterima: 15
+[2026-09-14 15:20:51,121] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-14 15:20:51,359] INFO in app: [c2a7c3e2] Total PDF diterima: 24
+[2026-09-14 16:42:16,532] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-14 16:42:16,536] INFO in app: [8d9bea54] Total PDF diterima: 1
+[2026-09-15 10:33:56,773] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-15 10:33:56,812] INFO in app: [bdbbf41a] Total PDF diterima: 3
+[2026-09-15 10:34:39,775] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-15 10:34:39,781] INFO in app: [5a57c52c] Total PDF diterima: 2
+[2026-09-15 10:42:59,876] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-15 10:42:59,885] INFO in app: [7f86558a] Total PDF diterima: 5
+[2026-09-16 13:36:22,019] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-16 13:36:22,051] INFO in app: [7bd6a8f1] Total PDF diterima: 8
+[2026-09-16 13:42:57,599] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-16 13:42:57,606] INFO in app: [7d502290] Total PDF diterima: 1
+[2026-09-16 15:15:57,615] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-16 15:15:57,629] INFO in app: [fe339a46] Total PDF diterima: 4
+[2026-09-17 09:29:28,446] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-17 09:29:28,469] INFO in app: [3595a759] Total PDF diterima: 3
+[2026-09-17 13:44:58,830] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-17 13:44:58,836] INFO in app: [3b01ad3e] Total PDF diterima: 1
+[2026-09-17 15:27:20,074] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-17 15:27:20,082] INFO in app: [0a398f7c] Total PDF diterima: 4
+[2026-09-21 09:18:48,309] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-21 09:18:50,572] INFO in app: [ff04425c] Total PDF diterima: 28
+[2026-09-21 09:33:05,487] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-21 09:33:05,592] INFO in app: [1f1e89c1] Total PDF diterima: 41
+[2026-09-21 11:28:25,922] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-21 11:28:25,938] INFO in app: [35dbad83] Total PDF diterima: 5
+[2026-09-21 13:08:04,702] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-21 13:08:04,854] INFO in app: [43142459] Total PDF diterima: 86
+[2026-09-21 13:51:05,877] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-21 13:51:06,000] INFO in app: [71d6f9af] Total PDF diterima: 65
+[2026-09-22 10:34:00,990] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-22 10:34:01,061] INFO in app: [061f6a94] Total PDF diterima: 28
+[2026-09-22 14:54:23,164] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-22 14:54:23,330] INFO in app: [157a2d99] Total PDF diterima: 92
+[2026-09-22 15:45:04,445] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-22 15:45:04,467] INFO in app: [7d1a6904] Total PDF diterima: 1
+[2026-09-22 15:56:16,861] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-22 15:56:16,920] INFO in app: [012b0385] Total PDF diterima: 21
+[2026-09-24 09:30:50,775] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-24 09:30:51,266] INFO in app: [9dec87c3] Total PDF diterima: 14
+[2026-09-24 09:42:44,156] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-24 09:42:44,169] INFO in app: [41b6fbfa] Total PDF diterima: 3
+[2026-09-24 11:06:50,269] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-24 11:06:50,301] INFO in app: [f930a1eb] Total PDF diterima: 11
+[2026-09-24 13:17:40,318] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-24 13:17:40,636] INFO in app: [e3b0c62a] Total PDF diterima: 86
+[2026-09-24 13:31:38,179] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-24 13:31:38,202] INFO in app: [a3f7270b] Total PDF diterima: 7
+[2026-09-25 12:12:49,167] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-25 12:12:49,318] INFO in app: [da4b946a] Total PDF diterima: 95
+[2026-09-26 21:00:07,198] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-26 21:00:07,444] INFO in app: [64a6a495] Total PDF diterima: 120
+[2026-09-29 09:32:39,819] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-29 09:32:39,951] INFO in app: [8059937a] Total PDF diterima: 1
+[2026-09-29 10:25:45,131] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-29 10:25:45,240] INFO in app: [9e0a7697] Total PDF diterima: 53
+[2026-09-29 10:53:24,383] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-29 10:53:24,404] INFO in app: [54577e50] Total PDF diterima: 6
+[2026-09-29 10:56:33,035] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-29 10:56:33,044] INFO in app: [a8be0869] Total PDF diterima: 2
+[2026-09-29 12:27:46,321] INFO in app: Upload request from IP: 127.0.0.1
+[2026-09-29 12:27:46,461] INFO in app: [8dd3ddf7] Total PDF diterima: 84
+[2026-10-02 11:22:33,290] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-02 11:22:33,387] INFO in app: [0d634a9b] Total PDF diterima: 32
+[2026-10-02 11:36:46,325] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-02 11:36:46,513] INFO in app: [627583f1] Total PDF diterima: 103
+[2026-10-02 11:44:46,715] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-02 11:44:46,774] INFO in app: [d04c1b02] Total PDF diterima: 21
+[2026-10-02 11:49:36,096] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-02 11:49:36,165] INFO in app: [0f7d75ad] Total PDF diterima: 30
+[2026-10-02 13:32:26,869] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-02 13:32:26,884] INFO in app: [d6e4add6] Total PDF diterima: 4
+[2026-10-02 13:35:00,873] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-02 13:35:00,886] INFO in app: [6b801e1a] Total PDF diterima: 4
+[2026-10-02 16:48:47,255] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-02 16:48:47,272] INFO in app: [a99058b5] Total PDF diterima: 6
+[2026-10-02 17:06:23,722] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-02 17:06:23,740] INFO in app: [ebc14c8b] Total PDF diterima: 6
+[2026-10-04 11:37:50,000] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-04 11:37:50,034] INFO in app: [d85b9ac8] Total PDF diterima: 3
+[2026-10-04 15:25:53,777] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-04 15:25:53,798] INFO in app: [cb9398c9] Total PDF diterima: 2
+[2026-10-04 15:36:22,430] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-04 15:36:22,436] INFO in app: [7963490a] Total PDF diterima: 1
+[2026-10-05 10:06:45,351] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-05 10:06:45,519] INFO in app: [0198ef2c] Total PDF diterima: 48
+[2026-10-05 10:53:48,711] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-05 10:53:48,841] INFO in app: [0e31c746] Total PDF diterima: 75
+[2026-10-07 08:38:42,778] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-07 08:38:42,795] INFO in app: [6f0819a8] Total PDF diterima: 5
+[2026-10-07 08:59:54,921] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-07 08:59:54,948] INFO in app: [d03a5e25] Total PDF diterima: 9
+[2026-10-07 16:00:53,340] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-07 16:00:53,351] INFO in app: [5dbe9e9e] Total PDF diterima: 3
+[2026-10-09 14:33:59,737] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-09 14:33:59,779] INFO in app: [f3c04014] Total PDF diterima: 9
+[2026-10-09 14:59:47,908] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-09 14:59:47,919] INFO in app: [2608f051] Total PDF diterima: 7
+[2026-10-12 11:31:49,136] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-12 11:31:49,195] INFO in app: [0d699fcb] Total PDF diterima: 10
+[2026-10-12 11:36:48,763] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-12 11:36:48,822] INFO in app: [dd02a637] Total PDF diterima: 22
+[2026-10-12 11:54:11,352] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-12 11:54:11,358] INFO in app: [2bf8885c] Total PDF diterima: 1
+[2026-10-12 12:08:04,705] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-12 12:08:04,708] INFO in app: [47ab6be8] Total PDF diterima: 1
+[2026-10-12 13:46:51,543] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-12 13:46:51,575] INFO in app: [9032005a] Total PDF diterima: 10
+[2026-10-13 11:59:41,842] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-13 11:59:41,855] INFO in app: [965a3f1c] Total PDF diterima: 3
+[2026-10-13 12:02:14,549] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-13 12:02:14,558] INFO in app: [12e449cb] Total PDF diterima: 2
+[2026-10-13 12:07:34,755] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-13 12:07:34,839] INFO in app: [6f691e75] Total PDF diterima: 33
+[2026-10-13 12:12:18,194] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-13 12:12:18,202] INFO in app: [8a96bf39] Total PDF diterima: 2
+[2026-10-13 13:17:07,879] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-13 13:17:08,050] INFO in app: [65955f51] Total PDF diterima: 94
+[2026-10-13 13:22:12,406] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-13 13:22:12,461] INFO in app: [5a84c17a] Total PDF diterima: 20
+[2026-10-13 13:27:44,114] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-13 13:27:44,126] INFO in app: [4130540b] Total PDF diterima: 3
+[2026-10-13 13:56:39,764] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-13 13:56:39,773] INFO in app: [8be8f38b] Total PDF diterima: 2
+[2026-10-13 14:27:42,432] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-13 14:27:42,474] INFO in app: [d71dadf3] Total PDF diterima: 12
+[2026-10-13 14:50:58,381] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-13 14:50:58,387] INFO in app: [431e8854] Total PDF diterima: 1
+[2026-10-14 10:04:43,366] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-14 10:04:43,383] INFO in app: [6b54f37f] Total PDF diterima: 1
+[2026-10-14 16:24:31,532] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-14 16:24:31,541] INFO in app: [89ecf558] Total PDF diterima: 2
+[2026-10-15 09:50:26,456] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-15 09:50:26,496] INFO in app: [e2c5436e] Total PDF diterima: 4
+[2026-10-15 09:57:17,268] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-15 09:57:17,277] INFO in app: [908034b9] Total PDF diterima: 2
+[2026-10-15 13:38:13,298] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-15 13:38:13,381] INFO in app: [65012d2a] Total PDF diterima: 39
+[2026-10-15 13:46:35,918] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-15 13:46:36,105] INFO in app: [1f8e1250] Total PDF diterima: 85
+[2026-10-15 13:50:03,953] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-15 13:50:03,962] INFO in app: [6db56a57] Total PDF diterima: 2
+[2026-10-15 13:51:19,515] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-15 13:51:19,521] INFO in app: [2ae8a767] Total PDF diterima: 1
+[2026-10-19 08:22:32,752] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-19 08:22:32,884] INFO in app: [d4236bda] Total PDF diterima: 26
+[2026-10-19 09:23:42,908] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-19 09:23:43,038] INFO in app: [7637eecc] Total PDF diterima: 68
+[2026-10-19 10:00:12,277] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-19 10:00:12,351] INFO in app: [d51dc0e5] Total PDF diterima: 30
+[2026-10-20 11:22:30,544] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-20 11:22:30,710] INFO in app: [e8c9d5d3] Total PDF diterima: 93
+[2026-10-20 11:33:07,494] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-20 11:33:07,568] INFO in app: [ad10c3b8] Total PDF diterima: 29
+[2026-10-20 11:38:39,980] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-20 11:38:40,005] INFO in app: [a4206efc] Total PDF diterima: 7
+[2026-10-20 11:43:22,191] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-20 11:43:22,235] INFO in app: [a95fe63e] Total PDF diterima: 16
+[2026-10-20 13:13:29,447] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-20 13:13:29,592] INFO in app: [8ec25930] Total PDF diterima: 93
+[2026-10-20 13:33:29,661] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-20 13:33:29,721] INFO in app: [2d5bd531] Total PDF diterima: 23
+[2026-10-20 15:58:07 +0700] [1084] [INFO] Worker exiting (pid: 1084)
+[2026-10-20 15:58:15 +0700] [904] [INFO] Handling signal: term
+[2026-10-20 15:58:49 +0700] [904] [INFO] Worker (pid:1084) was sent SIGTERM!
+[2026-10-20 15:58:51 +0700] [904] [INFO] Shutting down: Master
+[2026-10-20 15:59:37 +0700] [3622119] [INFO] Starting gunicorn 26.0.0
+[2026-10-20 15:59:37 +0700] [3622119] [INFO] Listening at: http://127.0.0.1:5001 (3622119)
+[2026-10-20 15:59:37 +0700] [3622119] [INFO] Using worker: sync
+[2026-10-20 15:59:37 +0700] [3622126] [INFO] Booting worker with pid: 3622126
+[2026-10-20 15:59:39 +0700] [3622119] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-10-20 16:09:40,905] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-20 16:09:40,989] INFO in app: [45b05fd9] Total PDF diterima: 35
+[2026-10-21 08:48:36,593] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-21 08:48:37,111] INFO in app: [d657f30f] Total PDF diterima: 41
+[2026-10-21 09:05:13,352] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-21 09:05:13,489] INFO in app: [3b3c9862] Total PDF diterima: 77
+[2026-10-21 09:15:34,847] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-21 09:15:34,936] INFO in app: [9e565ce7] Total PDF diterima: 50
+[2026-10-21 09:46:56,629] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-21 09:46:56,811] INFO in app: [fc472f9c] Total PDF diterima: 113
+[2026-10-21 10:42:50,424] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-21 10:42:50,488] INFO in app: [520aab62] Total PDF diterima: 14
+[2026-10-21 14:21:59,047] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-21 14:21:59,139] INFO in app: [0d4226ae] Total PDF diterima: 49
+[2026-10-21 14:55:11,018] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-21 14:55:11,095] INFO in app: [196c6b4b] Total PDF diterima: 41
+[2026-10-23 09:30:08 +0700] [3622126] [INFO] Worker exiting (pid: 3622126)
+[2026-10-23 09:30:18 +0700] [3622119] [INFO] Handling signal: term
+[2026-10-23 09:30:47 +0700] [3622119] [INFO] Worker (pid:3622126) was sent SIGTERM!
+[2026-10-23 09:30:50 +0700] [3622119] [INFO] Shutting down: Master
+[2026-10-23 09:31:20 +0700] [457131] [INFO] Starting gunicorn 26.0.0
+[2026-10-23 09:31:20 +0700] [457131] [INFO] Listening at: http://127.0.0.1:5001 (457131)
+[2026-10-23 09:31:20 +0700] [457131] [INFO] Using worker: sync
+[2026-10-23 09:31:20 +0700] [457144] [INFO] Booting worker with pid: 457144
+[2026-10-23 09:31:20 +0700] [457131] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-10-27 08:41:55,308] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-27 08:41:58,975] INFO in app: [e92f8ce8] Total PDF diterima: 151
+[2026-10-27 13:19:30,374] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-27 13:19:30,482] INFO in app: [fcf63ec4] Total PDF diterima: 37
+[2026-10-27 13:24:22,406] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-27 13:24:22,485] INFO in app: [f094f8f3] Total PDF diterima: 46
+[2026-10-28 10:30:43,410] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-28 10:30:43,489] INFO in app: [a8493415] Total PDF diterima: 1
+[2026-10-28 12:17:40,995] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-28 12:17:41,010] INFO in app: [0bcd77ce] Total PDF diterima: 4
+[2026-10-29 08:20:14,980] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-29 08:20:15,151] INFO in app: [751ee71c] Total PDF diterima: 61
+[2026-10-29 08:37:54,700] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-29 08:37:54,711] INFO in app: [31e93756] Total PDF diterima: 3
+[2026-10-30 13:16:20,008] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-30 13:16:20,050] INFO in app: [5cc65d84] Total PDF diterima: 6
+[2026-10-30 13:21:04,301] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-30 13:21:04,323] INFO in app: [116f327e] Total PDF diterima: 6
+[2026-10-30 14:11:01,882] INFO in app: Upload request from IP: 127.0.0.1
+[2026-10-30 14:11:01,894] INFO in app: [ff0d2532] Total PDF diterima: 4
+[2026-11-02 11:24:32,653] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-02 11:24:35,835] INFO in app: [852cfa24] Total PDF diterima: 56
+[2026-11-02 11:33:12,364] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-02 11:33:12,530] INFO in app: [10aa8c23] Total PDF diterima: 68
+[2026-11-02 13:28:20,063] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-02 13:28:20,114] INFO in app: [3becdd28] Total PDF diterima: 24
+[2026-11-02 13:39:30,411] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-02 13:39:30,534] INFO in app: [8332ab60] Total PDF diterima: 77
+[2026-11-02 13:51:19,921] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-02 13:51:19,975] INFO in app: [1fc69d90] Total PDF diterima: 26
+[2026-11-02 13:55:35,476] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-02 13:55:35,536] INFO in app: [63e60194] Total PDF diterima: 28
+[2026-11-02 14:03:48,524] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-02 14:03:48,555] INFO in app: [32fc13a3] Total PDF diterima: 3
+[2026-11-02 14:10:51,746] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-02 14:10:51,760] INFO in app: [d7513ffa] Total PDF diterima: 5
+[2026-11-02 14:16:04,766] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-02 14:16:04,778] INFO in app: [390e05c0] Total PDF diterima: 3
+[2026-11-02 14:18:35,614] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-02 14:18:35,626] INFO in app: [8e0ce079] Total PDF diterima: 3
+[2026-11-02 14:22:21,855] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-02 14:22:21,868] INFO in app: [90399e90] Total PDF diterima: 4
+[2026-11-02 14:42:41,820] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-02 14:42:41,872] INFO in app: [43b176dc] Total PDF diterima: 20
+[2026-11-02 14:56:22,294] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-02 14:56:22,419] INFO in app: [991edce5] Total PDF diterima: 72
+[2026-11-02 15:09:46,585] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-02 15:09:46,596] INFO in app: [0810c559] Total PDF diterima: 3
+[2026-11-02 15:22:55,266] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-02 15:22:55,280] INFO in app: [1b7c2fd2] Total PDF diterima: 4
+[2026-11-02 16:02:38,888] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-02 16:02:38,977] INFO in app: [aaa3c1fc] Total PDF diterima: 36
+[2026-11-02 16:17:04,126] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-02 16:17:04,141] INFO in app: [4924a9ce] Total PDF diterima: 4
+[2026-11-03 17:05:29,818] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-03 17:05:29,822] INFO in app: [c416e6a9] Total PDF diterima: 1
+[2026-11-04 14:33:43,497] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-04 14:33:43,777] INFO in app: [2b42bd03] Total PDF diterima: 134
+[2026-11-06 11:25:51,018] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-06 11:25:51,030] INFO in app: [de59b263] Total PDF diterima: 3
+[2026-11-07 09:46:26 +0700] [1183434] [INFO] Starting gunicorn 26.0.0
+[2026-11-07 09:46:26 +0700] [1183434] [INFO] Listening at: http://127.0.0.1:5001 (1183434)
+[2026-11-07 09:46:26 +0700] [1183434] [INFO] Using worker: sync
+[2026-11-07 09:46:26 +0700] [1183439] [INFO] Booting worker with pid: 1183439
+[2026-11-07 09:46:27 +0700] [1183434] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-07 10:31:34 +0700] [1195615] [INFO] Starting gunicorn 26.0.0
+[2026-11-07 10:31:34 +0700] [1195615] [INFO] Listening at: http://127.0.0.1:5001 (1195615)
+[2026-11-07 10:31:34 +0700] [1195615] [INFO] Using worker: sync
+[2026-11-07 10:31:34 +0700] [1195626] [INFO] Booting worker with pid: 1195626
+[2026-11-07 10:31:34 +0700] [1195615] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-07 10:46:23 +0700] [1195626] [INFO] Worker exiting (pid: 1195626)
+[2026-11-07 10:46:29 +0700] [1199686] [INFO] Starting gunicorn 26.0.0
+[2026-11-07 10:46:29 +0700] [1199686] [INFO] Listening at: http://127.0.0.1:5001 (1199686)
+[2026-11-07 10:46:29 +0700] [1199686] [INFO] Using worker: sync
+[2026-11-07 10:46:29 +0700] [1199694] [INFO] Booting worker with pid: 1199694
+[2026-11-07 10:46:29 +0700] [1199686] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-07 11:01:33 +0700] [1199694] [INFO] Worker exiting (pid: 1199694)
+[2026-11-07 11:01:39 +0700] [1204023] [INFO] Starting gunicorn 26.0.0
+[2026-11-07 11:01:39 +0700] [1204023] [INFO] Listening at: http://127.0.0.1:5001 (1204023)
+[2026-11-07 11:01:39 +0700] [1204023] [INFO] Using worker: sync
+[2026-11-07 11:01:39 +0700] [1204027] [INFO] Booting worker with pid: 1204027
+[2026-11-07 11:01:39 +0700] [1204023] [ERROR] Control server error: [Errno 2] No such file or directory: '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl'
+[2026-11-07 11:16:25 +0700] [1204027] [INFO] Worker exiting (pid: 1204027)
+[2026-11-07 11:16:31 +0700] [1208094] [INFO] Starting gunicorn 26.0.0
+[2026-11-07 11:16:31 +0700] [1208094] [INFO] Listening at: http://127.0.0.1:5001 (1208094)
+[2026-11-07 11:16:31 +0700] [1208094] [INFO] Using worker: sync
+[2026-11-07 11:16:31 +0700] [1208095] [INFO] Booting worker with pid: 1208095
+[2026-11-07 11:16:31 +0700] [1208094] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-07 11:46:53 +0700] [1216254] [INFO] Starting gunicorn 26.0.0
+[2026-11-07 11:46:53 +0700] [1216254] [INFO] Listening at: http://127.0.0.1:5001 (1216254)
+[2026-11-07 11:46:53 +0700] [1216254] [INFO] Using worker: sync
+[2026-11-07 11:46:53 +0700] [1216269] [INFO] Booting worker with pid: 1216269
+[2026-11-07 11:46:53 +0700] [1216254] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-07 12:16:28 +0700] [1216269] [INFO] Worker exiting (pid: 1216269)
+[2026-11-07 12:16:34 +0700] [1224330] [INFO] Starting gunicorn 26.0.0
+[2026-11-07 12:16:34 +0700] [1224330] [INFO] Listening at: http://127.0.0.1:5001 (1224330)
+[2026-11-07 12:16:34 +0700] [1224330] [INFO] Using worker: sync
+[2026-11-07 12:16:34 +0700] [1224331] [INFO] Booting worker with pid: 1224331
+[2026-11-07 12:16:34 +0700] [1224330] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-07 12:31:25 +0700] [1224331] [INFO] Worker exiting (pid: 1224331)
+[2026-11-07 12:31:31 +0700] [1228400] [INFO] Starting gunicorn 26.0.0
+[2026-11-07 12:31:31 +0700] [1228400] [INFO] Listening at: http://127.0.0.1:5001 (1228400)
+[2026-11-07 12:31:31 +0700] [1228400] [INFO] Using worker: sync
+[2026-11-07 12:31:31 +0700] [1228402] [INFO] Booting worker with pid: 1228402
+[2026-11-07 12:31:31 +0700] [1228400] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-07 13:16:26 +0700] [1240560] [INFO] Starting gunicorn 26.0.0
+[2026-11-07 13:16:26 +0700] [1240560] [INFO] Listening at: http://127.0.0.1:5001 (1240560)
+[2026-11-07 13:16:26 +0700] [1240560] [INFO] Using worker: sync
+[2026-11-07 13:16:26 +0700] [1240574] [INFO] Booting worker with pid: 1240574
+[2026-11-07 13:16:26 +0700] [1240560] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-07 13:31:14 +0700] [124[2026-11-07 13:31:19 +0700] [1245804] [INFO] Starting gunicorn 26.0.0
+[2026-11-07 13:31:19 +0700] [1245804] [INFO] Listening at: http://127.0.0.1:5001 (1245804)
+[2026-11-07 13:31:19 +0700] [1245804] [INFO] Using worker: sync
+[2026-11-07 13:31:19 +0700] [1245811] [INFO] Booting worker with pid: 1245811
+[2026-11-07 13:31:20 +0700] [1245804] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-07 14:01:33 +0700] [1253765] [INFO] Starting gunicorn 26.0.0
+[2026-11-07 14:01:33 +0700] [1253765] [INFO] Listening at: http://127.0.0.1:5001 (1253765)
+[2026-11-07 14:01:33 +0700] [1253765] [INFO] Using worker: sync
+[2026-11-07 14:01:33 +0700] [1253774] [INFO] Booting worker with pid: 1253774
+[2026-11-07 14:01:34 +0700] [1253765] [ERROR] Control server error: [Errno 2] No such file or directory: '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl'
+[2026-11-07 14:31:23 +0700] [1253774] [INFO] Worker exiting (pid: 1253774)
+[2026-11-07 14:31:29 +0700] [1261672] [INFO] Starting gunicorn 26.0.0
+[2026-11-07 14:31:29 +0700] [1261672] [INFO] Listening at: http://127.0.0.1:5001 (1261672)
+[2026-11-07 14:31:29 +0700] [1261672] [INFO] Using worker: sync
+[2026-11-07 14:31:29 +0700] [1261677] [INFO] Booting worker with pid: 1261677
+[2026-11-07 14:31:29 +0700] [1261672] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-07 15:16:33 +0700] [1273617] [INFO] Starting gunicorn 26.0.0
+[2026-11-07 15:16:33 +0700] [1273617] [INFO] Listening at: http://127.0.0.1:5001 (1273617)
+[2026-11-07 15:16:33 +0700] [1273617] [INFO] Using worker: sync
+[2026-11-07 15:16:33 +0700] [1273625] [INFO] Booting worker with pid: 1273625
+[2026-11-07 15:16:33 +0700] [1273617] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-07 15:46:46 +0700] [1273625] [INFO] Worker exiting (pid: 1273625)
+[2026-11-07 15:46:52 +0700] [1281724] [INFO] Starting gunicorn 26.0.0
+[2026-11-07 15:46:52 +0700] [1281724] [INFO] Listening at: http://127.0.0.1:5001 (1281724)
+[2026-11-07 15:46:52 +0700] [1281724] [INFO] Using worker: sync
+[2026-11-07 15:46:52 +0700] [1281732] [INFO] Booting worker with pid: 1281732
+[2026-11-07 15:46:53 +0700] [1281724] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-07 16:01:30 +0700] [1285858] [INFO] Starting gunicorn 26.0.0
+[2026-11-07 16:01:30 +0700] [1285858] [INFO] Listening at: http://127.0.0.1:5001 (1285858)
+[2026-11-07 16:01:30 +0700] [1285858] [INFO] Using worker: sync
+[2026-11-07 16:01:30 +0700] [1285863] [INFO] Booting worker with pid: 1285863
+[2026-11-07 16:01:30 +0700] [1285858] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-07 16:16:26 +0700] [1285863] [INFO] Worker exiting (pid: 1285863)
+[2026-11-07 16:16:31 +0700] [1289988] [INFO] Starting gunicorn 26.0.0
+[2026-11-07 16:16:31 +0700] [1289988] [INFO] Listening at: http://127.0.0.1:5001 (1289988)
+[2026-11-07 16:16:31 +0700] [1289988] [INFO] Using worker: sync
+[2026-11-07 16:16:31 +0700] [1289992] [INFO] Booting worker with pid: 1289992
+[2026-11-07 16:16:31 +0700] [1289988] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-07 16:31:28 +0700] [1289992] [INFO] Worker exiting (pid: 1289992)
+[2026-11-07 16:31:33 +0700] [1293906] [INFO] Starting gunicorn 26.0.0
+[2026-11-07 16:31:33 +0700] [1293906] [INFO] Listening at: http://127.0.0.1:5001 (1293906)
+[2026-11-07 16:31:33 +0700] [1293906] [INFO] Using worker: sync
+[2026-11-07 16:31:33 +0700] [1293913] [INFO] Booting worker with pid: 1293913
+[2026-11-07 16:31:34 +0700] [1293906] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-07 18:01:21 +0700] [1317247] [INFO] Starting gunicorn 26.0.0
+[2026-11-07 18:01:21 +0700] [1317247] [INFO] Listening at: http://127.0.0.1:5001 (1317247)
+[2026-11-07 18:01:21 +0700] [1317247] [INFO] Using worker: sync
+[2026-11-07 18:01:21 +0700] [1317257] [INFO] Booting worker with pid: 1317257
+[2026-11-07 18:01:21 +0700] [1317247] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-07 18:16:24 +0700] [1321314] [INFO] Starting gunicorn 26.0.0
+[2026-11-07 18:16:24 +0700] [1321314] [INFO] Listening at: http://127.0.0.1:5001 (1321314)
+[2026-11-07 18:16:24 +0700] [1321314] [INFO] Using worker: sync
+[2026-11-07 18:16:24 +0700] [1321317] [INFO] Booting worker with pid: 1321317
+[2026-11-07 18:16:25 +0700] [1321314] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-07 18:31:21 +0700] [1321317] [INFO] Worker exiting (pid: 1321317)
+[2026-11-07 18:31:26 +0700] [1325219] [INFO] Starting gunicorn 26.0.0
+[2026-11-07 18:31:26 +0700] [1325219] [INFO] Listening at: http://127.0.0.1:5001 (1325219)
+[2026-11-07 18:31:26 +0700] [1325219] [INFO] Using worker: sync
+[2026-11-07 18:31:26 +0700] [1325227] [INFO] Booting worker with pid: 1325227
+[2026-11-07 18:31:27 +0700] [1325219] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-07 19:46:21 +0700] [1325227] [INFO] Worker exiting (pid: 1325227)
+[2026-11-07 19:46:26 +0700] [1346277] [INFO] Starting gunicorn 26.0.0
+[2026-11-07 19:46:26 +0700] [1346277] [INFO] Listening at: http://127.0.0.1:5001 (1346277)
+[2026-11-07 19:46:26 +0700] [1346277] [INFO] Using worker: sync
+[2026-11-07 19:46:26 +0700] [1346280] [INFO] Booting worker with pid: 1346280
+[2026-11-07 19:46:27 +0700] [1346277] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-07 20:16:24 +0700] [1354455] [INFO] Starting gunicorn 26.0.0
+[2026-11-07 20:16:25 +0700] [1354455] [INFO] Listening at: http://127.0.0.1:5001 (1354455)
+[2026-11-07 20:16:25 +0700] [1354455] [INFO] Using worker: sync
+[2026-11-07 20:16:25 +0700] [1354461] [INFO] Booting worker with pid: 1354461
+[2026-11-07 20:16:25 +0700] [1354455] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-07 20:31:31 +0700] [1354461] [INFO] Worker exiting (pid: 1354461)
+[2026-11-07 20:31:37 +0700] [1358731] [INFO] Starting gunicorn 26.0.0
+[2026-11-07 20:31:37 +0700] [1358731] [INFO] Listening at: http://127.0.0.1:5001 (1358731)
+[2026-11-07 20:31:37 +0700] [1358731] [INFO] Using worker: sync
+[2026-11-07 20:31:37 +0700] [1358742] [INFO] Booting worker with pid: 1358742
+[2026-11-07 20:31:37 +0700] [1358731] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-07 20:47:01 +0700] [1363557] [INFO] Starting gunicorn 26.0.0
+[2026-11-07 20:47:01 +0700] [1363557] [INFO] Listening at: http://127.0.0.1:5001 (1363557)
+[2026-11-07 20:47:01 +0700] [1363557] [INFO] Using worker: sync
+[2026-11-07 20:47:01 +0700] [1363564] [INFO] Booting worker with pid: 1363564
+[2026-11-07 20:47:02 +0700] [1363557] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-07 21:01:39 +0700] [1363564] [INFO] Worker exiting (pid: 1363564)
+[2026-11-07 21:01:45 +0700] [1367911] [INFO] Starting gunicorn 26.0.0
+[2026-11-07 21:01:45 +0700] [1367911] [INFO] Listening at: http://127.0.0.1:5001 (1367911)
+[2026-11-07 21:01:45 +0700] [1367911] [INFO] Using worker: sync
+[2026-11-07 21:01:45 +0700] [1367918] [INFO] Booting worker with pid: 1367918
+[2026-11-07 21:01:45 +0700] [1367911] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-07 21:46:47 +0700] [1379666] [INFO] Starting gunicorn 26.0.0
+[2026-11-07 21:46:47 +0700] [1379666] [INFO] Listening at: http://127.0.0.1:5001 (1379666)
+[2026-11-07 21:46:47 +0700] [1379666] [INFO] Using worker: sync
+[2026-11-07 21:46:47 +0700] [1379673] [INFO] Booting worker with pid: 1379673
+[2026-11-07 21:46:47 +0700] [1379666] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-07 23:01:46 +0700] [1379673] [INFO] Worker exiting (pid: 1379673)
+[2026-11-07 23:01:51 +0700] [1399324] [INFO] Starting gunicorn 26.0.0
+[2026-11-07 23:01:51 +0700] [1399324] [INFO] Listening at: http://127.0.0.1:5001 (1399324)
+[2026-11-07 23:01:51 +0700] [1399324] [INFO] Using worker: sync
+[2026-11-07 23:01:51 +0700] [1399325] [INFO] Booting worker with pid: 1399325
+[2026-11-07 23:01:51 +0700] [1399324] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-07 23:17:23 +0700] [1403640] [INFO] Starting gunicorn 26.0.0
+[2026-11-07 23:17:23 +0700] [1403640] [INFO] Listening at: http://127.0.0.1:5001 (1403640)
+[2026-11-07 23:17:23 +0700] [1403640] [INFO] Using worker: sync
+[2026-11-07 23:17:23 +0700] [1403644] [INFO] Booting worker with pid: 1403644
+[2026-11-07 23:17:23 +0700] [1403640] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-07 23:46:33 +0700] [1411338] [INFO] Starting gunicorn 26.0.0
+[2026-11-07 23:46:34 +0700] [1411338] [INFO] Listening at: http://127.0.0.1:5001 (1411338)
+[2026-11-07 23:46:34 +0700] [1411338] [INFO] Using worker: sync
+[2026-11-07 23:46:34 +0700] [1411348] [INFO] Booting worker with pid: 1411348
+[2026-11-07 23:46:34 +0700] [1411338] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-08 00:16:33 +0700] [1421773] [INFO] Starting gunicorn 26.0.0
+[2026-11-08 00:16:33 +0700] [1421773] [INFO] Listening at: http://127.0.0.1:5001 (1421773)
+[2026-11-08 00:16:33 +0700] [1421773] [INFO] Using worker: sync
+[2026-11-08 00:16:33 +0700] [1421783] [INFO] Booting worker with pid: 1421783
+[2026-11-08 00:16:33 +0700] [1421773] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-08 00:31:27 +0700] [1421783] [INFO] Worker exiting (pid: 1421783)
+[2026-11-08 00:31:33 +0700] [1425960] [INFO] Starting gunicorn 26.0.0
+[2026-11-08 00:31:33 +0700] [1425960] [INFO] Listening at: http://127.0.0.1:5001 (1425960)
+[2026-11-08 00:31:33 +0700] [1425960] [INFO] Using worker: sync
+[2026-11-08 00:31:33 +0700] [1425962] [INFO] Booting worker with pid: 1425962
+[2026-11-08 00:31:33 +0700] [1425960] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-08 00:46:19 +0700] [1430141] [INFO] Starting gunicorn 26.0.0
+[2026-11-08 00:46:20 +0700] [1430141] [INFO] Listening at: http://127.0.0.1:5001 (1430141)
+[2026-11-08 00:46:20 +0700] [1430141] [INFO] Using worker: sync
+[2026-11-08 00:46:20 +0700] [1430153] [INFO] Booting worker with pid: 1430153
+[2026-11-08 00:46:20 +0700] [1430141] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-08 01:32:12 +0700] [1443473] [INFO] Starting gunicorn 26.0.0
+[2026-11-08 01:32:12 +0700] [1443473] [INFO] Listening at: http://127.0.0.1:5001 (1443473)
+[2026-11-08 01:32:12 +0700] [1443473] [INFO] Using worker: sync
+[2026-11-08 01:32:12 +0700] [1443477] [INFO] Booting worker with pid: 1443477
+[2026-11-08 01:32:12 +0700] [1443473] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-08 02:01:55 +0700] [1443477] [INFO] Worker exiting (pid: 1443477)
+[2026-11-08 02:02:01 +0700] [1451606] [INFO] Starting gunicorn 26.0.0
+[2026-11-08 02:02:01 +0700] [1451606] [INFO] Listening at: http://127.0.0.1:5001 (1451606)
+[2026-11-08 02:02:01 +0700] [1451606] [INFO] Using worker: sync
+[2026-11-08 02:02:01 +0700] [1451634] [INFO] Booting worker with pid: 1451634
+[2026-11-08 02:02:01 +0700] [1451606] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-08 02:16:25 +0700] [1451634] [INFO] Worker exiting (pid: 1451634)
+[2026-11-08 02:16:32 +0700] [1455581] [INFO] Starting gunicorn 26.0.0
+[2026-11-08 02:16:32 +0700] [1455581] [INFO] Listening at: http://127.0.0.1:5001 (1455581)
+[2026-11-08 02:16:32 +0700] [1455581] [INFO] Using worker: sync
+[2026-11-08 02:16:32 +0700] [1455586] [INFO] Booting worker with pid: 1455586
+[2026-11-08 02:16:32 +0700] [1455581] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-08 02:31:26 +0700] [1455586] [INFO] Worker exiting (pid: 1455586)
+[2026-11-08 02:31:31 +0700] [1462255] [INFO] Starting gunicorn 26.0.0
+[2026-11-08 02:31:31 +0700] [1462255] [INFO] Listening at: http://127.0.0.1:5001 (1462255)
+[2026-11-08 02:31:31 +0700] [1462255] [INFO] Using worker: sync
+[2026-11-08 02:31:31 +0700] [1462259] [INFO] Booting worker with pid: 1462259
+[2026-11-08 02:31:32 +0700] [1462255] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-08 02:46:23 +0700] [1462259] [INFO] Worker exiting (pid: 1462259)
+[2026-11-08 02:46:29 +0700] [1466387] [INFO] Starting gunicorn 26.0.0
+[2026-11-08 02:46:29 +0700] [1466387] [INFO] Listening at: http://127.0.0.1:5001 (1466387)
+[2026-11-08 02:46:29 +0700] [1466387] [INFO] Using worker: sync
+[2026-11-08 02:46:29 +0700] [1466390] [INFO] Booting worker with pid: 1466390
+[2026-11-08 02:46:29 +0700] [1466387] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-08 03:01:25 +0700] [1466390] [INFO] Worker exiting (pid: 1466390)
+[2026-11-08 03:01:31 +0700] [1470516] [INFO] Starting gunicorn 26.0.0
+[2026-11-08 03:01:31 +0700] [1470516] [INFO] Listening at: http://127.0.0.1:5001 (1470516)
+[2026-11-08 03:01:31 +0700] [1470516] [INFO] Using worker: sync
+[2026-11-08 03:01:31 +0700] [1470520] [INFO] Booting worker with pid: 1470520
+[2026-11-08 03:01:31 +0700] [1470516] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-09 08:58:33,398] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-09 08:58:34,344] INFO in app: [4a177fdd] Total PDF diterima: 1
+[2026-11-09 09:11:50,898] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-09 09:11:50,935] INFO in app: [24f04b41] Total PDF diterima: 6
+[2026-11-09 09:14:14,672] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-09 09:14:14,688] INFO in app: [0ce49151] Total PDF diterima: 10
+[2026-11-09 10:02:42 +0700] [1470520] [INFO] Worker exiting (pid: 1470520)
+[2026-11-09 10:02:48 +0700] [1980362] [INFO] Starting gunicorn 26.0.0
+[2026-11-09 10:02:48 +0700] [1980362] [INFO] Listening at: http://127.0.0.1:5001 (1980362)
+[2026-11-09 10:02:48 +0700] [1980362] [INFO] Using worker: sync
+[2026-11-09 10:02:48 +0700] [1980363] [INFO] Booting worker with pid: 1980363
+[2026-11-09 10:02:49 +0700] [1980362] [ERROR] Control server error: [Errno 2] No such file or directory: '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl'
+[2026-11-09 11:02:54 +0700] [1427] [INFO] Starting gunicorn 26.0.0
+[2026-11-09 11:02:54 +0700] [1427] [INFO] Listening at: http://127.0.0.1:5001 (1427)
+[2026-11-09 11:02:54 +0700] [1427] [INFO] Using worker: sync
+[2026-11-09 11:02:54 +0700] [1569] [INFO] Booting worker with pid: 1569
+[2026-11-09 11:02:58 +0700] [1427] [ERROR] Control server error: [Errno 2] No such file or directory: '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl'
+[2026-11-09 13:32:12 +0700] [1569] [INFO] Worker exiting (pid: 1569)
+[2026-11-09 13:32:17 +0700] [45018] [INFO] Starting gunicorn 26.0.0
+[2026-11-09 13:32:17 +0700] [45018] [INFO] Listening at: http://127.0.0.1:5001 (45018)
+[2026-11-09 13:32:17 +0700] [45018] [INFO] Using worker: sync
+[2026-11-09 13:32:17 +0700] [45026] [INFO] Booting worker with pid: 45026
+[2026-11-09 13:32:18 +0700] [45018] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-09 13:47:13 +0700] [45026] [INFO] Worker exiting (pid: 45026)
+[2026-11-09 13:47:19 +0700] [50063] [INFO] Starting gunicorn 26.0.0
+[2026-11-09 13:47:19 +0700] [50063] [INFO] Listening at: http://127.0.0.1:5001 (50063)
+[2026-11-09 13:47:19 +0700] [50063] [INFO] Using worker: sync
+[2026-11-09 13:47:19 +0700] [50065] [INFO] Booting worker with pid: 50065
+[2026-11-09 13:47:19 +0700] [50063] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-09 15:17:42 +0700] [50065] [INFO] Worker exiting (pid: 50065)
+[2026-11-09 15:17:48 +0700] [75597] [INFO] Starting gunicorn 26.0.0
+[2026-11-09 15:17:48 +0700] [75597] [INFO] Listening at: http://127.0.0.1:5001 (75597)
+[2026-11-09 15:17:48 +0700] [75597] [INFO] Using worker: sync
+[2026-11-09 15:17:48 +0700] [75598] [INFO] Booting worker with pid: 75598
+[2026-11-09 15:17:48 +0700] [75597] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-09 16:02:44 +0700] [87350] [INFO] Starting gunicorn 26.0.0
+[2026-11-09 16:02:44 +0700] [87350] [INFO] Listening at: http://127.0.0.1:5001 (87350)
+[2026-11-09 16:02:44 +0700] [87350] [INFO] Using worker: sync
+[2026-11-09 16:02:44 +0700] [87362] [INFO] Booting worker with pid: 87362
+[2026-11-09 16:02:44 +0700] [87350] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-09 16:15:00,077] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-09 16:15:00,338] INFO in app: [74ca295e] Total PDF diterima: 84
+[2026-11-09 16:18:55,397] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-09 16:18:55,436] INFO in app: [31ca0a0b] Total PDF diterima: 9
+[2026-11-09 16:32:36 +0700] [87362] [INFO] Worker exiting (pid: 87362)
+[2026-11-09 16:32:42 +0700] [95050] [INFO] Starting gunicorn 26.0.0
+[2026-11-09 16:32:42 +0700] [95050] [INFO] Listening at: http://127.0.0.1:5001 (95050)
+[2026-11-09 16:32:42 +0700] [95050] [INFO] Using worker: sync
+[2026-11-09 16:32:42 +0700] [95052] [INFO] Booting worker with pid: 95052
+[2026-11-09 16:32:42 +0700] [95050] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-09 17:03:13 +0700] [95052] [INFO] Worker exiting (pid: 95052)
+[2026-11-09 17:03:18 +0700] [103172] [INFO] Starting gunicorn 26.0.0
+[2026-11-09 17:03:18 +0700] [103172] [INFO] Listening at: http://127.0.0.1:5001 (103172)
+[2026-11-09 17:03:18 +0700] [103172] [INFO] Using worker: sync
+[2026-11-09 17:03:18 +0700] [103176] [INFO] Booting worker with pid: 103176
+[2026-11-09 17:03:18 +0700] [103172] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-09 19:33:01 +0700] [103176] [INFO] Worker exiting (pid: 103176)
+[2026-11-09 19:33:07 +0700] [140811] [INFO] Starting gunicorn 26.0.0
+[2026-11-09 19:33:07 +0700] [140811] [INFO] Listening at: http://127.0.0.1:5001 (140811)
+[2026-11-09 19:33:07 +0700] [140811] [INFO] Using worker: sync
+[2026-11-09 19:33:07 +0700] [140816] [INFO] Booting worker with pid: 140816
+[2026-11-09 19:33:07 +0700] [140811] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-09 20:17:16 +0700] [140816] [INFO] Worker exiting (pid: 140816)
+[2026-11-09 20:17:21 +0700] [152273] [INFO] Starting gunicorn 26.0.0
+[2026-11-09 20:17:21 +0700] [152273] [INFO] Listening at: http://127.0.0.1:5001 (152273)
+[2026-11-09 20:17:21 +0700] [152273] [INFO] Using worker: sync
+[2026-11-09 20:17:21 +0700] [152275] [INFO] Booting worker with pid: 152275
+[2026-11-09 20:17:21 +0700] [152273] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-09 22:32:53 +0700] [152275] [INFO] Worker exiting (pid: 152275)
+[2026-11-09 22:32:58 +0700] [186620] [INFO] Starting gunicorn 26.0.0
+[2026-11-09 22:32:58 +0700] [186620] [INFO] Listening at: http://127.0.0.1:5001 (186620)
+[2026-11-09 22:32:58 +0700] [186620] [INFO] Using worker: sync
+[2026-11-09 22:32:58 +0700] [186626] [INFO] Booting worker with pid: 186626
+[2026-11-09 22:32:58 +0700] [186620] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-10 01:18:12 +0700] [186626] [INFO] Worker exiting (pid: 186626)
+[2026-11-10 01:18:17 +0700] [231902] [INFO] Starting gunicorn 26.0.0
+[2026-11-10 01:18:17 +0700] [231902] [INFO] Listening at: http://127.0.0.1:5001 (231902)
+[2026-11-10 01:18:17 +0700] [231902] [INFO] Using worker: sync
+[2026-11-10 01:18:17 +0700] [231903] [INFO] Booting worker with pid: 231903
+[2026-11-10 01:18:17 +0700] [231902] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-10 03:03:13 +0700] [260841] [INFO] Starting gunicorn 26.0.0
+[2026-11-10 03:03:13 +0700] [260841] [INFO] Listening at: http://127.0.0.1:5001 (260841)
+[2026-11-10 03:03:13 +0700] [260841] [INFO] Using worker: sync
+[2026-11-10 03:03:13 +0700] [260844] [INFO] Booting worker with pid: 260844
+[2026-11-10 03:03:13 +0700] [260841] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-10 03:18:17 +0700] [264668] [INFO] Starting gunicorn 26.0.0
+[2026-11-10 03:18:17 +0700] [264668] [INFO] Listening at: http://127.0.0.1:5001 (264668)
+[2026-11-10 03:18:17 +0700] [264668] [INFO] Using worker: sync
+[2026-11-10 03:18:17 +0700] [264669] [INFO] Booting worker with pid: 264669
+[2026-11-10 03:18:17 +0700] [264668] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-10 03:33:06 +0700] [264669] [INFO] Worker exiting (pid: 264669)
+[2026-11-10 03:33:11 +0700] [268650] [INFO] Starting gunicorn 26.0.0
+[2026-11-10 03:33:11 +0700] [268650] [INFO] Listening at: http://127.0.0.1:5001 (268650)
+[2026-11-10 03:33:11 +0700] [268650] [INFO] Using worker: sync
+[2026-11-10 03:33:11 +0700] [268659] [INFO] Booting worker with pid: 268659
+[2026-11-10 03:33:11 +0700] [268650] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-10 04:02:41 +0700] [268659] [INFO] Worker exiting (pid: 268659)
+[2026-11-10 04:02:46 +0700] [276086] [INFO] Starting gunicorn 26.0.0
+[2026-11-10 04:02:46 +0700] [276086] [INFO] Listening at: http://127.0.0.1:5001 (276086)
+[2026-11-10 04:02:46 +0700] [276086] [INFO] Using worker: sync
+[2026-11-10 04:02:46 +0700] [276090] [INFO] Booting worker with pid: 276090
+[2026-11-10 04:02:47 +0700] [276086] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-10 04:32:43 +0700] [276090] [INFO] Worker exiting (pid: 276090)
+[2026-11-10 04:32:48 +0700] [284122] [INFO] Starting gunicorn 26.0.0
+[2026-11-10 04:32:48 +0700] [284122] [INFO] Listening at: http://127.0.0.1:5001 (284122)
+[2026-11-10 04:32:48 +0700] [284122] [INFO] Using worker: sync
+[2026-11-10 04:32:48 +0700] [284130] [INFO] Booting worker with pid: 284130
+[2026-11-10 04:32:48 +0700] [284122] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-10 06:02:48 +0700] [284130] [INFO] Worker exiting (pid: 284130)
+[2026-11-10 06:02:54 +0700] [309636] [INFO] Starting gunicorn 26.0.0
+[2026-11-10 06:02:54 +0700] [309636] [INFO] Listening at: http://127.0.0.1:5001 (309636)
+[2026-11-10 06:02:54 +0700] [309636] [INFO] Using worker: sync
+[2026-11-10 06:02:54 +0700] [309640] [INFO] Booting worker with pid: 309640
+[2026-11-10 06:02:55 +0700] [309636] [ERROR] Control server error: [Errno 2] No such file or directory: '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl'
+[2026-11-10 06:32:30 +0700] [309640] [INFO] Worker exiting (pid: 309640)
+[2026-11-10 06:32:36 +0700] [318144] [INFO] Starting gunicorn 26.0.0
+[2026-11-10 06:32:36 +0700] [318144] [INFO] Listening at: http://127.0.0.1:5001 (318144)
+[2026-11-10 06:32:36 +0700] [318144] [INFO] Using worker: sync
+[2026-11-10 06:32:36 +0700] [318149] [INFO] Booting worker with pid: 318149
+[2026-11-10 06:32:36 +0700] [318144] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-10 06:47:47 +0700] [322463] [INFO] Starting gunicorn 26.0.0
+[2026-11-10 06:47:47 +0700] [322463] [INFO] Listening at: http://127.0.0.1:5001 (322463)
+[2026-11-10 06:47:47 +0700] [322463] [INFO] Using worker: sync
+[2026-11-10 06:47:47 +0700] [322470] [INFO] Booting worker with pid: 322470
+[2026-11-10 06:47:47 +0700] [322463] [ERROR] Control server error: [Errno 2] No such file or directory: '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl'
+[2026-11-10 07:03:04 +0700] [322470] [INFO] Worker exiting (pid: 322470)
+[2026-11-10 07:03:10 +0700] [327199] [INFO] Starting gunicorn 26.0.0
+[2026-11-10 07:03:10 +0700] [327199] [INFO] Listening at: http://127.0.0.1:5001 (327199)
+[2026-11-10 07:03:10 +0700] [327199] [INFO] Using worker: sync
+[2026-11-10 07:03:10 +0700] [327204] [INFO] Booting worker with pid: 327204
+[2026-11-10 07:03:10 +0700] [327199] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-10 07:32:44 +0700] [327204] [INFO] Worker exiting (pid: 327204)
+[2026-11-10 07:32:50 +0700] [344863] [INFO] Starting gunicorn 26.0.0
+[2026-11-10 07:32:50 +0700] [344863] [INFO] Listening at: http://127.0.0.1:5001 (344863)
+[2026-11-10 07:32:50 +0700] [344863] [INFO] Using worker: sync
+[2026-11-10 07:32:50 +0700] [344868] [INFO] Booting worker with pid: 344868
+[2026-11-10 07:32:51 +0700] [344863] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-10 09:18:09 +0700] [377780] [INFO] Starting gunicorn 26.0.0
+[2026-11-10 09:18:10 +0700] [377780] [INFO] Listening at: http://127.0.0.1:5001 (377780)
+[2026-11-10 09:18:10 +0700] [377780] [INFO] Using worker: sync
+[2026-11-10 09:18:10 +0700] [377784] [INFO] Booting worker with pid: 377784
+[2026-11-10 09:18:10 +0700] [377780] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-10 10:17:59 +0700] [377784] [INFO] Worker exiting (pid: 377784)
+[2026-11-10 10:18:04 +0700] [422691] [INFO] Starting gunicorn 26.0.0
+[2026-11-10 10:18:04 +0700] [422691] [INFO] Listening at: http://127.0.0.1:5001 (422691)
+[2026-11-10 10:18:04 +0700] [422691] [INFO] Using worker: sync
+[2026-11-10 10:18:04 +0700] [422692] [INFO] Booting worker with pid: 422692
+[2026-11-10 10:18:05 +0700] [422691] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-10 11:02:27 +0700] [422692] [INFO] Worker exiting (pid: 422692)
+[2026-11-10 11:02:33 +0700] [447865] [INFO] Starting gunicorn 26.0.0
+[2026-11-10 11:02:33 +0700] [447865] [INFO] Listening at: http://127.0.0.1:5001 (447865)
+[2026-11-10 11:02:33 +0700] [447865] [INFO] Using worker: sync
+[2026-11-10 11:02:33 +0700] [447872] [INFO] Booting worker with pid: 447872
+[2026-11-10 11:02:33 +0700] [447865] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-10 12:18:05 +0700] [447872] [INFO] Worker exiting (pid: 447872)
+[2026-11-10 12:18:11 +0700] [466972] [INFO] Starting gunicorn 26.0.0
+[2026-11-10 12:18:11 +0700] [466972] [INFO] Listening at: http://127.0.0.1:5001 (466972)
+[2026-11-10 12:18:11 +0700] [466972] [INFO] Using worker: sync
+[2026-11-10 12:18:11 +0700] [466976] [INFO] Booting worker with pid: 466976
+[2026-11-10 12:18:11 +0700] [466972] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-10 12:32:19 +0700] [466976] [INFO] Worker exiting (pid: 466976)
+[2026-11-10 12:32:25 +0700] [470485] [INFO] Starting gunicorn 26.0.0
+[2026-11-10 12:32:25 +0700] [470485] [INFO] Listening at: http://127.0.0.1:5001 (470485)
+[2026-11-10 12:32:25 +0700] [470485] [INFO] Using worker: sync
+[2026-11-10 12:32:25 +0700] [470491] [INFO] Booting worker with pid: 470491
+[2026-11-10 12:32:25 +0700] [470485] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-10 12:47:44 +0700] [470491] [INFO] Worker exiting (pid: 470491)
+[2026-11-10 12:47:49 +0700] [474325] [INFO] Starting gunicorn 26.0.0
+[2026-11-10 12:47:49 +0700] [474325] [INFO] Listening at: http://127.0.0.1:5001 (474325)
+[2026-11-10 12:47:49 +0700] [474325] [INFO] Using worker: sync
+[2026-11-10 12:47:49 +0700] [474326] [INFO] Booting worker with pid: 474326
+[2026-11-10 12:47:49 +0700] [474325] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-10 18:33:18 +0700] [629788] [INFO] Starting gunicorn 26.0.0
+[2026-11-10 18:33:18 +0700] [629788] [INFO] Listening at: http://127.0.0.1:5001 (629788)
+[2026-11-10 18:33:18 +0700] [629788] [INFO] Using worker: sync
+[2026-11-10 18:33:18 +0700] [629801] [INFO] Booting worker with pid: 629801
+[2026-11-10 18:33:20 +0700] [629788] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-11 01:32:25 +0700] [629801] [INFO] Worker exiting (pid: 629801)
+[2026-11-11 01:32:31 +0700] [754983] [INFO] Starting gunicorn 26.0.0
+[2026-11-11 01:32:31 +0700] [754983] [INFO] Listening at: http://127.0.0.1:5001 (754983)
+[2026-11-11 01:32:31 +0700] [754983] [INFO] Using worker: sync
+[2026-11-11 01:32:31 +0700] [754985] [INFO] Booting worker with pid: 754985
+[2026-11-11 01:32:31 +0700] [754983] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-11 02:32:54 +0700] [754985] [INFO] Worker exiting (pid: 754985)
+[2026-11-11 02:33:00 +0700] [779985] [INFO] Starting gunicorn 26.0.0
+[2026-11-11 02:33:00 +0700] [779985] [INFO] Listening at: http://127.0.0.1:5001 (779985)
+[2026-11-11 02:33:00 +0700] [779985] [INFO] Using worker: sync
+[2026-11-11 02:33:00 +0700] [779989] [INFO] Booting worker with pid: 779989
+[2026-11-11 02:33:01 +0700] [779985] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-11 06:32:48 +0700] [779989] [INFO] Worker exiting (pid: 779989)
+[2026-11-11 06:32:54 +0700] [855284] [INFO] Starting gunicorn 26.0.0
+[2026-11-11 06:32:54 +0700] [855284] [INFO] Listening at: http://127.0.0.1:5001 (855284)
+[2026-11-11 06:32:54 +0700] [855284] [INFO] Using worker: sync
+[2026-11-11 06:32:54 +0700] [855285] [INFO] Booting worker with pid: 855285
+[2026-11-11 06:32:55 +0700] [855284] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-11 09:33:44 +0700] [915069] [INFO] Starting gunicorn 26.0.0
+[2026-11-11 09:33:44 +0700] [915069] [INFO] Listening at: http://127.0.0.1:5001 (915069)
+[2026-11-11 09:33:44 +0700] [915069] [INFO] Using worker: sync
+[2026-11-11 09:33:44 +0700] [915077] [INFO] Booting worker with pid: 915077
+[2026-11-11 09:33:44 +0700] [915069] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-11 16:03:27 +0700] [915077] [INFO] Worker exiting (pid: 915077)
+[2026-11-11 16:03:33 +0700] [1045394] [INFO] Starting gunicorn 26.0.0
+[2026-11-11 16:03:33 +0700] [1045394] [INFO] Listening at: http://127.0.0.1:5001 (1045394)
+[2026-11-11 16:03:33 +0700] [1045394] [INFO] Using worker: sync
+[2026-11-11 16:03:33 +0700] [1045399] [INFO] Booting worker with pid: 1045399
+[2026-11-11 16:03:34 +0700] [1045394] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-11 17:03:31 +0700] [1067871] [INFO] Starting gunicorn 26.0.0
+[2026-11-11 17:03:31 +0700] [1067871] [INFO] Listening at: http://127.0.0.1:5001 (1067871)
+[2026-11-11 17:03:31 +0700] [1067871] [INFO] Using worker: sync
+[2026-11-11 17:03:31 +0700] [1067876] [INFO] Booting worker with pid: 1067876
+[2026-11-11 17:03:31 +0700] [1067871] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-11 19:03:52 +0700] [1067876] [INFO] Worker exiting (pid: 1067876)
+[2026-11-11 19:03:58 +0700] [1113559] [INFO] Starting gunicorn 26.0.0
+[2026-11-11 19:03:58 +0700] [1113559] [INFO] Listening at: http://127.0.0.1:5001 (1113559)
+[2026-11-11 19:03:58 +0700] [1113559] [INFO] Using worker: sync
+[2026-11-11 19:03:58 +0700] [1113562] [INFO] Booting worker with pid: 1113562
+[2026-11-11 19:03:58 +0700] [1113559] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-11 19:33:24 +0700] [1113562] [INFO] Worker exiting (pid: 1113562)
+[2026-11-11 19:33:29 +0700] [1121889] [INFO] Starting gunicorn 26.0.0
+[2026-11-11 19:33:29 +0700] [1121889] [INFO] Listening at: http://127.0.0.1:5001 (1121889)
+[2026-11-11 19:33:29 +0700] [1121889] [INFO] Using worker: sync
+[2026-11-11 19:33:29 +0700] [1121890] [INFO] Booting worker with pid: 1121890
+[2026-11-11 19:33:29 +0700] [1121889] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-11 22:03:29 +0700] [1121890] [INFO] Worker exiting (pid: 1121890)
+[2026-11-11 22:03:35 +0700] [1170982] [INFO] Starting gunicorn 26.0.0
+[2026-11-11 22:03:35 +0700] [1170982] [INFO] Listening at: http://127.0.0.1:5001 (1170982)
+[2026-11-11 22:03:35 +0700] [1170982] [INFO] Using worker: sync
+[2026-11-11 22:03:35 +0700] [1170992] [INFO] Booting worker with pid: 1170992
+[2026-11-11 22:03:35 +0700] [1170982] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-11 22:33:34 +0700] [1179120] [INFO] Starting gunicorn 26.0.0
+[2026-11-11 22:33:34 +0700] [1179120] [INFO] Listening at: http://127.0.0.1:5001 (1179120)
+[2026-11-11 22:33:34 +0700] [1179120] [INFO] Using worker: sync
+[2026-11-11 22:33:34 +0700] [1179123] [INFO] Booting worker with pid: 1179123
+[2026-11-11 22:33:34 +0700] [1179120] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-[2026-11-12 02:33:29 +0700] [1243804] [INFO] Starting gunicorn 26.0.0
+[2026-11-12 02:33:29 +0700] [1243804] [INFO] Listening at: http://127.0.0.1:5001 (1243804)
+[2026-11-12 02:33:29 +0700] [1243804] [INFO] Using worker: sync
+[2026-11-12 02:33:29 +0700] [1243809] [INFO] Booting worker with pid: 1243809
+[2026-11-12 02:33:30 +0700] [1243804] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-12 09:03:42 +0700] [1358568] [INFO] Starting gunicorn 26.0.0
+[2026-11-12 09:03:43 +0700] [1358568] [INFO] Listening at: http://127.0.0.1:5001 (1358568)
+[2026-11-12 09:03:43 +0700] [1358568] [INFO] Using worker: sync
+[2026-11-12 09:03:43 +0700] [1358572] [INFO] Booting worker with pid: 1358572
+[2026-11-12 09:03:44 +0700] [1358568] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-12 12:33:34 +0700] [1358572] [INFO] Worker exiting (pid: 1358572)
+[2026-11-12 12:33:40 +0700] [1425040] [INFO] Starting gunicorn 26.0.0
+[2026-11-12 12:33:40 +0700] [1425040] [INFO] Listening at: http://127.0.0.1:5001 (1425040)
+[2026-11-12 12:33:40 +0700] [1425040] [INFO] Using worker: sync
+[2026-11-12 12:33:40 +0700] [1425041] [INFO] Booting worker with pid: 1425041
+[2026-11-12 12:33:40 +0700] [1425040] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-12 13:03:57 +0700] [1433162] [INFO] Starting gunicorn 26.0.0
+[2026-11-12 13:03:57 +0700] [1433162] [INFO] Listening at: http://127.0.0.1:5001 (1433162)
+[2026-11-12 13:03:57 +0700] [1433162] [INFO] Using worker: sync
+[2026-11-12 13:03:57 +0700] [1433168] [INFO] Booting worker with pid: 1433168
+[2026-11-12 13:03:57 +0700] [1433162] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-12 14:04:13 +0700] [1433168] [INFO] Worker exiting (pid: 1433168)
+[2026-11-12 14:04:18 +0700] [1458595] [INFO] Starting gunicorn 26.0.0
+[2026-11-12 14:04:18 +0700] [1458595] [INFO] Listening at: http://127.0.0.1:5001 (1458595)
+[2026-11-12 14:04:18 +0700] [1458595] [INFO] Using worker: sync
+[2026-11-12 14:04:18 +0700] [1458607] [INFO] Booting worker with pid: 1458607
+[2026-11-12 14:04:19 +0700] [1458595] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-12 14:45:22 +0700] [1433] [INFO] Starting gunicorn 26.0.0
+[2026-11-12 14:45:23 +0700] [1433] [INFO] Listening at: http://127.0.0.1:5001 (1433)
+[2026-11-12 14:45:23 +0700] [1433] [INFO] Using worker: sync
+[2026-11-12 14:45:23 +0700] [1692] [INFO] Booting worker with pid: 1692
+[2026-11-12 14:45:30 +0700] [1433] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-12 14:58:43 +0700] [1433] [INFO] Handling signal: term
+[2026-11-12 14:58:43 +0700] [1692] [INFO] Worker exiting (pid: 1692)
+[2026-11-12 14:58:43 +0700] [1433] [INFO] Worker (pid:1692) was sent SIGTERM!
+[2026-11-12 14:58:43 +0700] [1433] [INFO] Shutting down: Master
+[2026-11-12 15:00:07 +0700] [1410] [INFO] Starting gunicorn 26.0.0
+[2026-11-12 15:00:07 +0700] [1410] [INFO] Listening at: http://127.0.0.1:5001 (1410)
+[2026-11-12 15:00:07 +0700] [1410] [INFO] Using worker: sync
+[2026-11-12 15:00:07 +0700] [1557] [INFO] Booting worker with pid: 1557
+[2026-11-12 15:00:13 +0700] [1410] [ERROR] Control server error: [Errno 98] Address '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl' is already in use
+[2026-11-12 17:34:05 +0700] [1557] [INFO] Worker exiting (pid: 1557)
+[2026-11-12 17:34:11 +0700] [50605] [INFO] Starting gunicorn 26.0.0
+[2026-11-12 17:34:11 +0700] [50605] [INFO] Listening at: http://127.0.0.1:5001 (50605)
+[2026-11-12 17:34:11 +0700] [50605] [INFO] Using worker: sync
+[2026-11-12 17:34:11 +0700] [50612] [INFO] Booting worker with pid: 50612
+[2026-11-12 17:34:11 +0700] [50605] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-12 19:34:18 +0700] [50612] [INFO] Worker exiting (pid: 50612)
+[2026-11-12 19:34:23 +0700] [87001] [INFO] Starting gunicorn 26.0.0
+[2026-11-12 19:34:23 +0700] [87001] [INFO] Listening at: http://127.0.0.1:5001 (87001)
+[2026-11-12 19:34:23 +0700] [87001] [INFO] Using worker: sync
+[2026-11-12 19:34:23 +0700] [87007] [INFO] Booting worker with pid: 87007
+[2026-11-12 19:34:23 +0700] [87001] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-12 20:03:59 +0700] [87007] [INFO] Worker exiting (pid: 87007)
+[2026-11-12 20:04:04 +0700] [95061] [INFO] Starting gunicorn 26.0.0
+[2026-11-12 20:04:04 +0700] [95061] [INFO] Listening at: http://127.0.0.1:5001 (95061)
+[2026-11-12 20:04:04 +0700] [95061] [INFO] Using worker: sync
+[2026-11-12 20:04:04 +0700] [95062] [INFO] Booting worker with pid: 95062
+[2026-11-12 20:04:04 +0700] [95061] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-12 20:34:17 +0700] [95062] [INFO] Worker exiting (pid: 95062)
+[2026-11-12 20:34:23 +0700] [103273] [INFO] Starting gunicorn 26.0.0
+[2026-11-12 20:34:23 +0700] [103273] [INFO] Listening at: http://127.0.0.1:5001 (103273)
+[2026-11-12 20:34:23 +0700] [103273] [INFO] Using worker: sync
+[2026-11-12 20:34:23 +0700] [103274] [INFO] Booting worker with pid: 103274
+[2026-11-12 20:34:23 +0700] [103273] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-13 01:04:35 +0700] [103274] [INFO] Worker exiting (pid: 103274)
+[2026-11-13 01:04:41 +0700] [193264] [INFO] Starting gunicorn 26.0.0
+[2026-11-13 01:04:41 +0700] [193264] [INFO] Listening at: http://127.0.0.1:5001 (193264)
+[2026-11-13 01:04:41 +0700] [193264] [INFO] Using worker: sync
+[2026-11-13 01:04:41 +0700] [193274] [INFO] Booting worker with pid: 193274
+[2026-11-13 01:04:41 +0700] [193264] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-13 03:04:17 +0700] [193274] [INFO] Worker exiting (pid: 193274)
+[2026-11-13 03:04:22 +0700] [228199] [INFO] Starting gunicorn 26.0.0
+[2026-11-13 03:04:22 +0700] [228199] [INFO] Listening at: http://127.0.0.1:5001 (228199)
+[2026-11-13 03:04:22 +0700] [228199] [INFO] Using worker: sync
+[2026-11-13 03:04:22 +0700] [228202] [INFO] Booting worker with pid: 228202
+[2026-11-13 03:04:23 +0700] [228199] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-13 04:34:02 +0700] [228202] [INFO] Worker exiting (pid: 228202)
+[2026-11-13 04:34:07 +0700] [251416] [INFO] Starting gunicorn 26.0.0
+[2026-11-13 04:34:07 +0700] [251416] [INFO] Listening at: http://127.0.0.1:5001 (251416)
+[2026-11-13 04:34:07 +0700] [251416] [INFO] Using worker: sync
+[2026-11-13 04:34:07 +0700] [251418] [INFO] Booting worker with pid: 251418
+[2026-11-13 04:34:07 +0700] [251416] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-13 06:34:29 +0700] [284184] [INFO] Starting gunicorn 26.0.0
+[2026-11-13 06:34:29 +0700] [284184] [INFO] Listening at: http://127.0.0.1:5001 (284184)
+[2026-11-13 06:34:29 +0700] [284184] [INFO] Using worker: sync
+[2026-11-13 06:34:29 +0700] [284190] [INFO] Booting worker with pid: 284190
+[2026-11-13 06:34:30 +0700] [284184] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-13 08:34:13,339] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-13 08:34:13,677] INFO in app: [b6516644] Total PDF diterima: 21
+[2026-11-13 09:04:23 +0700] [284190] [INFO] Worker exiting (pid: 284190)
+[2026-11-13 09:04:29 +0700] [397611] [INFO] Starting gunicorn 26.0.0
+[2026-11-13 09:04:29 +0700] [397611] [INFO] Listening at: http://127.0.0.1:5001 (397611)
+[2026-11-13 09:04:29 +0700] [397611] [INFO] Using worker: sync
+[2026-11-13 09:04:29 +0700] [397617] [INFO] Booting worker with pid: 397617
+[2026-11-13 09:04:30 +0700] [397611] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-13 10:04:13 +0700] [397617] [INFO] Worker exiting (pid: 397617)
+[2026-11-13 10:04:19 +0700] [428475] [INFO] Starting gunicorn 26.0.0
+[2026-11-13 10:04:19 +0700] [428475] [INFO] Listening at: http://127.0.0.1:5001 (428475)
+[2026-11-13 10:04:19 +0700] [428475] [INFO] Using worker: sync
+[2026-11-13 10:04:19 +0700] [428481] [INFO] Booting worker with pid: 428481
+[2026-11-13 10:04:20 +0700] [428475] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-13 10:04:23,896] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-13 10:04:23,901] INFO in app: [ded2dcdc] Total PDF diterima: 2
+[2026-11-13 11:03:52 +0700] [428481] [INFO] Worker exiting (pid: 428481)
+[2026-11-13 11:03:58 +0700] [446931] [INFO] Starting gunicorn 26.0.0
+[2026-11-13 11:03:58 +0700] [446931] [INFO] Listening at: http://127.0.0.1:5001 (446931)
+[2026-11-13 11:03:58 +0700] [446931] [INFO] Using worker: sync
+[2026-11-13 11:03:58 +0700] [446938] [INFO] Booting worker with pid: 446938
+[2026-11-13 11:03:58 +0700] [446931] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-13 18:04:39 +0700] [446938] [INFO] Worker exiting (pid: 446938)
+[2026-11-13 18:04:45 +0700] [562142] [INFO] Starting gunicorn 26.0.0
+[2026-11-13 18:04:45 +0700] [562142] [INFO] Listening at: http://127.0.0.1:5001 (562142)
+[2026-11-13 18:04:45 +0700] [562142] [INFO] Using worker: sync
+[2026-11-13 18:04:45 +0700] [562145] [INFO] Booting worker with pid: 562145
+[2026-11-13 18:04:46 +0700] [562142] [ERROR] Control server error: [Errno 2] No such file or directory: '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl'
+[2026-11-14 07:04:12 +0700] [780845] [INFO] Starting gunicorn 26.0.0
+[2026-11-14 07:04:12 +0700] [780845] [INFO] Listening at: http://127.0.0.1:5001 (780845)
+[2026-11-14 07:04:12 +0700] [780845] [INFO] Using worker: sync
+[2026-11-14 07:04:12 +0700] [780848] [INFO] Booting worker with pid: 780848
+[2026-11-14 07:04:15 +0700] [780845] [ERROR] Control server error: [Errno 98] Address '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl' is already in use
+[2026-11-14 12:04:25 +0700] [861257] [INFO] Starting gunicorn 26.0.0
+[2026-11-14 12:04:25 +0700] [861257] [INFO] Listening at: http://127.0.0.1:5001 (861257)
+[2026-11-14 12:04:25 +0700] [861257] [INFO] Using worker: sync
+[2026-11-14 12:04:25 +0700] [861263] [INFO] Booting worker with pid: 861263
+[2026-11-14 12:04:25 +0700] [861257] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-14 14:34:38 +0700] [861263] [INFO] Worker exiting (pid: 861263)
+[2026-11-14 14:34:43 +0700] [898698] [INFO] Starting gunicorn 26.0.0
+[2026-11-14 14:34:43 +0700] [898698] [INFO] Listening at: http://127.0.0.1:5001 (898698)
+[2026-11-14 14:34:43 +0700] [898698] [INFO] Using worker: sync
+[2026-11-14 14:34:43 +0700] [898703] [INFO] Booting worker with pid: 898703
+[2026-11-14 14:34:43 +0700] [898698] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-14 15:04:42 +0700] [898703] [INFO] Worker exiting (pid: 898703)
+[2026-11-14 15:04:47 +0700] [907212] [INFO] Starting gunicorn 26.0.0
+[2026-11-14 15:04:47 +0700] [907212] [INFO] Listening at: http://127.0.0.1:5001 (907212)
+[2026-11-14 15:04:47 +0700] [907212] [INFO] Using worker: sync
+[2026-11-14 15:04:47 +0700] [907219] [INFO] Booting worker with pid: 907219
+[2026-11-14 15:04:47 +0700] [907212] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-14 15:34:53 +0700] [907219] [INFO] Worker exiting (pid: 907219)
+[2026-11-14 15:34:58 +0700] [914866] [INFO] Starting gunicorn 26.0.0
+[2026-11-14 15:34:58 +0700] [914866] [INFO] Listening at: http://127.0.0.1:5001 (914866)
+[2026-11-14 15:34:58 +0700] [914866] [INFO] Using worker: sync
+[2026-11-14 15:34:58 +0700] [914869] [INFO] Booting worker with pid: 914869
+[2026-11-14 15:34:58 +0700] [914866] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-14 16:04:40 +0700] [922709] [INFO] Starting gunicorn 26.0.0
+[2026-11-14 16:04:40 +0700] [922709] [INFO] Listening at: http://127.0.0.1:5001 (922709)
+[2026-11-14 16:04:40 +0700] [922709] [INFO] Using worker: sync
+[2026-11-14 16:04:40 +0700] [922710] [INFO] Booting worker with pid: 922710
+[2026-11-14 16:04:40 +0700] [922709] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-14 20:34:33 +[2026-11-14 20:34:39 +0700] [988627] [INFO] Starting gunicorn 26.0.0
+[2026-11-14 20:34:39 +0700] [988627] [INFO] Listening at: http://127.0.0.1:5001 (988627)
+[2026-11-14 20:34:39 +0700] [988627] [INFO] Using worker: sync
+[2026-11-14 20:34:39 +0700] [988634] [INFO] Booting worker with pid: 988634
+[2026-11-14 20:34:40 +0700] [988627] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-14 22:04:21 +0700] [988634] [INFO] Worker exiting (pid: 988634)
+[2026-11-14 22:04:27 +0700] [1011016] [INFO] Starting gunicorn 26.0.0
+[2026-11-14 22:04:27 +0700] [1011016] [INFO] Listening at: http://127.0.0.1:5001 (1011016)
+[2026-11-14 22:04:27 +0700] [1011016] [INFO] Using worker: sync
+[2026-11-14 22:04:27 +0700] [1011018] [INFO] Booting worker with pid: 1011018
+[2026-11-14 22:04:27 +0700] [1011016] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-15 00:34:21 +0700] [1011018] [INFO] Worker exiting (pid: 1011018)
+[2026-11-15 00:34:27 +0700] [1051370] [INFO] Starting gunicorn 26.0.0
+[2026-11-15 00:34:27 +0700] [1051370] [INFO] Listening at: http://127.0.0.1:5001 (1051370)
+[2026-11-15 00:34:27 +0700] [1051370] [INFO] Using worker: sync
+[2026-11-15 00:34:27 +0700] [1051371] [INFO] Booting worker with pid: 1051371
+[2026-11-15 00:34:27 +0700] [1051370] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-15 04:05:12 +0700] [1106951] [INFO] Starting gunicorn 26.0.0
+[2026-11-15 04:05:13 +0700] [1106951] [INFO] Listening at: http://127.0.0.1:5001 (1106951)
+[2026-11-15 04:05:13 +0700] [1106951] [INFO] Using worker: sync
+[2026-11-15 04:05:13 +0700] [1106958] [INFO] Booting worker with pid: 1106958
+[2026-11-15 04:05:13 +0700] [1106951] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-15 04:34:17 +0700] [1106958] [INFO] Worker exiting (pid: 1106958)
+[2026-11-15 04:34:23 +0700] [1114122] [INFO] Starting gunicorn 26.0.0
+[2026-11-15 04:34:23 +0700] [1114122] [INFO] Listening at: http://127.0.0.1:5001 (1114122)
+[2026-11-15 04:34:23 +0700] [1114122] [INFO] Using worker: sync
+[2026-11-15 04:34:23 +0700] [1114134] [INFO] Booting worker with pid: 1114134
+[2026-11-15 04:34:23 +0700] [1114122] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-15 09:34:21 +0700] [1199473] [INFO] Starting gunicorn 26.0.0
+[2026-11-15 09:34:21 +0700] [1199473] [INFO] Listening at: http://127.0.0.1:5001 (1199473)
+[2026-11-15 09:34:21 +0700] [1199473] [INFO] Using worker: sync
+[2026-11-15 09:34:21 +0700] [1199479] [INFO] Booting worker with pid: 1199479
+[2026-11-15 09:34:22 +0700] [1199473] [ERROR] Control server error: [Errno 2] No such file or directory: '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl'
+[2026-11-15 11:34:41 +0700] [1199479] [INFO] Worker exiting (pid: 1199479)
+[2026-11-15 11:34:46 +0700] [1229693] [INFO] Starting gunicorn 26.0.0
+[2026-11-15 11:34:46 +0700] [1229693] [INFO] Listening at: http://127.0.0.1:5001 (1229693)
+[2026-11-15 11:34:46 +0700] [1229693] [INFO] Using worker: sync
+[2026-11-15 11:34:46 +0700] [1229695] [INFO] Booting worker with pid: 1229695
+[2026-11-15 11:34:47 +0700] [1229693] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-15 14:04:38 +0700] [1229695] [INFO] Worker exiting (pid: 1229695)
+[2026-11-15 14:04:44 +0700] [1266732] [INFO] Starting gunicorn 26.0.0
+[2026-11-15 14:04:44 +0700] [1266732] [INFO] Listening at: http://127.0.0.1:5001 (1266732)
+[2026-11-15 14:04:44 +0700] [1266732] [INFO] Using worker: sync
+[2026-11-15 14:04:44 +0700] [1266742] [INFO] Booting worker with pid: 1266742
+[2026-11-15 14:04:44 +0700] [1266732] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-15 14:34:36 +0700] [1266742] [INFO] Worker exiting (pid: 1266742)
+[2026-11-15 14:34:41 +0700] [1274197] [INFO] Starting gunicorn 26.0.0
+[2026-11-15 14:34:41 +0700] [1274197] [INFO] Listening at: http://127.0.0.1:5001 (1274197)
+[2026-11-15 14:34:41 +0700] [1274197] [INFO] Using worker: sync
+[2026-11-15 14:34:41 +0700] [1274209] [INFO] Booting worker with pid: 1274209
+[2026-11-15 14:34:41 +0700] [1274197] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-15 16:04:28 +0700] [1274209] [INFO] Worker exiting (pid: 1274209)
+[2026-11-15 16:04:34 +0700] [1298521] [INFO] Starting gunicorn 26.0.0
+[2026-11-15 16:04:34 +0700] [1298521] [INFO] Listening at: http://127.0.0.1:5001 (1298521)
+[2026-11-15 16:04:34 +0700] [1298521] [INFO] Using worker: sync
+[2026-11-15 16:04:34 +0700] [1298531] [INFO] Booting worker with pid: 1298531
+[2026-11-15 16:04:34 +0700] [1298521] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-15 17:34:26 +0700] [1298531] [INFO] Worker exiting (pid: 1298531)
+[2026-11-15 17:34:32 +0700] [1320230] [INFO] Starting gunicorn 26.0.0
+[2026-11-15 17:34:32 +0700] [1320230] [INFO] Listening at: http://127.0.0.1:5001 (1320230)
+[2026-11-15 17:34:32 +0700] [1320230] [INFO] Using worker: sync
+[2026-11-15 17:34:32 +0700] [1320232] [INFO] Booting worker with pid: 1320232
+[2026-11-15 17:34:32 +0700] [1320230] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-15 20:34:33 +0700] [1364616] [INFO] Starting gunicorn 26.0.0
+[2026-11-15 20:34:33 +0700] [1364616] [INFO] Listening at: http://127.0.0.1:5001 (1364616)
+[2026-11-15 20:34:33 +0700] [1364616] [INFO] Using worker: sync
+[2026-11-15 20:34:33 +0700] [1364625] [INFO] Booting worker with pid: 1364625
+[2026-11-15 20:34:33 +0700] [1364616] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-16 02:34:07 +0700] [1364625] [INFO] Worker exiting (pid: 1364625)
+[2026-11-16 02:34:12 +0700] [1458958] [INFO] Starting gunicorn 26.0.0
+[2026-11-16 02:34:12 +0700] [1458958] [INFO] Listening at: http://127.0.0.1:5001 (1458958)
+[2026-11-16 02:34:12 +0700] [1458958] [INFO] Using worker: sync
+[2026-11-16 02:34:12 +0700] [1458963] [INFO] Booting worker with pid: 1458963
+[2026-11-16 02:34:12 +0700] [1458958] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-16 03:34:27 +0700] [1458963] [INFO] Worker exiting (pid: 1458963)
+[2026-11-16 03:34:34 +0700] [1475681] [INFO] Starting gunicorn 26.0.0
+[2026-11-16 03:34:34 +0700] [1475681] [INFO] Listening at: http://127.0.0.1:5001 (1475681)
+[2026-11-16 03:34:34 +0700] [1475681] [INFO] Using worker: sync
+[2026-11-16 03:34:34 +0700] [1475696] [INFO] Booting worker with pid: 1475696
+[2026-11-16 03:34:34 +0700] [1475681] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-16 05:04:21 +0700] [1475696] [INFO] Worker exiting (pid: 1475696)
+[2026-11-16 05:04:27 +0700] [1498783] [INFO] Starting gunicorn 26.0.0
+[2026-11-16 05:04:27 +0700] [1498783] [INFO] Listening at: http://127.0.0.1:5001 (1498783)
+[2026-11-16 05:04:27 +0700] [1498783] [INFO] Using worker: sync
+[2026-11-16 05:04:27 +0700] [1498785] [INFO] Booting worker with pid: 1498785
+[2026-11-16 05:04:27 +0700] [1498783] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-16 06:34:26 +0700] [1522637] [INFO] Starting gunicorn 26.0.0
+[2026-11-16 06:34:26 +0700] [1522637] [INFO] Listening at: http://127.0.0.1:5001 (1522637)
+[2026-11-16 06:34:26 +0700] [1522637] [INFO] Using worker: sync
+[2026-11-16 06:34:26 +0700] [1522647] [INFO] Booting worker with pid: 1522647
+[2026-11-16 06:34:27 +0700] [1522637] [ERROR] Control server error: [Errno 2] No such file or directory: '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl'
+[2026-11-16 09:28:55,776] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-16 09:28:55,916] INFO in app: [3b88b428] Total PDF diterima: 19
+[2026-11-16 09:33:03,439] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-16 09:33:03,473] INFO in app: [588d5b77] Total PDF diterima: 23
+[2026-11-16 10:18:32,732] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-16 10:18:32,746] INFO in app: [75e6be8f] Total PDF diterima: 8
+[2026-11-16 13:04:20 +0700] [1522647] [INFO] Worker exiting (pid: 1522647)
+[2026-11-16 13:04:26 +0700] [1634501] [INFO] Starting gunicorn 26.0.0
+[2026-11-16 13:04:26 +0700] [1634501] [INFO] Listening at: http://127.0.0.1:5001 (1634501)
+[2026-11-16 13:04:26 +0700] [1634501] [INFO] Using worker: sync
+[2026-11-16 13:04:26 +0700] [1634506] [INFO] Booting worker with pid: 1634506
+[2026-11-16 13:04:27 +0700] [1634501] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-16 16:34:07 +0700] [1634506] [INFO] Worker exiting (pid: 1634506)
+[2026-11-16 16:34:12 +0700] [1690934] [INFO] Starting gunicorn 26.0.0
+[2026-11-16 16:34:12 +0700] [1690934] [INFO] Listening at: http://127.0.0.1:5001 (1690934)
+[2026-11-16 16:34:12 +0700] [1690934] [INFO] Using worker: sync
+[2026-11-16 16:34:12 +0700] [1690936] [INFO] Booting worker with pid: 1690936
+[2026-11-16 16:34:13 +0700] [1690934] [ERROR] Control server error: [Errno 2] No such file or directory: '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl'
+[2026-11-16 17:11:17,770] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-16 17:11:17,845] INFO in app: [aadb2a7c] Total PDF diterima: 15
+[2026-11-16 17:13:22,641] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-16 17:13:22,659] INFO in app: [27abb965] Total PDF diterima: 12
+[2026-11-16 18:04:37 +0700] [1690936] [INFO] Worker exiting (pid: 1690936)
+[2026-11-16 18:04:43 +0700] [1717864] [INFO] Starting gunicorn 26.0.0
+[2026-11-16 18:04:43 +0700] [1717864] [INFO] Listening at: http://127.0.0.1:5001 (1717864)
+[2026-11-16 18:04:43 +0700] [1717864] [INFO] Using worker: sync
+[2026-11-16 18:04:43 +0700] [1717875] [INFO] Booting worker with pid: 1717875
+[2026-11-16 18:04:43 +0700] [1717864] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-16 19:04:24 +0700] [1717875] [INFO] Worker exiting (pid: 1717875)
+[2026-11-16 19:04:29 +0700] [1733157] [INFO] Starting gunicorn 26.0.0
+[2026-11-16 19:04:29 +0700] [1733157] [INFO] Listening at: http://127.0.0.1:5001 (1733157)
+[2026-11-16 19:04:29 +0700] [1733157] [INFO] Using worker: sync
+[2026-11-16 19:04:29 +0700] [1733158] [INFO] Booting worker with pid: 1733158
+[2026-11-16 19:04:29 +0700] [1733157] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-16 20:34:22 +0700] [1733158] [INFO] Worker exiting (pid: 1733158)
+[2026-11-16 20:34:28 +0700] [1756327] [INFO] Starting gunicorn 26.0.0
+[2026-11-16 20:34:28 +0700] [1756327] [INFO] Listening at: http://127.0.0.1:5001 (1756327)
+[2026-11-16 20:34:28 +0700] [1756327] [INFO] Using worker: sync
+[2026-11-16 20:34:28 +0700] [1756328] [INFO] Booting worker with pid: 1756328
+[2026-11-16 20:34:28 +0700] [1756327] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-17 02:34:12 +0700] [1756328] [INFO] Worker exiting (pid: 1756328)
+[2026-11-17 02:34:18 +0700] [1851357] [INFO] Starting gunicorn 26.0.0
+[2026-11-17 02:34:18 +0700] [1851357] [INFO] Listening at: http://127.0.0.1:5001 (1851357)
+[2026-11-17 02:34:18 +0700] [1851357] [INFO] Using worker: sync
+[2026-11-17 02:34:18 +0700] [1851360] [INFO] Booting worker with pid: 1851360
+[2026-11-17 02:34:18 +0700] [1851357] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-17 03:04:32 +0700] [1851360] [INFO] Worker exiting (pid: 1851360)
+[2026-11-17 03:04:38 +0700] [1858864] [INFO] Starting gunicorn 26.0.0
+[2026-11-17 03:04:38 +0700] [1858864] [INFO] Listening at: http://127.0.0.1:5001 (1858864)
+[2026-11-17 03:04:38 +0700] [1858864] [INFO] Using worker: sync
+[2026-11-17 03:04:38 +0700] [1858877] [INFO] Booting worker with pid: 1858877
+[2026-11-17 03:04:38 +0700] [1858864] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-17 04:34:27 +0700] [1858877] [INFO] Worker exiting (pid: 1858877)
+[2026-11-17 04:34:32 +0700] [1881399] [INFO] Starting gunicorn 26.0.0
+[2026-11-17 04:34:32 +0700] [1881399] [INFO] Listening at: http://127.0.0.1:5001 (1881399)
+[2026-11-17 04:34:32 +0700] [1881399] [INFO] Using worker: sync
+[2026-11-17 04:34:32 +0700] [1881403] [INFO] Booting worker with pid: 1881403
+[2026-11-17 04:34:33 +0700] [1881399] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-17 05:04:47 +0700] [1881403] [INFO] Worker exiting (pid: 1881403)
+[2026-11-17 05:04:52 +0700] [1889865] [INFO] Starting gunicorn 26.0.0
+[2026-11-17 05:04:52 +0700] [1889865] [INFO] Listening at: http://127.0.0.1:5001 (1889865)
+[2026-11-17 05:04:52 +0700] [1889865] [INFO] Using worker: sync
+[2026-11-17 05:04:52 +0700] [1889870] [INFO] Booting worker with pid: 1889870
+[2026-11-17 05:04:53 +0700] [1889865] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-17 05:34:23 +0700] [1889870] [INFO] Worker exiting (pid: 1889870)
+[2026-11-17 05:34:31 +0700] [1897646] [INFO] Starting gunicorn 26.0.0
+[2026-11-17 05:34:31 +0700] [1897646] [INFO] Listening at: http://127.0.0.1:5001 (1897646)
+[2026-11-17 05:34:31 +0700] [1897646] [INFO] Using worker: sync
+[2026-11-17 05:34:31 +0700] [1897651] [INFO] Booting worker with pid: 1897651
+[2026-11-17 05:34:34 +0700] [1897646] [ERROR] Control server error: [Errno 2] No such file or directory: '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl'
+[2026-11-17 10:34:48 +0700] [1982313] [INFO] Starting gunicorn 26.0.0
+[2026-11-17 10:34:48 +0700] [1982313] [INFO] Listening at: http://127.0.0.1:5001 (1982313)
+[2026-11-17 10:34:48 +0700] [1982313] [INFO] Using worker: sync
+[2026-11-17 10:34:48 +0700] [1982317] [INFO] Booting worker with pid: 1982317
+[2026-11-17 10:34:49 +0700] [1982313] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-17 13:24:12 +0700] [1982317] [INFO] Worker exiting (pid: 1982317)
+[2026-11-17 13:24:17 +0700] [2027132] [INFO] Starting gunicorn 26.0.0
+[2026-11-17 13:24:17 +0700] [2027132] [INFO] Listening at: http://127.0.0.1:5001 (2027132)
+[2026-11-17 13:24:17 +0700] [2027132] [INFO] Using worker: sync
+[2026-11-17 13:24:17 +0700] [2027137] [INFO] Booting worker with pid: 2027137
+[2026-11-17 13:24:18 +0700] [2027132] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-17 19:05:22 +0700] [2115805] [INFO] Starting gunicorn 26.0.0
+[2026-11-17 19:05:23 +0700] [2115805] [INFO] Listening at: http://127.0.0.1:5001 (2115805)
+[2026-11-17 19:05:23 +0700] [2115805] [INFO] Using worker: sync
+[2026-11-17 19:05:23 +0700] [2115817] [INFO] Booting worker with pid: 2115817
+[2026-11-17 19:05:23 +0700] [2115805] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-17 21:04:55 +0700] [2115817] [INFO] Worker exiting (pid: 2115817)
+[2026-11-17 21:05:01 +0700] [2146431] [INFO] Starting gunicorn 26.0.0
+[2026-11-17 21:05:01 +0700] [2146431] [INFO] Listening at: http://127.0.0.1:5001 (2146431)
+[2026-11-17 21:05:01 +0700] [2146431] [INFO] Using worker: sync
+[2026-11-17 21:05:01 +0700] [2146477] [INFO] Booting worker with pid: 2146477
+[2026-11-17 21:05:01 +0700] [2146431] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-17 23:05:20 +0700] [2177391] [INFO] Starting gunicorn 26.0.0
+[2026-11-17 23:05:20 +0700] [2177391] [INFO] Listening at: http://127.0.0.1:5001 (2177391)
+[2026-11-17 23:05:20 +0700] [2177391] [INFO] Using worker: sync
+[2026-11-17 23:05:20 +0700] [2177406] [INFO] Booting worker with pid: 2177406
+[2026-11-17 23:05:20 +0700] [2177391] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-18 00:05:26 +0700] [2177406] [INFO] Worker exiting (pid: 2177406)
+[2026-11-18 00:05:31 +0700] [2193007] [INFO] Starting gunicorn 26.0.0
+[2026-11-18 00:05:31 +0700] [2193007] [INFO] Listening at: http://127.0.0.1:5001 (2193007)
+[2026-11-18 00:05:31 +0700] [2193007] [INFO] Using worker: sync
+[2026-11-18 00:05:31 +0700] [2193008] [INFO] Booting worker with pid: 2193008
+[2026-11-18 00:05:31 +0700] [2193007] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-18 03:35:09 +0700] [2193008] [INFO] Worker exiting (pid: 2193008)
+[2026-11-18 03:35:14 +0700] [2254482] [INFO] Starting gunicorn 26.0.0
+[2026-11-18 03:35:14 +0700] [2254482] [INFO] Listening at: http://127.0.0.1:5001 (2254482)
+[2026-11-18 03:35:14 +0700] [2254482] [INFO] Using worker: sync
+[2026-11-18 03:35:14 +0700] [2254488] [INFO] Booting worker with pid: 2254488
+[2026-11-18 03:35:15 +0700] [2254482] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-18 05:05:17 +0700] [2254488] [INFO] Worker exiting (pid: 2254488)
+[2026-11-18 05:05:22 +0700] [2278395] [INFO] Starting gunicorn 26.0.0
+[2026-11-18 05:05:22 +0700] [2278395] [INFO] Listening at: http://127.0.0.1:5001 (2278395)
+[2026-11-18 05:05:22 +0700] [2278395] [INFO] Using worker: sync
+[2026-11-18 05:05:22 +0700] [2278396] [INFO] Booting worker with pid: 2278396
+[2026-11-18 05:05:22 +0700] [2278395] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-18 09:43:49,604] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-18 09:43:49,698] INFO in app: [242496cd] Total PDF diterima: 11
+[2026-11-18 09:46:05,254] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-18 09:46:05,258] INFO in app: [a075aac9] Total PDF diterima: 2
+[2026-11-18 21:45:28 +0700] [2583619] [INFO] Starting gunicorn 26.0.0
+[2026-11-18 21:45:28 +0700] [2583619] [INFO] Listening at: http://127.0.0.1:5001 (2583619)
+[2026-11-18 21:45:28 +0700] [2583619] [INFO] Using worker: sync
+[2026-11-18 21:45:28 +0700] [2583624] [INFO] Booting worker with pid: 2583624
+[2026-11-18 21:45:29 +0700] [2583619] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-18 22:35:05 +0700] [2583624] [INFO] Worker exiting (pid: 2583624)
+[2026-11-18 22:35:10 +0700] [2596630] [INFO] Starting gunicorn 26.0.0
+[2026-11-18 22:35:10 +0700] [2596630] [INFO] Listening at: http://127.0.0.1:5001 (2596630)
+[2026-11-18 22:35:10 +0700] [2596630] [INFO] Using worker: sync
+[2026-11-18 22:35:10 +0700] [2596639] [INFO] Booting worker with pid: 2596639
+[2026-11-18 22:35:10 +0700] [2596630] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-18 23:04:48 +0700] [2596639] [INFO] Worker exiting (pid: 2596639)
+[2026-11-18 23:04:53 +0700] [2604125] [INFO] Starting gunicorn 26.0.0
+[2026-11-18 23:04:53 +0700] [2604125] [INFO] Listening at: http://127.0.0.1:5001 (2604125)
+[2026-11-18 23:04:53 +0700] [2604125] [INFO] Using worker: sync
+[2026-11-18 23:04:53 +0700] [2604126] [INFO] Booting worker with pid: 2604126
+[2026-11-18 23:04:53 +0700] [2604125] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-19 00:05:01 +0700] [2604126] [INFO] Worker exiting (pid: 2604126)
+[2026-11-19 00:05:06 +0700] [2620156] [INFO] Starting gunicorn 26.0.0
+[2026-11-19 00:05:06 +0700] [2620156] [INFO] Listening at: http://127.0.0.1:5001 (2620156)
+[2026-11-19 00:05:06 +0700] [2620156] [INFO] Using worker: sync
+[2026-11-19 00:05:06 +0700] [2620158] [INFO] Booting worker with pid: 2620158
+[2026-11-19 00:05:06 +0700] [2620156] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-19 08:28:21,495] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-19 08:28:22,160] INFO in app: [24494652] Total PDF diterima: 30
+[2026-11-19 19:04:59 +0700] [2956463] [INFO] Starting gunicorn 26.0.0
+[2026-11-19 19:04:59 +0700] [2956463] [INFO] Listening at: http://127.0.0.1:5001 (2956463)
+[2026-11-19 19:04:59 +0700] [2956463] [INFO] Using worker: sync
+[2026-11-19 19:04:59 +0700] [2956468] [INFO] Booting worker with pid: 2956468
+[2026-11-19 19:05:01 +0700] [2956463] [ERROR] Control server error: [Errno 2] No such file or directory: '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl'
+[2026-11-20 02:04:33 +0700] [3062177] [INFO] Starting gunicorn 26.0.0
+[2026-11-20 02:04:33 +0700] [3062177] [INFO] Listening at: http://127.0.0.1:5001 (3062177)
+[2026-11-20 02:04:33 +0700] [3062177] [INFO] Using worker: sync
+[2026-11-20 02:04:33 +0700] [3062180] [INFO] Booting worker with pid: 3062180
+[2026-11-20 02:04:34 +0700] [3062177] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-20 06:04:44 +0700] [3129985] [INFO] Starting gunicorn 26.0.0
+[2026-11-20 06:04:44 +0700] [3129985] [INFO] Listening at: http://127.0.0.1:5001 (3129985)
+[2026-11-20 06:04:44 +0700] [3129985] [INFO] Using worker: sync
+[2026-11-20 06:04:44 +0700] [3129988] [INFO] Booting worker with pid: 3129988
+[2026-11-20 06:04:45 +0700] [3129985] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-20 11:04:53 +0700] [3304323] [INFO] Starting gunicorn 26.0.0
+[2026-11-20 11:04:53 +0700] [3304323] [INFO] Listening at: http://127.0.0.1:5001 (3304323)
+[2026-11-20 11:04:53 +0700] [3304323] [INFO] Using worker: sync
+[2026-11-20 11:04:53 +0700] [3304335] [INFO] Booting worker with pid: 3304335
+[2026-11-20 11:04:54 +0700] [3304323] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-20 11:30:02,993] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-20 11:30:03,129] INFO in app: [12a7798a] Total PDF diterima: 63
+[2026-11-20 11:36:38,586] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-20 11:36:38,723] INFO in app: [2aace8e3] Total PDF diterima: 74
+[2026-11-20 12:04:41 +0700] [3304335] [INFO] Worker exiting (pid: 3304335)
+[2026-11-20 12:04:46 +0700] [3320187] [INFO] Starting gunicorn 26.0.0
+[2026-11-20 12:04:46 +0700] [3320187] [INFO] Listening at: http://127.0.0.1:5001 (3320187)
+[2026-11-20 12:04:46 +0700] [3320187] [INFO] Using worker: sync
+[2026-11-20 12:04:46 +0700] [3320190] [INFO] Booting worker with pid: 3320190
+[2026-11-20 12:04:47 +0700] [3320187] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-20 13:34:40 +0700] [3343331] [INFO] Starting gunicorn 26.0.0
+[2026-11-20 13:34:40 +0700] [3343331] [INFO] Listening at: http://127.0.0.1:5001 (3343331)
+[2026-11-20 13:34:40 +0700] [3343331] [INFO] Using worker: sync
+[2026-11-20 13:34:40 +0700] [3343344] [INFO] Booting worker with pid: 3343344
+[2026-11-20 13:34:40 +0700] [3343331] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-20 17:10:39,587] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-20 17:10:39,848] INFO in app: [368954b3] Total PDF diterima: 87
+[2026-11-20 17:17:08,902] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-20 17:17:09,023] INFO in app: [4056f35c] Total PDF diterima: 22
+[2026-11-20 20:05:26 +0700] [3343344] [INFO] Worker exiting (pid: 3343344)
+[2026-11-20 20:05:32 +0700] [3456244] [INFO] Starting gunicorn 26.0.0
+[2026-11-20 20:05:32 +0700] [3456244] [INFO] Listening at: http://127.0.0.1:5001 (3456244)
+[2026-11-20 20:05:32 +0700] [3456244] [INFO] Using worker: sync
+[2026-11-20 20:05:32 +0700] [3456250] [INFO] Booting worker with pid: 3456250
+[2026-11-20 20:05:32 +0700] [3456244] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-20 21:04:51 +0700] [3470561] [INFO] Starting gunicorn 26.0.0
+[2026-11-20 21:04:51 +0700] [3470561] [INFO] Listening at: http://127.0.0.1:5001 (3470561)
+[2026-11-20 21:04:51 +0700] [3470561] [INFO] Using worker: sync
+[2026-11-20 21:04:51 +0700] [3470569] [INFO] Booting worker with pid: 3470569
+[2026-11-20 21:04:51 +0700] [3470561] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-20 22:05:20 +0700] [3470569] [INFO] Worker exiting (pid: 3470569)
+[2026-11-20 22:05:25 +0700] [3485807] [INFO] Starting gunicorn 26.0.0
+[2026-11-20 22:05:25 +0700] [3485807] [INFO] Listening at: http://127.0.0.1:5001 (3485807)
+[2026-11-20 22:05:25 +0700] [3485807] [INFO] Using worker: sync
+[2026-11-20 22:05:25 +0700] [3485810] [INFO] Booting worker with pid: 3485810
+[2026-11-20 22:05:25 +0700] [3485807] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-21 02:34:52 +0700] [3485810] [INFO] Worker exiting (pid: 3485810)
+[2026-11-21 02:34:58 +0700] [3554690] [INFO] Starting gunicorn 26.0.0
+[2026-11-21 02:34:58 +0700] [3554690] [INFO] Listening at: http://127.0.0.1:5001 (3554690)
+[2026-11-21 02:34:58 +0700] [3554690] [INFO] Using worker: sync
+[2026-11-21 02:34:58 +0700] [3554694] [INFO] Booting worker with pid: 3554694
+[2026-11-21 02:34:58 +0700] [3554690] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-21 03:04:41 +0700] [3554694] [INFO] Worker exiting (pid: 3554694)
+[2026-11-21 03:04:47 +0700] [3563121] [INFO] Starting gunicorn 26.0.0
+[2026-11-21 03:04:47 +0700] [3563121] [INFO] Listening at: http://127.0.0.1:5001 (3563121)
+[2026-11-21 03:04:47 +0700] [3563121] [INFO] Using worker: sync
+[2026-11-21 03:04:47 +0700] [3563131] [INFO] Booting worker with pid: 3563131
+[2026-11-21 03:04:47 +0700] [3563121] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-21 07:35:19 +0700] [3709549] [INFO] Starting gunicorn 26.0.0
+[2026-11-21 07:35:20 +0700] [3709549] [INFO] Listening at: http://127.0.0.1:5001 (3709549)
+[2026-11-21 07:35:20 +0700] [3709549] [INFO] Using worker: sync
+[2026-11-21 07:35:20 +0700] [3709556] [INFO] Booting worker with pid: 3709556
+[2026-11-21 07:35:20 +0700] [3709549] [ERROR] Control server error: [Errno 2] No such file or directory: '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl'
+[2026-11-21 11:05:18 +0700] [3763936] [INFO] Starting gunicorn 26.0.0
+[2026-11-21 11:05:19 +0700] [3763936] [INFO] Listening at: http://127.0.0.1:5001 (3763936)
+[2026-11-21 11:05:19 +0700] [3763936] [INFO] Using worker: sync
+[2026-11-21 11:05:19 +0700] [3763940] [INFO] Booting worker with pid: 3763940
+[2026-11-21 11:05:19 +0700] [3763936] [ERROR] Control server error: [Errno 2] No such file or directory: '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl'
+[2026-11-21 14:35:14 +0700] [3815309] [INFO] Starting gunicorn 26.0.0
+[2026-11-21 14:35:14 +0700] [3815309] [INFO] Listening at: http://127.0.0.1:5001 (3815309)
+[2026-11-21 14:35:14 +0700] [3815309] [INFO] Using worker: sync
+[2026-11-21 14:35:14 +0700] [3815311] [INFO] Booting worker with pid: 3815311
+[2026-11-21 14:35:15 +0700] [3815309] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-21 21:35:36 +0700] [3815311] [INFO] Worker exiting (pid: 3815311)
+[2026-11-21 21:35:42 +0700] [3920041] [INFO] Starting gunicorn 26.0.0
+[2026-11-21 21:35:42 +0700] [3920041] [INFO] Listening at: http://127.0.0.1:5001 (3920041)
+[2026-11-21 21:35:42 +0700] [3920041] [INFO] Using worker: sync
+[2026-11-21 21:35:42 +0700] [3920049] [INFO] Booting worker with pid: 3920049
+[2026-11-21 21:35:42 +0700] [3920041] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-22 10:35:11 +0700] [4178119] [INFO] Starting gunicorn 26.0.0
+[2026-11-22 10:35:11 +0700] [4178119] [INFO] Listening at: http://127.0.0.1:5001 (4178119)
+[2026-11-22 10:35:11 +0700] [4178119] [INFO] Using worker: sync
+[2026-11-22 10:35:11 +0700] [4178126] [INFO] Booting worker with pid: 4178126
+[2026-11-22 10:35:12 +0700] [4178119] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-22 11:05:23 +0700] [4178126] [INFO] Worker exiting (pid: 4178126)
+[2026-11-22 11:05:28 +0700] [4185714] [INFO] Starting gunicorn 26.0.0
+[2026-11-22 11:05:28 +0700] [4185714] [INFO] Listening at: http://127.0.0.1:5001 (4185714)
+[2026-11-22 11:05:28 +0700] [4185714] [INFO] Using worker: sync
+[2026-11-22 11:05:28 +0700] [4185716] [INFO] Booting worker with pid: 4185716
+[2026-11-22 11:05:28 +0700] [4185714] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-22 13:35:12 +0700] [29061] [INFO] Starting gunicorn 26.0.0
+[2026-11-22 13:35:12 +0700] [29061] [INFO] Listening at: http://127.0.0.1:5001 (29061)
+[2026-11-22 13:35:12 +0700] [29061] [INFO] Using worker: sync
+[2026-11-22 13:35:12 +0700] [29068] [INFO] Booting worker with pid: 29068
+[2026-11-22 13:35:12 +0700] [29061] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-22 14:05:25 +0700] [36683] [INFO] Starting gunicorn 26.0.0
+[2026-11-22 14:05:25 +0700] [36683] [INFO] Listening at: http://127.0.0.1:5001 (36683)
+[2026-11-22 14:05:25 +0700] [36683] [INFO] Using worker: sync
+[2026-11-22 14:05:25 +0700] [36685] [INFO] Booting worker with pid: 36685
+[2026-11-22 14:05:25 +0700] [36683] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-23 01:05:30 +0700] [200772] [INFO] Starting gunicorn 26.0.0
+[2026-11-23 01:05:30 +0700] [200772] [INFO] Listening at: http://127.0.0.1:5001 (200772)
+[2026-11-23 01:05:30 +0700] [200772] [INFO] Using worker: sync
+[2026-11-23 01:05:30 +0700] [200782] [INFO] Booting worker with pid: 200782
+[2026-11-23 01:05:31 +0700] [200772] [ERROR] Control server error: [Errno 2] No such file or directory: '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl'
+[2026-11-23 03:04:50 +0700] [200782] [INFO] Worker exiting (pid: 200782)
+[2026-11-23 03:04:56 +0700] [232921] [INFO] Starting gunicorn 26.0.0
+[2026-11-23 03:04:56 +0700] [232921] [INFO] Listening at: http://127.0.0.1:5001 (232921)
+[2026-11-23 03:04:56 +0700] [232921] [INFO] Using worker: sync
+[2026-11-23 03:04:56 +0700] [232929] [INFO] Booting worker with pid: 232929
+[2026-11-23 03:04:56 +0700] [232921] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-23 04:35:32 +0700] [232929] [INFO] Worker exiting (pid: 232929)
+[2026-11-23 04:35:37 +0700] [257253] [INFO] Starting gunicorn 26.0.0
+[2026-11-23 04:35:37 +0700] [257253] [INFO] Listening at: http://127.0.0.1:5001 (257253)
+[2026-11-23 04:35:37 +0700] [257253] [INFO] Using worker: sync
+[2026-11-23 04:35:37 +0700] [257260] [INFO] Booting worker with pid: 257260
+[2026-11-23 04:35:38 +0700] [257253] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-23 05:05:15 +0700] [257260] [INFO] Worker exiting (pid: 257260)
+[2026-11-23 05:05:21 +0700] [265680] [INFO] Starting gunicorn 26.0.0
+[2026-11-23 05:05:21 +0700] [265680] [INFO] Listening at: http://127.0.0.1:5001 (265680)
+[2026-11-23 05:05:21 +0700] [265680] [INFO] Using worker: sync
+[2026-11-23 05:05:21 +0700] [265688] [INFO] Booting worker with pid: 265688
+[2026-11-23 05:05:21 +0700] [265680] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-23 06:35:31 +0700] [265688] [INFO] Worker exiting (pid: 265688)
+[2026-11-23 06:35:36 +0700] [288968] [INFO] Starting gunicorn 26.0.0
+[2026-11-23 06:35:36 +0700] [288968] [INFO] Listening at: http://127.0.0.1:5001 (288968)
+[2026-11-23 06:35:36 +0700] [288968] [INFO] Using worker: sync
+[2026-11-23 06:35:36 +0700] [288970] [INFO] Booting worker with pid: 288970
+[2026-11-23 06:35:36 +0700] [288968] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-23 07:05:07 +0700] [288970] [INFO] Worker exiting (pid: 288970)
+[2026-11-23 07:05:12 +0700] [297636] [INFO] Starting gunicorn 26.0.0
+[2026-11-23 07:05:12 +0700] [297636] [INFO] Listening at: http://127.0.0.1:5001 (297636)
+[2026-11-23 07:05:12 +0700] [297636] [INFO] Using worker: sync
+[2026-11-23 07:05:12 +0700] [297644] [INFO] Booting worker with pid: 297644
+[2026-11-23 07:05:12 +0700] [297636] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-23 07:35:28 +0700] [297644] [INFO] Worker exiting (pid: 297644)
+[2026-11-23 07:35:33 +0700] [309758] [INFO] Starting gunicorn 26.0.0
+[2026-11-23 07:35:33 +0700] [309758] [INFO] Listening at: http://127.0.0.1:5001 (309758)
+[2026-11-23 07:35:33 +0700] [309758] [INFO] Using worker: sync
+[2026-11-23 07:35:33 +0700] [309764] [INFO] Booting worker with pid: 309764
+[2026-11-23 07:35:34 +0700] [309758] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-23 08:32:26,874] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-23 08:32:26,985] INFO in app: [0dc70d1d] Total PDF diterima: 5
+[2026-11-23 09:23:52,932] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-23 09:23:52,995] INFO in app: [8972233b] Total PDF diterima: 26
+[2026-11-23 10:44:38,551] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-23 10:44:38,619] INFO in app: [44cba203] Total PDF diterima: 31
+[2026-11-23 12:05:11 +0700] [379207] [INFO] Starting gunicorn 26.0.0
+[2026-11-23 12:05:11 +0700] [379207] [INFO] Listening at: http://127.0.0.1:5001 (379207)
+[2026-11-23 12:05:11 +0700] [379207] [INFO] Using worker: sync
+[2026-11-23 12:05:11 +0700] [379210] [INFO] Booting worker with pid: 379210
+[2026-11-23 12:05:11 +0700] [379207] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-23 13:05:30 +0700] [395178] [INFO] Starting gunicorn 26.0.0
+[2026-11-23 13:05:30 +0700] [395178] [INFO] Listening at: http://127.0.0.1:5001 (395178)
+[2026-11-23 13:05:30 +0700] [395178] [INFO] Using worker: sync
+[2026-11-23 13:05:30 +0700] [395179] [INFO] Booting worker with pid: 395179
+[2026-11-23 13:05:31 +0700] [395178] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-23 14:05:26 +0700] [395179] [INFO] Worker exiting (pid: 395179)
+[2026-11-23 14:05:32 +0700] [410903] [INFO] Starting gunicorn 26.0.0
+[2026-11-23 14:05:32 +0700] [410903] [INFO] Listening at: http://127.0.0.1:5001 (410903)
+[2026-11-23 14:05:32 +0700] [410903] [INFO] Using worker: sync
+[2026-11-23 14:05:32 +0700] [410918] [INFO] Booting worker with pid: 410918
+[2026-11-23 14:05:32 +0700] [410903] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-24 10:39:24,281] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-24 10:39:25,256] INFO in app: [7f3ed211] Total PDF diterima: 1
+[2026-11-24 11:35:23 +0700] [410918] [INFO] Worker exiting (pid: 410918)
+[2026-11-24 11:35:29 +0700] [748175] [INFO] Starting gunicorn 26.0.0
+[2026-11-24 11:35:29 +0700] [748175] [INFO] Listening at: http://127.0.0.1:5001 (748175)
+[2026-11-24 11:35:29 +0700] [748175] [INFO] Using worker: sync
+[2026-11-24 11:35:29 +0700] [748176] [INFO] Booting worker with pid: 748176
+[2026-11-24 11:35:30 +0700] [748175] [ERROR] Control server error: [Errno 2] No such file or directory: '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl'
+[2026-11-24 14:05:07 +0700] [786099] [INFO] Starting gunicorn 26.0.0
+[2026-11-24 14:05:07 +0700] [786099] [INFO] Listening at: http://127.0.0.1:5001 (786099)
+[2026-11-24 14:05:07 +0700] [786099] [INFO] Using worker: sync
+[2026-11-24 14:05:07 +0700] [786105] [INFO] Booting worker with pid: 786105
+[2026-11-24 14:05:07 +0700] [786099] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-24 15:01:50,152] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-24 15:01:50,315] INFO in app: [182fb3e1] Total PDF diterima: 57
+[2026-11-24 15:06:46,699] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-24 15:06:46,703] INFO in app: [0557a800] Total PDF diterima: 2
+[2026-11-24 16:13:50 +0700] [1412] [INFO] Starting gunicorn 26.0.0
+[2026-11-24 16:13:50 +0700] [1412] [INFO] Listening at: http://127.0.0.1:5001 (1412)
+[2026-11-24 16:13:50 +0700] [1412] [INFO] Using worker: sync
+[2026-11-24 16:13:50 +0700] [1614] [INFO] Booting worker with pid: 1614
+[2026-11-24 16:13:54 +0700] [1412] [ERROR] Control server error: [Errno 2] No such file or directory: '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl'
+[2026-11-24 16:49:02 +0700] [1415] [INFO] Starting gunicorn 26.0.0
+[2026-11-24 16:49:03 +0700] [1415] [INFO] Listening at: http://127.0.0.1:5001 (1415)
+[2026-11-24 16:49:03 +0700] [1415] [INFO] Using worker: sync
+[2026-11-24 16:49:03 +0700] [1720] [INFO] Booting worker with pid: 1720
+[2026-11-24 16:49:07 +0700] [1415] [ERROR] Control server error: [Errno 2] No such file or directory: '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl'
+[2026-11-24 16:54:45 +0700] [1421] [INFO] Starting gunicorn 26.0.0
+[2026-11-24 16:54:46 +0700] [1421] [INFO] Listening at: http://127.0.0.1:5001 (1421)
+[2026-11-24 16:54:46 +0700] [1421] [INFO] Using worker: sync
+[2026-11-24 16:54:46 +0700] [1606] [INFO] Booting worker with pid: 1606
+[2026-11-24 16:54:51 +0700] [1421] [ERROR] Control server error: [Errno 2] No such file or directory: '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl'
+[2026-11-24 18:05:00 +0700] [1606] [INFO] Worker exiting (pid: 1606)
+[2026-11-24 18:05:05 +0700] [24105] [INFO] Starting gunicorn 26.0.0
+[2026-11-24 18:05:05 +0700] [24105] [INFO] Listening at: http://127.0.0.1:5001 (24105)
+[2026-11-24 18:05:05 +0700] [24105] [INFO] Using worker: sync
+[2026-11-24 18:05:05 +0700] [24106] [INFO] Booting worker with pid: 24106
+[2026-11-24 18:05:05 +0700] [24105] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-24 22:34:47 +0700] [24106] [INFO] Worker exiting (pid: 24106)
+[2026-11-24 22:34:52 +0700] [98962] [INFO] Starting gunicorn 26.0.0
+[2026-11-24 22:34:52 +0700] [98962] [INFO] Listening at: http://127.0.0.1:5001 (98962)
+[2026-11-24 22:34:52 +0700] [98962] [INFO] Using worker: sync
+[2026-11-24 22:34:52 +0700] [98967] [INFO] Booting worker with pid: 98967
+[2026-11-24 22:34:52 +0700] [98962] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-25 01:35:01 +0700] [98967] [INFO] Worker exiting (pid: 98967)
+[2026-11-25 01:35:06 +0700] [156024] [INFO] Starting gunicorn 26.0.0
+[2026-11-25 01:35:06 +0700] [156024] [INFO] Listening at: http://127.0.0.1:5001 (156024)
+[2026-11-25 01:35:06 +0700] [156024] [INFO] Using worker: sync
+[2026-11-25 01:35:06 +0700] [156028] [INFO] Booting worker with pid: 156028
+[2026-11-25 01:35:06 +0700] [156024] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-25 06:05:35 +0700] [247146] [INFO] Starting gunicorn 26.0.0
+[2026-11-25 06:05:35 +0700] [247146] [INFO] Listening at: http://127.0.0.1:5001 (247146)
+[2026-11-25 06:05:35 +0700] [247146] [INFO] Using worker: sync
+[2026-11-25 06:05:35 +0700] [247154] [INFO] Booting worker with pid: 247154
+[2026-11-25 06:05:36 +0700] [247146] [ERROR] Control server error: [Errno 2] No such file or directory: '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl'
+[2026-11-25 08:08:43,895] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-25 08:08:44,677] INFO in app: [63438e4d] Total PDF diterima: 63
+[2026-11-25 09:02:49,768] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-25 09:02:49,815] INFO in app: [0adf6b42] Total PDF diterima: 29
+[2026-11-25 09:10:23,257] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-25 09:10:23,306] INFO in app: [6152dc60] Total PDF diterima: 31
+[2026-11-25 09:13:28,805] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-25 09:13:28,820] INFO in app: [81ada471] Total PDF diterima: 9
+[2026-11-25 09:16:27,961] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-25 09:16:27,977] INFO in app: [04d6bb87] Total PDF diterima: 10
+[2026-11-25 11:35:33 +0700] [247154] [INFO] Worker exiting (pid: 247154)
+[2026-11-25 11:35:39 +0700] [357835] [INFO] Starting gunicorn 26.0.0
+[2026-11-25 11:35:39 +0700] [357835] [INFO] Listening at: http://127.0.0.1:5001 (357835)
+[2026-11-25 11:35:39 +0700] [357835] [INFO] Using worker: sync
+[2026-11-25 11:35:39 +0700] [357839] [INFO] Booting worker with pid: 357839
+[2026-11-25 11:35:40 +0700] [357835] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-25 15:23:42,517] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-25 15:23:42,562] INFO in app: [642649db] Total PDF diterima: 6
+[2026-11-25 20:35:41 +0700] [357839] [INFO] Worker exiting (pid: 357839)
+[2026-11-25 20:35:47 +0700] [506744] [INFO] Starting gunicorn 26.0.0
+[2026-11-25 20:35:47 +0700] [506744] [INFO] Listening at: http://127.0.0.1:5001 (506744)
+[2026-11-25 20:35:47 +0700] [506744] [INFO] Using worker: sync
+[2026-11-25 20:35:47 +0700] [506746] [INFO] Booting worker with pid: 506746
+[2026-11-25 20:35:47 +0700] [506744] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-25 21:05:09 +0700] [506746] [INFO] Worker exiting (pid: 506746)
+[2026-11-25 21:05:14 +0700] [515291] [INFO] Starting gunicorn 26.0.0
+[2026-11-25 21:05:14 +0700] [515291] [INFO] Listening at: http://127.0.0.1:5001 (515291)
+[2026-11-25 21:05:14 +0700] [515291] [INFO] Using worker: sync
+[2026-11-25 21:05:14 +0700] [515293] [INFO] Booting worker with pid: 515293
+[2026-11-25 21:05:14 +0700] [515291] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-26 04:05:07 +0700] [633972] [INFO] Starting gunicorn 26.0.0
+[2026-11-26 04:05:07 +0700] [633972] [INFO] Listening at: http://127.0.0.1:5001 (633972)
+[2026-11-26 04:05:07 +0700] [633972] [INFO] Using worker: sync
+[2026-11-26 04:05:07 +0700] [633974] [INFO] Booting worker with pid: 633974
+[2026-11-26 04:05:07 +0700] [633972] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-26 07:05:22 +0700] [685561] [INFO] Starting gunicorn 26.0.0
+[2026-11-26 07:05:22 +0700] [685561] [INFO] Listening at: http://127.0.0.1:5001 (685561)
+[2026-11-26 07:05:22 +0700] [685561] [INFO] Using worker: sync
+[2026-11-26 07:05:22 +0700] [685570] [INFO] Booting worker with pid: 685570
+[2026-11-26 07:05:23 +0700] [685561] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-26 09:18:54,744] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-26 09:18:55,000] INFO in app: [d2cad509] Total PDF diterima: 91
+[2026-11-26 13:05:15 +0700] [685570] [INFO] Worker exiting (pid: 685570)
+[2026-11-26 13:05:21 +0700] [793725] [INFO] Starting gunicorn 26.0.0
+[2026-11-26 13:05:21 +0700] [793725] [INFO] Listening at: http://127.0.0.1:5001 (793725)
+[2026-11-26 13:05:21 +0700] [793725] [INFO] Using worker: sync
+[2026-11-26 13:05:21 +0700] [793731] [INFO] Booting worker with pid: 793731
+[2026-11-26 13:05:22 +0700] [793725] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-26 13:24:41,007] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-26 13:24:41,013] INFO in app: [6a034953] Total PDF diterima: 2
+[2026-11-26 15:05:41 +0700] [793731] [INFO] Worker exiting (pid: 793731)
+[2026-11-26 15:05:46 +0700] [827299] [INFO] Starting gunicorn 26.0.0
+[2026-11-26 15:05:46 +0700] [827299] [INFO] Listening at: http://127.0.0.1:5001 (827299)
+[2026-11-26 15:05:46 +0700] [827299] [INFO] Using worker: sync
+[2026-11-26 15:05:46 +0700] [827300] [INFO] Booting worker with pid: 827300
+[2026-11-26 15:05:46 +0700] [827299] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-26 15:35:15 +0700] [827300] [INFO] Worker exiting (pid: 827300)
+[2026-11-26 15:35:20 +0700] [835533] [INFO] Starting gunicorn 26.0.0
+[2026-11-26 15:35:20 +0700] [835533] [INFO] Listening at: http://127.0.0.1:5001 (835533)
+[2026-11-26 15:35:20 +0700] [835533] [INFO] Using worker: sync
+[2026-11-26 15:35:20 +0700] [835534] [INFO] Booting worker with pid: 835534
+[2026-11-26 15:35:20 +0700] [835533] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-26 15:39:11,948] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-26 15:39:12,026] INFO in app: [0e60fafb] Total PDF diterima: 34
+[2026-11-26 16:35:43 +0700] [852499] [INFO] Starting gunicorn 26.0.0
+[2026-11-26 16:35:43 +0700] [852499] [INFO] Listening at: http://127.0.0.1:5001 (852499)
+[2026-11-26 16:35:43 +0700] [852499] [INFO] Using worker: sync
+[2026-11-26 16:35:43 +0700] [852502] [INFO] Booting worker with pid: 852502
+[2026-11-26 16:35:43 +0700] [852499] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-27 00:35:38 +0700] [986982] [INFO] Starting gunicorn 26.0.0
+[2026-11-27 00:35:38 +0700] [986982] [INFO] Listening at: http://127.0.0.1:5001 (986982)
+[2026-11-27 00:35:38 +0700] [986982] [INFO] Using worker: sync
+[2026-11-27 00:35:38 +0700] [986989] [INFO] Booting worker with pid: 986989
+[2026-11-27 00:35:38 +0700] [986982] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-27 01:34:44 +0700] [986989] [INFO] Worker exiting (pid: 986989)
+[2026-11-27 01:34:50 +0700] [1012653] [INFO] Starting gunicorn 26.0.0
+[2026-11-27 01:34:50 +0700] [1012653] [INFO] Listening at: http://127.0.0.1:5001 (1012653)
+[2026-11-27 01:34:50 +0700] [1012653] [INFO] Using worker: sync
+[2026-11-27 01:34:50 +0700] [1012658] [INFO] Booting worker with pid: 1012658
+[2026-11-27 01:34:50 +0700] [1012653] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-27 05:05:03 +0700] [1012658] [INFO] Worker exiting (pid: 1012658)
+[2026-11-27 05:05:09 +0700] [1072988] [INFO] Starting gunicorn 26.0.0
+[2026-11-27 05:05:09 +0700] [1072988] [INFO] Listening at: http://127.0.0.1:5001 (1072988)
+[2026-11-27 05:05:09 +0700] [1072988] [INFO] Using worker: sync
+[2026-11-27 05:05:09 +0700] [1072997] [INFO] Booting worker with pid: 1072997
+[2026-11-27 05:05:10 +0700] [1072988] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-27 07:35:34 +0700] [1121736] [INFO] Starting gunicorn 26.0.0
+[2026-11-27 07:35:34 +0700] [1121736] [INFO] Listening at: http://127.0.0.1:5001 (1121736)
+[2026-11-27 07:35:34 +0700] [1121736] [INFO] Using worker: sync
+[2026-11-27 07:35:34 +0700] [1121741] [INFO] Booting worker with pid: 1121741
+[2026-11-27 07:35:35 +0700] [1121736] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-27 08:05:25 +0700] [1121741] [INFO] Worker exiting (pid: 1121741)
+[2026-11-27 08:05:31 +0700] [1131284] [INFO] Starting gunicorn 26.0.0
+[2026-11-27 08:05:31 +0700] [1131284] [INFO] Listening at: http://127.0.0.1:5001 (1131284)
+[2026-11-27 08:05:31 +0700] [1131284] [INFO] Using worker: sync
+[2026-11-27 08:05:31 +0700] [1131292] [INFO] Booting worker with pid: 1131292
+[2026-11-27 08:05:31 +0700] [1131284] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-27 12:35:23 +0700] [1131292] [INFO] Worker exiting (pid: 1131292)
+[2026-11-27 12:35:28 +0700] [1215662] [INFO] Starting gunicorn 26.0.0
+[2026-11-27 12:35:28 +0700] [1215662] [INFO] Listening at: http://127.0.0.1:5001 (1215662)
+[2026-11-27 12:35:28 +0700] [1215662] [INFO] Using worker: sync
+[2026-11-27 12:35:28 +0700] [1215666] [INFO] Booting worker with pid: 1215666
+[2026-11-27 12:35:29 +0700] [1215662] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-27 15:35:39 +0700] [1215666] [INFO] Worker exiting (pid: 1215666)
+[2026-11-27 15:35:44 +0700] [1274518] [INFO] Starting gunicorn 26.0.0
+[2026-11-27 15:35:44 +0700] [1274518] [INFO] Listening at: http://127.0.0.1:5001 (1274518)
+[2026-11-27 15:35:44 +0700] [1274518] [INFO] Using worker: sync
+[2026-11-27 15:35:44 +0700] [1274529] [INFO] Booting worker with pid: 1274529
+[2026-11-27 15:35:44 +0700] [1274518] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-27 19:05:19 +0700] [1274529] [INFO] Worker exiting (pid: 1274529)
+[2026-11-27 19:05:24 +0700] [1335255] [INFO] Starting gunicorn 26.0.0
+[2026-11-27 19:05:24 +0700] [1335255] [INFO] Listening at: http://127.0.0.1:5001 (1335255)
+[2026-11-27 19:05:24 +0700] [1335255] [INFO] Using worker: sync
+[2026-11-27 19:05:24 +0700] [1335262] [INFO] Booting worker with pid: 1335262
+[2026-11-27 19:05:25 +0700] [1335255] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-27 20:34:56 +0700] [1335262] [INFO] Worker exiting (pid: 1335262)
+[2026-11-27 20:35:02 +0700] [1359136] [INFO] Starting gunicorn 26.0.0
+[2026-11-27 20:35:02 +0700] [1359136] [INFO] Listening at: http://127.0.0.1:5001 (1359136)
+[2026-11-27 20:35:02 +0700] [1359136] [INFO] Using worker: sync
+[2026-11-27 20:35:02 +0700] [1359158] [INFO] Booting worker with pid: 1359158
+[2026-11-27 20:35:02 +0700] [1359136] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-27 21:35:18 +0700] [1359158] [INFO] Worker exiting (pid: 1359158)
+[2026-11-27 21:35:23 +0700] [1375332] [INFO] Starting gunicorn 26.0.0
+[2026-11-27 21:35:23 +0700] [1375332] [INFO] Listening at: http://127.0.0.1:5001 (1375332)
+[2026-11-27 21:35:23 +0700] [1375332] [INFO] Using worker: sync
+[2026-11-27 21:35:23 +0700] [1375334] [INFO] Booting worker with pid: 1375334
+[2026-11-27 21:35:23 +0700] [1375332] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-27 22:35:33 +0700] [1391412] [INFO] Starting gunicorn 26.0.0
+[2026-11-27 22:35:33 +0700] [1391412] [INFO] Listening at: http://127.0.0.1:5001 (1391412)
+[2026-11-27 22:35:33 +0700] [1391412] [INFO] Using worker: sync
+[2026-11-27 22:35:33 +0700] [1391422] [INFO] Booting worker with pid: 1391422
+[2026-11-27 22:35:33 +0700] [1391412] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-28 00:35:07 +0700] [1391422] [INFO] Worker exiting (pid: 1391422)
+[2026-11-28 00:35:15 +0700] [1421642] [INFO] Starting gunicorn 26.0.0
+[2026-11-28 00:35:15 +0700] [1421642] [INFO] Listening at: http://127.0.0.1:5001 (1421642)
+[2026-11-28 00:35:15 +0700] [1421642] [INFO] Using worker: sync
+[2026-11-28 00:35:15 +0700] [1421652] [INFO] Booting worker with pid: 1421652
+[2026-11-28 00:35:15 +0700] [1421642] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-28 16:50:36 +0700] [1425] [INFO] Starting gunicorn 26.0.0
+[2026-11-28 16:50:36 +0700] [1425] [INFO] Listening at: http://127.0.0.1:5001 (1425)
+[2026-11-28 16:50:36 +0700] [1425] [INFO] Using worker: sync
+[2026-11-28 16:50:36 +0700] [1622] [INFO] Booting worker with pid: 1622
+[2026-11-28 16:50:44 +0700] [1425] [ERROR] Control server error: [Errno 2] No such file or directory: '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl'
+[2026-11-29 22:41:16 +0700] [514411] [INFO] Starting gunicorn 26.0.0
+[2026-11-29 22:41:16 +0700] [514411] [INFO] Listening at: http://127.0.0.1:5001 (514411)
+[2026-11-29 22:41:16 +0700] [514411] [INFO] Using worker: sync
+[2026-11-29 22:41:16 +0700] [514415] [INFO] Booting worker with pid: 514415
+[2026-11-29 22:41:17 +0700] [514411] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-30 04:34:23 +0700] [514415] [INFO] Worker exiting (pid: 514415)
+[2026-11-30 04:34:29 +0700] [623932] [INFO] Starting gunicorn 26.0.0
+[2026-11-30 04:34:29 +0700] [623932] [INFO] Listening at: http://127.0.0.1:5001 (623932)
+[2026-11-30 04:34:29 +0700] [623932] [INFO] Using worker: sync
+[2026-11-30 04:34:29 +0700] [623938] [INFO] Booting worker with pid: 623938
+[2026-11-30 04:34:30 +0700] [623932] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-30 10:04:48 +0700] [726031] [INFO] Starting gunicorn 26.0.0
+[2026-11-30 10:04:49 +0700] [726031] [INFO] Listening at: http://127.0.0.1:5001 (726031)
+[2026-11-30 10:04:49 +0700] [726031] [INFO] Using worker: sync
+[2026-11-30 10:04:49 +0700] [726038] [INFO] Booting worker with pid: 726038
+[2026-11-30 10:04:49 +0700] [726031] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-30 11:04:32 +0700] [746726] [INFO] Starting gunicorn 26.0.0
+[2026-11-30 11:04:32 +0700] [746726] [INFO] Listening at: http://127.0.0.1:5001 (746726)
+[2026-11-30 11:04:32 +0700] [746726] [INFO] Using worker: sync
+[2026-11-30 11:04:32 +0700] [746737] [INFO] Booting worker with pid: 746737
+[2026-11-30 11:04:33 +0700] [746726] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-30 11:20:27,618] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-30 11:20:27,663] INFO in app: [67b83e16] Total PDF diterima: 4
+[2026-11-30 12:31:13,870] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-30 12:31:13,925] INFO in app: [e96f81d1] Total PDF diterima: 2
+[2026-11-30 15:42:05,885] INFO in app: Upload request from IP: 127.0.0.1
+[2026-11-30 15:42:05,888] INFO in app: [3f3acf0d] Total PDF diterima: 1
+[2026-11-30 20:04:35 +0700] [746737] [INFO] Worker exiting (pid: 746737)
+[2026-11-30 20:04:41 +0700] [908631] [INFO] Starting gunicorn 26.0.0
+[2026-11-30 20:04:41 +0700] [908631] [INFO] Listening at: http://127.0.0.1:5001 (908631)
+[2026-11-30 20:04:41 +0700] [908631] [INFO] Using worker: sync
+[2026-11-30 20:04:41 +0700] [908640] [INFO] Booting worker with pid: 908640
+[2026-11-30 20:04:42 +0700] [908631] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-30 22:34:20 +0700] [908640] [INFO] Worker exiting (pid: 908640)
+[2026-11-30 22:34:26 +0700] [948260] [INFO] Starting gunicorn 26.0.0
+[2026-11-30 22:34:26 +0700] [948260] [INFO] Listening at: http://127.0.0.1:5001 (948260)
+[2026-11-30 22:34:26 +0700] [948260] [INFO] Using worker: sync
+[2026-11-30 22:34:26 +0700] [948264] [INFO] Booting worker with pid: 948264
+[2026-11-30 22:34:26 +0700] [948260] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-11-30 23:34:32 +0700] [973773] [INFO] Starting gunicorn 26.0.0
+[2026-11-30 23:34:32 +0700] [973773] [INFO] Listening at: http://127.0.0.1:5001 (973773)
+[2026-11-30 23:34:32 +0700] [973773] [INFO] Using worker: sync
+[2026-11-30 23:34:32 +0700] [973785] [INFO] Booting worker with pid: 973785
+[2026-11-30 23:34:33 +0700] [973773] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-12-01 00:04:35 +0700] [973785] [INFO] Worker exiting (pid: 973785)
+[2026-12-01 00:04:41 +0700] [981857] [INFO] Starting gunicorn 26.0.0
+[2026-12-01 00:04:41 +0700] [981857] [INFO] Listening at: http://127.0.0.1:5001 (981857)
+[2026-12-01 00:04:41 +0700] [981857] [INFO] Using worker: sync
+[2026-12-01 00:04:41 +0700] [981865] [INFO] Booting worker with pid: 981865
+[2026-12-01 00:04:41 +0700] [981857] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-12-01 01:34:40 +0700] [981865] [INFO] Worker exiting (pid: 981865)
+[2026-12-01 01:34:45 +0700] [1007124] [INFO] Starting gunicorn 26.0.0
+[2026-12-01 01:34:45 +0700] [1007124] [INFO] Listening at: http://127.0.0.1:5001 (1007124)
+[2026-12-01 01:34:45 +0700] [1007124] [INFO] Using worker: sync
+[2026-12-01 01:34:45 +0700] [1007131] [INFO] Booting worker with pid: 1007131
+[2026-12-01 01:34:45 +0700] [1007124] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-12-01 03:34:14 +0700] [1007131] [INFO] Worker exiting (pid: 1007131)
+[2026-12-01 03:34:20 +0700] [1041638] [INFO] Starting gunicorn 26.0.0
+[2026-12-01 03:34:20 +0700] [1041638] [INFO] Listening at: http://127.0.0.1:5001 (1041638)
+[2026-12-01 03:34:20 +0700] [1041638] [INFO] Using worker: sync
+[2026-12-01 03:34:20 +0700] [1041640] [INFO] Booting worker with pid: 1041640
+[2026-12-01 03:34:20 +0700] [1041638] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-12-01 05:04:35 +0700] [1041640] [INFO] Worker exiting (pid: 1041640)
+[2026-12-01 05:04:41 +0700] [1065426] [INFO] Starting gunicorn 26.0.0
+[2026-12-01 05:04:41 +0700] [1065426] [INFO] Listening at: http://127.0.0.1:5001 (1065426)
+[2026-12-01 05:04:41 +0700] [1065426] [INFO] Using worker: sync
+[2026-12-01 05:04:41 +0700] [1065433] [INFO] Booting worker with pid: 1065433
+[2026-12-01 05:04:41 +0700] [1065426] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-12-01 10:40:01,616] INFO in app: Upload request from IP: 127.0.0.1
+[2026-12-01 10:40:01,702] INFO in app: [60c3ce4e] Total PDF diterima: 2
+[2026-12-01 11:04:39 +0700] [1189642] [INFO] Starting gunicorn 26.0.0
+[2026-12-01 11:04:39 +0700] [1189642] [INFO] Listening at: http://127.0.0.1:5001 (1189642)
+[2026-12-01 11:04:39 +0700] [1189642] [INFO] Using worker: sync
+[2026-12-01 11:04:39 +0700] [1189643] [INFO] Booting worker with pid: 1189643
+[2026-12-01 11:04:40 +0700] [1189642] [ERROR] Control server error: [Errno 2] No such file or directory: '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl'
+[2026-12-01 11:30:16,943] INFO in app: Upload request from IP: 127.0.0.1
+[2026-12-01 11:30:16,949] INFO in app: [4c3d6798] Total PDF diterima: 2
+[2026-12-01 12:34:34 +0700] [1189643] [INFO] Worker exiting (pid: 1189643)
+[2026-12-01 12:34:39 +0700] [1213404] [INFO] Starting gunicorn 26.0.0
+[2026-12-01 12:34:39 +0700] [1213404] [INFO] Listening at: http://127.0.0.1:5001 (1213404)
+[2026-12-01 12:34:39 +0700] [1213404] [INFO] Using worker: sync
+[2026-12-01 12:34:39 +0700] [1213406] [INFO] Booting worker with pid: 1213406
+[2026-12-01 12:34:39 +0700] [1213404] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-12-01 15:34:58 +0700] [1213406] [INFO] Worker exiting (pid: 1213406)
+[2026-12-01 15:35:04 +0700] [1262526] [INFO] Starting gunicorn 26.0.0
+[2026-12-01 15:35:04 +0700] [1262526] [INFO] Listening at: http://127.0.0.1:5001 (1262526)
+[2026-12-01 15:35:04 +0700] [1262526] [INFO] Using worker: sync
+[2026-12-01 15:35:04 +0700] [1262527] [INFO] Booting worker with pid: 1262527
+[2026-12-01 15:35:04 +0700] [1262526] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-12-01 21:34:32 +0700] [1355532] [INFO] Starting gunicorn 26.0.0
+[2026-12-01 21:34:32 +0700] [1355532] [INFO] Listening at: http://127.0.0.1:5001 (1355532)
+[2026-12-01 21:34:32 +0700] [1355532] [INFO] Using worker: sync
+[2026-12-01 21:34:32 +0700] [1355534] [INFO] Booting worker with pid: 1355534
+[2026-12-01 21:34:33 +0700] [1355532] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-12-01 22:34:46 +0700] [1355534] [INFO] Worker exiting (pid: 1355534)
+[2026-12-01 22:34:51 +0700] [1656548] [INFO] Starting gunicorn 26.0.0
+[2026-12-01 22:34:51 +0700] [1656548] [INFO] Listening at: http://127.0.0.1:5001 (1656548)
+[2026-12-01 22:34:51 +0700] [1656548] [INFO] Using worker: sync
+[2026-12-01 22:34:51 +0700] [1656549] [INFO] Booting worker with pid: 1656549
+[2026-12-01 22:34:52 +0700] [1656548] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-12-02 02:04:45 +0700] [1656549] [INFO] Worker exiting (pid: 1656549)
+[2026-12-02 02:04:51 +0700] [2003729] [INFO] Starting gunicorn 26.0.0
+[2026-12-02 02:04:51 +0700] [2003729] [INFO] Listening at: http://127.0.0.1:5001 (2003729)
+[2026-12-02 02:04:51 +0700] [2003729] [INFO] Using worker: sync
+[2026-12-02 02:04:51 +0700] [2003738] [INFO] Booting worker with pid: 2003738
+[2026-12-02 02:04:51 +0700] [2003729] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-12-02 06:34:45 +0700] [2003738] [INFO] Worker exiting (pid: 2003738)
+[2026-12-02 06:34:50 +0700] [2107146] [INFO] Starting gunicorn 26.0.0
+[2026-12-02 06:34:50 +0700] [2107146] [INFO] Listening at: http://127.0.0.1:5001 (2107146)
+[2026-12-02 06:34:50 +0700] [2107146] [INFO] Using worker: sync
+[2026-12-02 06:34:50 +0700] [2107151] [INFO] Booting worker with pid: 2107151
+[2026-12-02 06:34:51 +0700] [2107146] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-12-02 07:04:46 +0700] [2107151] [INFO] Worker exiting (pid: 2107151)
+[2026-12-02 07:04:52 +0700] [2115831] [INFO] Starting gunicorn 26.0.0
+[2026-12-02 07:04:52 +0700] [2115831] [INFO] Listening at: http://127.0.0.1:5001 (2115831)
+[2026-12-02 07:04:52 +0700] [2115831] [INFO] Using worker: sync
+[2026-12-02 07:04:52 +0700] [2115836] [INFO] Booting worker with pid: 2115836
+[2026-12-02 07:04:52 +0700] [2115831] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-12-02 08:20:55,390] INFO in app: Upload request from IP: 127.0.0.1
+[2026-12-02 08:20:55,662] INFO in app: [f3feb0d4] Total PDF diterima: 53
+[2026-12-02 08:26:12,225] INFO in app: Upload request from IP: 127.0.0.1
+[2026-12-02 08:26:12,323] INFO in app: [322f66e0] Total PDF diterima: 63
+[2026-12-02 08:42:17,141] INFO in app: Upload request from IP: 127.0.0.1
+[2026-12-02 08:42:17,148] INFO in app: [59acb4a4] Total PDF diterima: 3
+[2026-12-02 09:27:40,625] INFO in app: Upload request from IP: 127.0.0.1
+[2026-12-02 09:27:40,630] INFO in app: [05f3ea73] Total PDF diterima: 2
+[2026-12-02 10:04:53 +0700] [2168841] [INFO] Starting gunicorn 26.0.0
+[2026-12-02 10:04:53 +0700] [2168841] [INFO] Listening at: http://127.0.0.1:5001 (2168841)
+[2026-12-02 10:04:53 +0700] [2168841] [INFO] Using worker: sync
+[2026-12-02 10:04:53 +0700] [2168844] [INFO] Booting worker with pid: 2168844
+[2026-12-02 10:04:54 +0700] [2168841] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-12-02 12:04:45 +0700] [2168844] [INFO] Worker exiting (pid: 2168844)
+[2026-12-02 12:04:51 +0700] [2204249] [INFO] Starting gunicorn 26.0.0
+[2026-12-02 12:04:51 +0700] [2204249] [INFO] Listening at: http://127.0.0.1:5001 (2204249)
+[2026-12-02 12:04:51 +0700] [2204249] [INFO] Using worker: sync
+[2026-12-02 12:04:51 +0700] [2204252] [INFO] Booting worker with pid: 2204252
+[2026-12-02 12:04:51 +0700] [2204249] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-12-02 15:48:10,470] INFO in app: Upload request from IP: 127.0.0.1
+[2026-12-02 15:48:10,529] INFO in app: [6bd7bf50] Total PDF diterima: 20
+[2026-12-02 15:53:56,291] INFO in app: Upload request from IP: 127.0.0.1
+[2026-12-02 15:53:56,492] INFO in app: [b3174a75] Total PDF diterima: 106
+[2026-12-02 16:03:05,082] INFO in app: Upload request from IP: 127.0.0.1
+[2026-12-02 16:03:05,090] INFO in app: [b27dda76] Total PDF diterima: 5
+[2026-12-02 16:15:09,758] INFO in app: Upload request from IP: 127.0.0.1
+[2026-12-02 16:15:09,771] INFO in app: [36e49abc] Total PDF diterima: 7
+[2026-12-02 16:18:13,792] INFO in app: Upload request from IP: 127.0.0.1
+[2026-12-02 16:18:13,826] INFO in app: [af44c581] Total PDF diterima: 5
+[2026-12-02 16:24:08,619] INFO in app: Upload request from IP: 127.0.0.1
+[2026-12-02 16:24:08,654] INFO in app: [6a707476] Total PDF diterima: 23
+[2026-12-02 16:29:45,376] INFO in app: Upload request from IP: 127.0.0.1
+[2026-12-02 16:29:45,411] INFO in app: [a95530aa] Total PDF diterima: 25
+[2026-12-03 00:04:54 +0700] [2204252] [INFO] Worker exiting (pid: 2204252)
+[2026-12-03 00:04:59 +0700] [2404281] [INFO] Starting gunicorn 26.0.0
+[2026-12-03 00:04:59 +0700] [2404281] [INFO] Listening at: http://127.0.0.1:5001 (2404281)
+[2026-12-03 00:04:59 +0700] [2404281] [INFO] Using worker: sync
+[2026-12-03 00:04:59 +0700] [2404292] [INFO] Booting worker with pid: 2404292
+[2026-12-03 00:05:00 +0700] [2404281] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-12-03 02:34:44 +0700] [2404292] [INFO] Worker exiting (pid: 2404292)
+[2026-12-03 02:34:50 +0700] [2446665] [INFO] Starting gunicorn 26.0.0
+[2026-12-03 02:34:50 +0700] [2446665] [INFO] Listening at: http://127.0.0.1:5001 (2446665)
+[2026-12-03 02:34:50 +0700] [2446665] [INFO] Using worker: sync
+[2026-12-03 02:34:50 +0700] [2446671] [INFO] Booting worker with pid: 2446671
+[2026-12-03 02:34:50 +0700] [2446665] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-12-03 03:34:45 +0700] [2487170] [INFO] Starting gunicorn 26.0.0
+[2026-12-03 03:34:45 +0700] [2487170] [INFO] Listening at: http://127.0.0.1:5001 (2487170)
+[2026-12-03 03:34:45 +0700] [2487170] [INFO] Using worker: sync
+[2026-12-03 03:34:45 +0700] [2487180] [INFO] Booting worker with pid: 2487180
+[2026-12-03 03:34:45 +0700] [2487170] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-12-03 05:04:46 +0700] [2487180] [INFO] Worker exiting (pid: 2487180)
+[2026-12-03 05:04:52 +0700] [2510084] [INFO] Starting gunicorn 26.0.0
+[2026-12-03 05:04:52 +0700] [2510084] [INFO] Listening at: http://127.0.0.1:5001 (2510084)
+[2026-12-03 05:04:52 +0700] [2510084] [INFO] Using worker: sync
+[2026-12-03 05:04:52 +0700] [2510091] [INFO] Booting worker with pid: 2510091
+[2026-12-03 05:04:52 +0700] [2510084] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-12-03 11:04:47 +0700] [2623586] [INFO] Starting gunicorn 26.0.0
+[2026-12-03 11:04:47 +0700] [2623586] [INFO] Listening at: http://127.0.0.1:5001 (2623586)
+[2026-12-03 11:04:47 +0700] [2623586] [INFO] Using worker: sync
+[2026-12-03 11:04:47 +0700] [2623589] [INFO] Booting worker with pid: 2623589
+[2026-12-03 11:04:48 +0700] [2623586] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-12-03 15:04:52 +0700] [2703153] [INFO] Starting gunicorn 26.0.0
+[2026-12-03 15:04:53 +0700] [2703153] [INFO] Listening at: http://127.0.0.1:5001 (2703153)
+[2026-12-03 15:04:53 +0700] [2703153] [INFO] Using worker: sync
+[2026-12-03 15:04:53 +0700] [2703159] [INFO] Booting worker with pid: 2703159
+[2026-12-03 15:04:53 +0700] [2703153] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-12-07 08:25:00,779] INFO in app: Upload request from IP: 127.0.0.1
+[2026-12-07 08:25:03,852] INFO in app: [7f173d12] Total PDF diterima: 3
+[2026-12-07 08:30:18,365] INFO in app: Upload request from IP: 127.0.0.1
+[2026-12-07 08:30:18,385] INFO in app: [d7b55cd1] Total PDF diterima: 12
+[2026-12-08 13:41:56,765] INFO in app: Upload request from IP: 127.0.0.1
+[2026-12-08 13:41:56,899] INFO in app: [731c7c5d] Total PDF diterima: 34
+[2026-12-08 13:55:09,721] INFO in app: Upload request from IP: 127.0.0.1
+[2026-12-08 13:55:09,734] INFO in app: [cc212f8e] Total PDF diterima: 8
+[2026-12-08 14:25:22,346] INFO in app: Upload request from IP: 127.0.0.1
+[2026-12-08 14:25:22,350] INFO in app: [14b67992] Total PDF diterima: 1
+[2026-12-10 11:55:59,521] INFO in app: Upload request from IP: 127.0.0.1
+[2026-12-10 11:56:00,030] INFO in app: [097f4cbd] Total PDF diterima: 86
+[2026-12-10 12:03:56,843] INFO in app: Upload request from IP: 127.0.0.1
+[2026-12-10 12:03:56,872] INFO in app: [d0e160ff] Total PDF diterima: 13
+[2026-12-10 13:20:48,498] INFO in app: Upload request from IP: 127.0.0.1
+[2026-12-10 13:20:48,510] INFO in app: [93882664] Total PDF diterima: 7
+[2026-12-10 13:28:28,511] INFO in app: Upload request from IP: 127.0.0.1
+[2026-12-10 13:28:28,537] INFO in app: [bce7de74] Total PDF diterima: 19
+[2026-12-10 13:34:27,599] INFO in app: Upload request from IP: 127.0.0.1
+[2026-12-10 13:34:27,756] INFO in app: [164dc393] Total PDF diterima: 80
+[2026-12-10 16:00:26,668] INFO in app: Upload request from IP: 127.0.0.1
+[2026-12-10 16:00:26,678] INFO in app: [174e710f] Total PDF diterima: 6
+[2026-12-10 16:04:34,881] INFO in app: Upload request from IP: 127.0.0.1
+[2026-12-10 16:04:34,888] INFO in app: [222e6338] Total PDF diterima: 3
+[2026-12-10 16:26:11,969] INFO in app: Upload request from IP: 127.0.0.1
+[2026-12-10 16:26:12,127] INFO in app: [6303270e] Total PDF diterima: 100
+[2026-12-10 16:39:23,802] INFO in app: Upload request from IP: 127.0.0.1
+[2026-12-10 16:39:23,831] INFO in app: [9db8381f] Total PDF diterima: 20
+[2026-12-11 10:01:32,057] INFO in app: Upload request from IP: 127.0.0.1
+[2026-12-11 10:01:32,111] INFO in app: [873f4114] Total PDF diterima: 8
+[2026-12-11 11:23:53,338] INFO in app: Upload request from IP: 127.0.0.1
+[2026-12-11 11:23:53,385] INFO in app: [dbfd9407] Total PDF diterima: 13
+[2026-12-12 12:36:02 +0700] [2827369] [INFO] Starting gunicorn 26.0.0
+[2026-12-12 12:36:02 +0700] [2827369] [INFO] Listening at: http://127.0.0.1:5001 (2827369)
+[2026-12-12 12:36:02 +0700] [2827369] [INFO] Using worker: sync
+[2026-12-12 12:36:02 +0700] [2827457] [INFO] Booting worker with pid: 2827457
+[2026-12-12 12:36:03 +0700] [2827369] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-12-12 14:06:00 +0700] [2850495] [INFO] Starting gunicorn 26.0.0
+[2026-12-12 14:06:00 +0700] [2850495] [INFO] Listening at: http://127.0.0.1:5001 (2850495)
+[2026-12-12 14:06:00 +0700] [2850495] [INFO] Using worker: sync
+[2026-12-12 14:06:00 +0700] [2850503] [INFO] Booting worker with pid: 2850503
+[2026-12-12 14:06:00 +0700] [2850495] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-12-12 15:05:19 +0700] [2850503] [INFO] Worker exiting (pid: 2850503)
+[2026-12-12 15:05:25 +0700] [2867229] [INFO] Starting gunicorn 26.0.0
+[2026-12-12 15:05:25 +0700] [2867229] [INFO] Listening at: http://127.0.0.1:5001 (2867229)
+[2026-12-12 15:05:25 +0700] [2867229] [INFO] Using worker: sync
+[2026-12-12 15:05:25 +0700] [2867239] [INFO] Booting worker with pid: 2867239
+[2026-12-12 15:05:25 +0700] [2867229] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-12-12 16:05:18 +0700] [2867239] [INFO] Worker exiting (pid: 2867239)
+[2026-12-12 16:05:24 +0700] [2883637] [INFO] Starting gunicorn 26.0.0
+[2026-12-12 16:05:24 +0700] [2883637] [INFO] Listening at: http://127.0.0.1:5001 (2883637)
+[2026-12-12 16:05:24 +0700] [2883637] [INFO] Using worker: sync
+[2026-12-12 16:05:24 +0700] [2883638] [INFO] Booting worker with pid: 2883638
+[2026-12-12 16:05:24 +0700] [2883637] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl
+[2026-12-13 05:35:19 +0700] [3092483] [INFO] Starting gunicorn 26.0.0
+[2026-12-13 05:35:20 +0700] [3092483] [INFO] Listening at: http://127.0.0.1:5001 (3092483)
+[2026-12-13 05:35:20 +0700] [3092483] [INFO] Using worker: sync
+[2026-12-13 05:35:20 +0700] [3092491] [INFO] Booting worker with pid: 3092491
+[2026-12-13 05:35:20 +0700] [3092483] [ERROR] Control server error: [Errno 2] No such file or directory: '/home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl'
+[2026-12-13 09:05:57 +0700] [3092491] [INFO] Worker exiting (pid: 3092491)
+[2026-12-13 09:06:03 +0700] [3153092] [INFO] Starting gunicorn 26.0.0
+[2026-12-13 09:06:03 +0700] [3153092] [INFO] Listening at: http://127.0.0.1:5001 (3153092)
+[2026-12-13 09:06:03 +0700] [3153092] [INFO] Using worker: sync
+[2026-12-13 09:06:03 +0700] [3153094] [INFO] Booting worker with pid: 3153094
+[2026-12-13 09:06:04 +0700] [3153092] [INFO] Control socket listening at /home/oneplus-admin-cloud/.gunicorn/gunicorn.ctl

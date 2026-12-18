@@ -1,0 +1,348 @@
+2026-07-17 15:24:55,301 | INFO | [7bd576fc] 1 file disimpan
+2026-07-17 15:24:55,301 | INFO | [7bd576fc] Proses convert dimulai (1 file)
+2026-07-17 15:24:55,871 | INFO | [7bd576fc] Proses convert selesai
+2026-07-17 15:24:56,364 | INFO | [7bd576fc] File siap | Size: 7117 bytes | Nama: mutasi_bri_31e68f3f71.xlsx
+2026-07-17 15:26:23,147 | INFO | [83d71b2a] 1 file disimpan
+2026-07-17 15:26:23,148 | INFO | [83d71b2a] Proses convert dimulai (1 file)
+2026-07-17 15:26:23,601 | INFO | [83d71b2a] Proses convert selesai
+2026-07-17 15:26:24,553 | INFO | [83d71b2a] File siap | Size: 7116 bytes | Nama: mutasi_bri_b4a77b0523.xlsx
+2026-07-17 16:38:59,961 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmronaimz000ctyrqamul7epe/output/mutasi_bri_b4a77b0523.xlsx
+2026-07-17 16:38:59,962 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrnqymzl0005tybr5w8re43w/output/mutasi_bri_31e68f3f71.xlsx
+2026-07-17 18:39:00,473 | INFO | [cleanup] Job JSON dihapus: 7bd576fc.json
+2026-07-17 18:39:00,473 | INFO | [cleanup] Job JSON dihapus: 83d71b2a.json
+2026-07-20 09:12:05,850 | INFO | [a17753c4] 1 file disimpan
+2026-07-20 09:12:05,874 | INFO | [a17753c4] Proses convert dimulai (1 file)
+2026-07-20 09:12:06,851 | INFO | [a17753c4] Proses convert selesai
+2026-07-20 09:12:07,416 | INFO | [a17753c4] File siap | Size: 7115 bytes | Nama: mutasi_bri_9db0f5e150.xlsx
+2026-07-20 09:13:28,536 | INFO | [14b70861] 1 file disimpan
+2026-07-20 09:13:28,537 | INFO | [14b70861] Proses convert dimulai (1 file)
+2026-07-20 09:13:28,982 | INFO | [14b70861] Proses convert selesai
+2026-07-20 09:13:29,545 | INFO | [14b70861] File siap | Size: 7115 bytes | Nama: mutasi_bri_e04373b3c0.xlsx
+2026-07-20 10:19:26,799 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrsl8iae0000tyne3kn29bfh/output/mutasi_bri_9db0f5e150.xlsx
+2026-07-20 10:19:26,849 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrnqymzl0005tybr5w8re43w/output/mutasi_bri_e04373b3c0.xlsx
+2026-07-20 12:19:27,677 | INFO | [cleanup] Job JSON dihapus: 14b70861.json
+2026-07-20 12:19:27,677 | INFO | [cleanup] Job JSON dihapus: a17753c4.json
+2026-07-21 17:45:01,787 | INFO | [48f98d46] 1 file disimpan
+2026-07-21 17:45:01,811 | INFO | [48f98d46] Proses convert dimulai (1 file)
+2026-07-21 17:45:03,298 | INFO | [48f98d46] Proses convert selesai
+2026-07-21 17:45:04,700 | INFO | [48f98d46] File siap | Size: 7115 bytes | Nama: mutasi_bri_43a5d1098b.xlsx
+2026-07-21 18:55:00,969 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrsvr8jz0008tykih4hogsrz/output/mutasi_bri_43a5d1098b.xlsx
+2026-07-21 20:55:01,765 | INFO | [cleanup] Job JSON dihapus: 48f98d46.json
+2026-07-23 16:11:04,848 | INFO | [61998222] 1 file disimpan
+2026-07-23 16:11:04,971 | INFO | [61998222] Proses convert dimulai (1 file)
+2026-07-23 16:11:05,440 | INFO | [61998222] Proses convert selesai
+2026-07-23 16:11:05,988 | INFO | [61998222] File siap | Size: 5018 bytes | Nama: mutasi_bri_e31c919977.xlsx
+2026-07-23 17:25:17,331 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrxaj6uj0002ty9skbnz96qh/output/mutasi_bri_e31c919977.xlsx
+2026-07-23 19:25:17,964 | INFO | [cleanup] Job JSON dihapus: 61998222.json
+2026-07-28 13:37:05,149 | INFO | [48af694b] 6 file disimpan
+2026-07-28 13:37:05,207 | INFO | [48af694b] Proses convert dimulai (6 file)
+2026-07-28 13:37:37,306 | INFO | [48af694b] Proses convert selesai
+2026-07-28 13:37:37,707 | INFO | [48af694b] File siap | Size: 15331 bytes | Nama: mutasi_bri_184fa50379.xlsx
+2026-07-28 14:01:49,876 | INFO | [77a95207] 5 file disimpan
+2026-07-28 14:01:49,876 | INFO | [77a95207] Proses convert dimulai (5 file)
+2026-07-28 14:01:51,818 | INFO | [77a95207] Proses convert selesai
+2026-07-28 14:01:52,471 | INFO | [77a95207] File siap | Size: 6525 bytes | Nama: mutasi_bri_ab50f5be73.xlsx
+2026-07-28 14:40:52,842 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cms49ywwu0016tyq7q9lrpghp/output/mutasi_bri_184fa50379.xlsx
+2026-07-28 15:10:52,949 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_ab50f5be73.xlsx
+2026-07-28 16:40:53,358 | INFO | [cleanup] Job JSON dihapus: 48af694b.json
+2026-07-28 17:10:53,518 | INFO | [cleanup] Job JSON dihapus: 77a95207.json
+2026-07-31 13:29:37,961 | INFO | [70539270] 1 file disimpan
+2026-07-31 13:29:38,001 | INFO | [70539270] Proses convert dimulai (1 file)
+2026-07-31 13:29:38,421 | INFO | [70539270] Proses convert selesai
+2026-07-31 13:29:38,842 | INFO | [70539270] File siap | Size: 5258 bytes | Nama: mutasi_bri_20d3483239.xlsx
+2026-07-31 13:37:25,416 | INFO | [f7af610a] 1 file disimpan
+2026-07-31 13:37:25,417 | INFO | [f7af610a] Proses convert dimulai (1 file)
+2026-07-31 13:37:25,878 | INFO | [f7af610a] Proses convert selesai
+2026-07-31 13:37:26,310 | INFO | [f7af610a] File siap | Size: 5051 bytes | Nama: mutasi_bri_98d8544030.xlsx
+2026-07-31 14:41:15,373 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_20d3483239.xlsx
+2026-07-31 14:41:15,374 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_98d8544030.xlsx
+2026-07-31 16:41:16,005 | INFO | [cleanup] Job JSON dihapus: 70539270.json
+2026-07-31 16:41:16,005 | INFO | [cleanup] Job JSON dihapus: f7af610a.json
+2026-08-05 08:56:57,470 | INFO | [3f328c5f] 1 file disimpan
+2026-08-05 08:56:57,508 | INFO | [3f328c5f] Proses convert dimulai (1 file)
+2026-08-05 08:56:58,374 | INFO | [3f328c5f] Proses convert selesai
+2026-08-05 08:56:59,448 | INFO | [3f328c5f] File siap | Size: 5174 bytes | Nama: mutasi_bri_4908a089cd.xlsx
+2026-08-05 10:00:02,682 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_4908a089cd.xlsx
+2026-08-05 12:00:03,381 | INFO | [cleanup] Job JSON dihapus: 3f328c5f.json
+2026-08-09 20:59:54,853 | INFO | [16bc2542] 1 file disimpan
+2026-08-09 20:59:54,938 | INFO | [16bc2542] Proses convert dimulai (1 file)
+2026-08-09 21:00:50,228 | INFO | [16bc2542] Proses convert selesai
+2026-08-09 21:00:51,059 | INFO | [16bc2542] File siap | Size: 140488 bytes | Nama: mutasi_bri_5ec8192291.xlsx
+2026-08-09 22:15:34,806 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_5ec8192291.xlsx
+2026-08-10 00:15:35,410 | INFO | [cleanup] Job JSON dihapus: 16bc2542.json
+2026-08-13 08:44:59,968 | INFO | [b24a15ec] 1 file disimpan
+2026-08-13 08:44:59,991 | INFO | [b24a15ec] Proses convert dimulai (1 file)
+2026-08-13 08:45:02,271 | INFO | [b24a15ec] Proses convert selesai
+2026-08-13 08:45:03,097 | INFO | [b24a15ec] File siap | Size: 9096 bytes | Nama: mutasi_bri_3aba139572.xlsx
+2026-08-13 09:47:58,215 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_3aba139572.xlsx
+2026-08-13 09:50:05,111 | INFO | [d2ccddb0] 1 file disimpan
+2026-08-13 09:50:05,111 | INFO | [d2ccddb0] Proses convert dimulai (1 file)
+2026-08-13 09:50:05,641 | INFO | [d2ccddb0] Proses convert selesai
+2026-08-13 09:50:07,025 | INFO | [d2ccddb0] File siap | Size: 5499 bytes | Nama: mutasi_bri_7f20d5f704.xlsx
+2026-08-13 11:02:58,558 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_7f20d5f704.xlsx
+2026-08-13 11:47:58,742 | INFO | [cleanup] Job JSON dihapus: b24a15ec.json
+2026-08-13 13:02:59,040 | INFO | [cleanup] Job JSON dihapus: d2ccddb0.json
+2026-09-04 10:46:59,466 | INFO | [c90fb402] 1 file disimpan
+2026-09-04 10:46:59,834 | INFO | [c90fb402] Proses convert dimulai (1 file)
+2026-09-04 10:47:15,435 | INFO | [c90fb402] Proses convert selesai
+2026-09-04 10:47:16,434 | INFO | [c90fb402] File siap | Size: 5863 bytes | Nama: mutasi_bri_3b9cda596c.xlsx
+2026-09-04 10:47:24,812 | INFO | [d028fc1d] 1 file disimpan
+2026-09-04 10:47:24,813 | INFO | [d028fc1d] Proses convert dimulai (1 file)
+2026-09-04 10:47:25,340 | INFO | [d028fc1d] Proses convert selesai
+2026-09-04 10:47:26,021 | INFO | [d028fc1d] File siap | Size: 5561 bytes | Nama: mutasi_bri_5fdc2aaaf9.xlsx
+2026-09-04 10:47:42,554 | INFO | [afef7e18] 1 file disimpan
+2026-09-04 10:47:42,555 | INFO | [afef7e18] Proses convert dimulai (1 file)
+2026-09-04 10:47:43,135 | INFO | [afef7e18] Proses convert selesai
+2026-09-04 10:47:44,042 | INFO | [afef7e18] File siap | Size: 5675 bytes | Nama: mutasi_bri_04f36ea603.xlsx
+2026-09-04 11:54:53,435 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_04f36ea603.xlsx
+2026-09-04 11:54:53,435 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_3b9cda596c.xlsx
+2026-09-04 11:54:53,436 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_5fdc2aaaf9.xlsx
+2026-09-04 13:54:53,901 | INFO | [cleanup] Job JSON dihapus: d028fc1d.json
+2026-09-04 13:54:53,902 | INFO | [cleanup] Job JSON dihapus: c90fb402.json
+2026-09-04 13:54:53,902 | INFO | [cleanup] Job JSON dihapus: afef7e18.json
+2026-09-06 10:54:43,845 | INFO | [3816e6a6] 1 file disimpan
+2026-09-06 10:54:43,863 | INFO | [3816e6a6] Proses convert dimulai (1 file)
+2026-09-06 10:54:45,960 | INFO | [3816e6a6] Proses convert selesai
+2026-09-06 10:54:47,158 | INFO | [3816e6a6] File siap | Size: 9747 bytes | Nama: mutasi_bri_4a37acf17a.xlsx
+2026-09-06 11:55:07,245 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmtp6bsuj004ityp5zqdtbes9/output/mutasi_bri_4a37acf17a.xlsx
+2026-09-06 13:55:07,798 | INFO | [cleanup] Job JSON dihapus: 3816e6a6.json
+2026-09-06 15:31:46,251 | INFO | [acbe2f90] 1 file disimpan
+2026-09-06 15:31:46,251 | INFO | [acbe2f90] Proses convert dimulai (1 file)
+2026-09-06 15:31:47,373 | INFO | [acbe2f90] Proses convert selesai
+2026-09-06 15:31:48,316 | INFO | [acbe2f90] File siap | Size: 7396 bytes | Nama: mutasi_bri_1d15137314.xlsx
+2026-09-06 16:40:08,640 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmtp6bsuj004ityp5zqdtbes9/output/mutasi_bri_1d15137314.xlsx
+2026-09-06 18:40:09,147 | INFO | [cleanup] Job JSON dihapus: acbe2f90.json
+2026-09-07 15:40:36,196 | INFO | [b04ab040] 1 file disimpan
+2026-09-07 15:40:36,197 | INFO | [b04ab040] Proses convert dimulai (1 file)
+2026-09-07 15:40:36,847 | INFO | [b04ab040] Proses convert selesai
+2026-09-07 15:40:37,635 | INFO | [b04ab040] File siap | Size: 5771 bytes | Nama: mutasi_bri_50b135563a.xlsx
+2026-09-07 15:40:51,311 | INFO | [22e8c0cb] 1 file disimpan
+2026-09-07 15:40:51,312 | INFO | [22e8c0cb] Proses convert dimulai (1 file)
+2026-09-07 15:40:51,940 | INFO | [22e8c0cb] Proses convert selesai
+2026-09-07 15:40:52,642 | INFO | [22e8c0cb] File siap | Size: 5051 bytes | Nama: mutasi_bri_aa28a67924.xlsx
+2026-09-07 16:55:15,409 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_50b135563a.xlsx
+2026-09-07 16:55:15,409 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_aa28a67924.xlsx
+2026-09-07 18:55:15,982 | INFO | [cleanup] Job JSON dihapus: 22e8c0cb.json
+2026-09-07 18:55:15,982 | INFO | [cleanup] Job JSON dihapus: b04ab040.json
+2026-09-08 11:47:20,030 | INFO | [1fb1fbe7] 1 file disimpan
+2026-09-08 11:47:20,036 | INFO | [1fb1fbe7] Proses convert dimulai (1 file)
+2026-09-08 11:48:17,869 | INFO | [1fb1fbe7] Proses convert selesai
+2026-09-08 11:48:18,833 | INFO | [1fb1fbe7] File siap | Size: 136837 bytes | Nama: mutasi_bri_3e44159925.xlsx
+2026-09-08 12:55:20,875 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_3e44159925.xlsx
+2026-09-08 13:32:09,639 | INFO | [c4d86c93] 1 file disimpan
+2026-09-08 13:32:09,640 | INFO | [c4d86c93] Proses convert dimulai (1 file)
+2026-09-08 13:32:10,468 | INFO | [c4d86c93] Proses convert selesai
+2026-09-08 13:32:11,718 | INFO | [c4d86c93] File siap | Size: 6759 bytes | Nama: mutasi_bri_c2681e59c3.xlsx
+2026-09-08 13:37:56,992 | INFO | [986f4dd6] 1 file disimpan
+2026-09-08 13:37:56,992 | INFO | [986f4dd6] Proses convert dimulai (1 file)
+2026-09-08 13:37:57,778 | INFO | [986f4dd6] Proses convert selesai
+2026-09-08 13:37:58,972 | INFO | [986f4dd6] File siap | Size: 6760 bytes | Nama: mutasi_bri_e775d72852.xlsx
+2026-09-08 14:40:21,476 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_c2681e59c3.xlsx
+2026-09-08 14:40:21,477 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_e775d72852.xlsx
+2026-09-08 14:55:21,490 | INFO | [cleanup] Job JSON dihapus: 1fb1fbe7.json
+2026-09-08 16:40:22,050 | INFO | [cleanup] Job JSON dihapus: c4d86c93.json
+2026-09-08 16:40:22,050 | INFO | [cleanup] Job JSON dihapus: 986f4dd6.json
+2026-09-11 09:38:50,605 | INFO | [1eb8b2cd] 2 file disimpan
+2026-09-11 09:38:50,654 | INFO | [1eb8b2cd] Proses convert dimulai (2 file)
+2026-09-11 09:38:55,286 | INFO | [1eb8b2cd] Proses convert selesai
+2026-09-11 09:38:57,109 | INFO | [1eb8b2cd] File siap | Size: 8986 bytes | Nama: mutasi_bri_c9cb9acd5c.xlsx
+2026-09-11 10:40:41,669 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_c9cb9acd5c.xlsx
+2026-09-11 12:40:42,178 | INFO | [cleanup] Job JSON dihapus: 1eb8b2cd.json
+2026-09-15 09:19:53,528 | INFO | [18f9408e] 1 file disimpan
+2026-09-15 09:19:53,544 | INFO | [18f9408e] Proses convert dimulai (1 file)
+2026-09-15 09:24:03,183 | INFO | [18f9408e] Proses convert selesai
+2026-09-15 09:24:04,195 | INFO | [18f9408e] File siap | Size: 7813 bytes | Nama: mutasi_bri_ef5ff9e9e1.xlsx
+2026-09-15 10:26:09,909 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_ef5ff9e9e1.xlsx
+2026-09-15 12:26:10,386 | INFO | [cleanup] Job JSON dihapus: 18f9408e.json
+2026-09-16 18:13:58,417 | INFO | [40b81ff6] 1 file disimpan
+2026-09-16 18:13:58,442 | INFO | [40b81ff6] Proses convert dimulai (1 file)
+2026-09-16 18:13:59,293 | INFO | [40b81ff6] Proses convert selesai
+2026-09-16 18:14:00,240 | INFO | [40b81ff6] File siap | Size: 5596 bytes | Nama: mutasi_bri_1efbf0b579.xlsx
+2026-09-16 19:26:19,090 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmu3pnoou00butyp5zm4rxjoo/output/mutasi_bri_1efbf0b579.xlsx
+2026-09-16 21:26:19,538 | INFO | [cleanup] Job JSON dihapus: 40b81ff6.json
+2026-09-24 08:27:43,599 | INFO | [2c52c8b0] 1 file disimpan
+2026-09-24 08:27:44,071 | INFO | [2c52c8b0] Proses convert dimulai (1 file)
+2026-09-24 08:28:37,777 | INFO | [2c52c8b0] Proses convert selesai
+2026-09-24 08:28:38,965 | INFO | [2c52c8b0] File siap | Size: 7167 bytes | Nama: mutasi_bri_96761cead4.xlsx
+2026-09-24 09:42:11,118 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_96761cead4.xlsx
+2026-09-24 11:42:11,886 | INFO | [cleanup] Job JSON dihapus: 2c52c8b0.json
+2026-10-02 08:34:27,628 | INFO | [0a57e50b] 1 file disimpan
+2026-10-02 08:34:28,541 | INFO | [0a57e50b] Proses convert dimulai (1 file)
+2026-10-02 08:35:26,020 | INFO | [0a57e50b] Proses convert selesai
+2026-10-02 08:35:27,516 | INFO | [0a57e50b] File siap | Size: 6232 bytes | Nama: mutasi_bri_f1a22a57fc.xlsx
+2026-10-02 09:43:07,281 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_f1a22a57fc.xlsx
+2026-10-02 11:43:07,758 | INFO | [cleanup] Job JSON dihapus: 0a57e50b.json
+2026-10-07 13:58:59,147 | INFO | [24683270] 1 file disimpan
+2026-10-07 13:58:59,198 | INFO | [24683270] Proses convert dimulai (1 file)
+2026-10-07 13:59:11,485 | INFO | [24683270] Proses convert selesai
+2026-10-07 13:59:12,208 | INFO | [24683270] File siap | Size: 5510 bytes | Nama: mutasi_bri_86cd93480c.xlsx
+2026-10-07 14:07:05,431 | INFO | [43b4b127] 1 file disimpan
+2026-10-07 14:07:05,432 | INFO | [43b4b127] Proses convert dimulai (1 file)
+2026-10-07 14:07:21,879 | INFO | [43b4b127] Proses convert selesai
+2026-10-07 14:07:23,116 | INFO | [43b4b127] File siap | Size: 5050 bytes | Nama: mutasi_bri_37b4430315.xlsx
+2026-10-07 15:13:43,735 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_37b4430315.xlsx
+2026-10-07 15:13:43,736 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_86cd93480c.xlsx
+2026-10-07 17:13:44,200 | INFO | [cleanup] Job JSON dihapus: 24683270.json
+2026-10-07 17:13:44,200 | INFO | [cleanup] Job JSON dihapus: 43b4b127.json
+2026-10-12 10:36:46,200 | INFO | [a296381a] 1 file disimpan
+2026-10-12 10:36:46,225 | INFO | [a296381a] Proses convert dimulai (1 file)
+2026-10-12 10:36:50,781 | INFO | [a296381a] Proses convert selesai
+2026-10-12 10:36:51,670 | INFO | [a296381a] File siap | Size: 7163 bytes | Nama: mutasi_bri_84775c75b6.xlsx
+2026-10-12 11:44:17,640 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_84775c75b6.xlsx
+2026-10-12 13:44:18,266 | INFO | [cleanup] Job JSON dihapus: a296381a.json
+2026-10-15 13:19:03,650 | INFO | [c2355399] 1 file disimpan
+2026-10-15 13:19:03,665 | INFO | [c2355399] Proses convert dimulai (1 file)
+2026-10-15 13:20:37,703 | INFO | [c2355399] Proses convert selesai
+2026-10-15 13:20:38,512 | INFO | [c2355399] File siap | Size: 15377 bytes | Nama: mutasi_bri_6bf9500736.xlsx
+2026-10-15 13:45:56,830 | INFO | [92cc1be2] 1 file disimpan
+2026-10-15 13:45:56,831 | INFO | [92cc1be2] Proses convert dimulai (1 file)
+2026-10-15 13:46:05,603 | INFO | [92cc1be2] Proses convert selesai
+2026-10-15 13:46:06,550 | INFO | [92cc1be2] File siap | Size: 14508 bytes | Nama: mutasi_bri_654de3bf89.xlsx
+2026-10-15 14:29:39,377 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmv95dh3v00p7typ5x1vulj71/output/mutasi_bri_6bf9500736.xlsx
+2026-10-15 14:59:39,581 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmv96bx9x00pntyp5kfzwk6fl/output/mutasi_bri_654de3bf89.xlsx
+2026-10-15 16:29:39,968 | INFO | [cleanup] Job JSON dihapus: c2355399.json
+2026-10-15 16:59:40,146 | INFO | [cleanup] Job JSON dihapus: 92cc1be2.json
+2026-10-15 22:00:42,701 | INFO | [3a6b04bb] 1 file disimpan
+2026-10-15 22:00:42,713 | INFO | [3a6b04bb] Proses convert dimulai (1 file)
+2026-10-15 22:00:51,532 | INFO | [3a6b04bb] Proses convert selesai
+2026-10-15 22:00:53,092 | INFO | [3a6b04bb] File siap | Size: 14188 bytes | Nama: mutasi_bri_35ffc88299.xlsx
+2026-10-15 23:14:41,965 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmv3ryrb600mntyp5z3skoe7s/output/mutasi_bri_35ffc88299.xlsx
+2026-10-16 01:14:42,588 | INFO | [cleanup] Job JSON dihapus: 3a6b04bb.json
+2026-10-16 14:22:30,688 | INFO | [ab3fa234] 1 file disimpan
+2026-10-16 14:22:30,709 | INFO | [ab3fa234] Proses convert dimulai (1 file)
+2026-10-16 14:22:32,651 | INFO | [ab3fa234] Proses convert selesai
+2026-10-16 14:22:33,580 | INFO | [ab3fa234] File siap | Size: 6140 bytes | Nama: mutasi_bri_8f99adbf02.xlsx
+2026-10-16 15:29:46,955 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_8f99adbf02.xlsx
+2026-10-16 17:29:47,442 | INFO | [cleanup] Job JSON dihapus: ab3fa234.json
+2026-10-17 08:52:29,772 | INFO | [6d03aab6] 1 file disimpan
+2026-10-17 08:52:29,806 | INFO | [6d03aab6] Proses convert dimulai (1 file)
+2026-10-17 08:52:31,579 | INFO | [6d03aab6] Proses convert selesai
+2026-10-17 08:52:32,495 | INFO | [6d03aab6] File siap | Size: 5018 bytes | Nama: mutasi_bri_49eea54bae.xlsx
+2026-10-17 09:59:52,038 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmv96ek0i00pytyp5664pz7yp/output/mutasi_bri_49eea54bae.xlsx
+2026-10-17 11:59:52,611 | INFO | [cleanup] Job JSON dihapus: 6d03aab6.json
+2026-10-18 17:20:05,975 | INFO | [7bbb30d8] 1 file disimpan
+2026-10-18 17:20:06,018 | INFO | [7bbb30d8] Proses convert dimulai (1 file)
+2026-10-18 17:20:06,888 | INFO | [7bbb30d8] Proses convert selesai
+2026-10-18 17:20:08,291 | INFO | [7bbb30d8] File siap | Size: 6219 bytes | Nama: mutasi_bri_1e810f36b2.xlsx
+2026-10-18 18:30:01,649 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmvdo9kr800txtyp5x3tz1hcl/output/mutasi_bri_1e810f36b2.xlsx
+2026-10-18 20:30:02,381 | INFO | [cleanup] Job JSON dihapus: 7bbb30d8.json
+2026-10-19 15:27:28,033 | INFO | [c5760357] 2 file disimpan
+2026-10-19 15:27:28,033 | INFO | [c5760357] Proses convert dimulai (2 file)
+2026-10-19 15:27:29,776 | INFO | [c5760357] Proses convert selesai
+2026-10-19 15:27:30,753 | INFO | [c5760357] File siap | Size: 10672 bytes | Nama: mutasi_bri_4b1dc24175.xlsx
+2026-10-19 16:30:08,090 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmveyb9ih00v6typ5x6syoe89/output/mutasi_bri_4b1dc24175.xlsx
+2026-10-19 18:30:08,641 | INFO | [cleanup] Job JSON dihapus: c5760357.json
+2026-10-20 09:32:54,801 | INFO | [9f47a266] 5 file disimpan
+2026-10-20 09:32:54,802 | INFO | [9f47a266] Proses convert dimulai (5 file)
+2026-10-20 09:32:57,593 | INFO | [9f47a266] Proses convert selesai
+2026-10-20 09:32:58,104 | INFO | [9f47a266] File siap | Size: 10447 bytes | Nama: mutasi_bri_7665f68692.xlsx
+2026-10-20 09:44:33,822 | INFO | [1abaa009] 4 file disimpan
+2026-10-20 09:44:33,823 | INFO | [1abaa009] Proses convert dimulai (4 file)
+2026-10-20 09:44:36,182 | INFO | [1abaa009] Proses convert selesai
+2026-10-20 09:44:36,969 | INFO | [1abaa009] File siap | Size: 10779 bytes | Nama: mutasi_bri_5efe61f58a.xlsx
+2026-10-20 09:49:34,536 | INFO | [204cc160] 3 file disimpan
+2026-10-20 09:49:34,536 | INFO | [204cc160] Proses convert dimulai (3 file)
+2026-10-20 09:49:37,758 | INFO | [204cc160] Proses convert selesai
+2026-10-20 09:49:38,998 | INFO | [204cc160] File siap | Size: 12249 bytes | Nama: mutasi_bri_132a644dd1.xlsx
+2026-10-20 09:54:23,455 | INFO | [51174898] 2 file disimpan
+2026-10-20 09:54:23,456 | INFO | [51174898] Proses convert dimulai (2 file)
+2026-10-20 09:54:26,758 | INFO | [51174898] Proses convert selesai
+2026-10-20 09:54:28,064 | INFO | [51174898] File siap | Size: 13840 bytes | Nama: mutasi_bri_423657c3a1.xlsx
+2026-10-20 09:59:44,017 | INFO | [8bd3eacc] 2 file disimpan
+2026-10-20 09:59:44,018 | INFO | [8bd3eacc] Proses convert dimulai (2 file)
+2026-10-20 09:59:46,971 | INFO | [8bd3eacc] Proses convert selesai
+2026-10-20 09:59:48,255 | INFO | [8bd3eacc] File siap | Size: 12820 bytes | Nama: mutasi_bri_df47b91c33.xlsx
+2026-10-20 10:03:22,685 | INFO | [bc9ad05c] 4 file disimpan
+2026-10-20 10:03:22,686 | INFO | [bc9ad05c] Proses convert dimulai (4 file)
+2026-10-20 10:03:24,987 | INFO | [bc9ad05c] Proses convert selesai
+2026-10-20 10:03:25,486 | INFO | [bc9ad05c] File siap | Size: 10848 bytes | Nama: mutasi_bri_a7493b790a.xlsx
+2026-10-20 10:07:14,505 | INFO | [a24e5941] 4 file disimpan
+2026-10-20 10:07:14,506 | INFO | [a24e5941] Proses convert dimulai (4 file)
+2026-10-20 10:07:16,137 | INFO | [a24e5941] Proses convert selesai
+2026-10-20 10:07:17,158 | INFO | [a24e5941] File siap | Size: 8169 bytes | Nama: mutasi_bri_6b82ce29f7.xlsx
+2026-10-20 10:45:13,434 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmvf027ah00vftyp5gs0vbf7r/output/mutasi_bri_7665f68692.xlsx
+2026-10-20 10:45:13,434 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmvg2wsc500vqtyp5pz6z5g60/output/mutasi_bri_5efe61f58a.xlsx
+2026-10-20 11:00:13,522 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmvg33yp900vztyp5cwxwrhqr/output/mutasi_bri_132a644dd1.xlsx
+2026-10-20 11:00:13,523 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmvg39qxw00w8typ5aodplcby/output/mutasi_bri_423657c3a1.xlsx
+2026-10-20 11:00:13,523 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmvg3h2mp00whtyp5u1ee3uq9/output/mutasi_bri_df47b91c33.xlsx
+2026-10-20 11:15:13,626 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmvg3qkw500wztyp5hcyjt7en/output/mutasi_bri_6b82ce29f7.xlsx
+2026-10-20 11:15:13,626 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmvg3kyqm00wqtyp545ty2sva/output/mutasi_bri_a7493b790a.xlsx
+2026-10-20 12:45:14,195 | INFO | [cleanup] Job JSON dihapus: 9f47a266.json
+2026-10-20 12:45:14,195 | INFO | [cleanup] Job JSON dihapus: 1abaa009.json
+2026-10-20 13:00:14,295 | INFO | [cleanup] Job JSON dihapus: 204cc160.json
+2026-10-20 13:00:14,296 | INFO | [cleanup] Job JSON dihapus: 8bd3eacc.json
+2026-10-20 13:00:14,296 | INFO | [cleanup] Job JSON dihapus: 51174898.json
+2026-10-20 13:15:14,371 | INFO | [cleanup] Job JSON dihapus: bc9ad05c.json
+2026-10-20 13:15:14,371 | INFO | [cleanup] Job JSON dihapus: a24e5941.json
+2026-11-02 08:38:29,604 | INFO | [e34c37a4] 1 file disimpan
+2026-11-02 08:38:30,058 | INFO | [e34c37a4] Proses convert dimulai (1 file)
+2026-11-02 08:38:59,365 | INFO | [e34c37a4] Proses convert selesai
+2026-11-02 08:39:00,492 | INFO | [e34c37a4] File siap | Size: 7785 bytes | Nama: mutasi_bri_af27388701.xlsx
+2026-11-02 08:42:10,076 | INFO | [79db48e2] 1 file disimpan
+2026-11-02 08:42:10,077 | INFO | [79db48e2] Proses convert dimulai (1 file)
+2026-11-02 08:42:11,239 | INFO | [79db48e2] Proses convert selesai
+2026-11-02 08:42:12,446 | INFO | [79db48e2] File siap | Size: 7615 bytes | Nama: mutasi_bri_8c4b106e11.xlsx
+2026-11-02 08:44:21,204 | INFO | [4c0779e5] 1 file disimpan
+2026-11-02 08:44:21,205 | INFO | [4c0779e5] Proses convert dimulai (1 file)
+2026-11-02 08:44:22,416 | INFO | [4c0779e5] Proses convert selesai
+2026-11-02 08:44:23,505 | INFO | [4c0779e5] File siap | Size: 7753 bytes | Nama: mutasi_bri_c3ef1d8dd9.xlsx
+2026-11-02 08:45:58,205 | INFO | [5cea6155] 1 file disimpan
+2026-11-02 08:45:58,206 | INFO | [5cea6155] Proses convert dimulai (1 file)
+2026-11-02 08:45:59,361 | INFO | [5cea6155] Proses convert selesai
+2026-11-02 08:46:00,092 | INFO | [5cea6155] File siap | Size: 7304 bytes | Nama: mutasi_bri_49a7eb6eb3.xlsx
+2026-11-02 09:47:58,597 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_8c4b106e11.xlsx
+2026-11-02 09:47:58,597 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_c3ef1d8dd9.xlsx
+2026-11-02 09:47:58,597 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_af27388701.xlsx
+2026-11-02 09:47:58,598 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_49a7eb6eb3.xlsx
+2026-11-02 11:47:59,160 | INFO | [cleanup] Job JSON dihapus: 5cea6155.json
+2026-11-02 11:47:59,160 | INFO | [cleanup] Job JSON dihapus: e34c37a4.json
+2026-11-02 11:47:59,161 | INFO | [cleanup] Job JSON dihapus: 4c0779e5.json
+2026-11-02 11:47:59,161 | INFO | [cleanup] Job JSON dihapus: 79db48e2.json
+2026-11-07 05:07:27,288 | INFO | [7843893f] 1 file disimpan
+2026-11-07 05:07:27,549 | INFO | [7843893f] Proses convert dimulai (1 file)
+2026-11-07 05:08:24,921 | INFO | [7843893f] Proses convert selesai
+2026-11-07 05:08:25,516 | INFO | [7843893f] File siap | Size: 7735 bytes | Nama: mutasi_bri_74d570952e.xlsx
+2026-11-07 06:18:33,967 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmtp6bsuj004ityp5zqdtbes9/output/mutasi_bri_74d570952e.xlsx
+2026-11-07 08:18:34,876 | INFO | [cleanup] Job JSON dihapus: 7843893f.json
+2026-11-11 10:05:56,375 | INFO | [2fe42def] 1 file disimpan
+2026-11-11 10:05:56,404 | INFO | [2fe42def] Proses convert dimulai (1 file)
+2026-11-11 10:05:57,606 | INFO | [2fe42def] Proses convert selesai
+2026-11-11 10:05:58,959 | INFO | [2fe42def] File siap | Size: 5926 bytes | Nama: mutasi_bri_88c4dba09e.xlsx
+2026-11-11 10:25:32,109 | INFO | [4e258e2b] 1 file disimpan
+2026-11-11 10:25:32,109 | INFO | [4e258e2b] Proses convert dimulai (1 file)
+2026-11-11 10:25:32,550 | INFO | [4e258e2b] Proses convert selesai
+2026-11-11 10:25:34,177 | INFO | [4e258e2b] File siap | Size: 5055 bytes | Nama: mutasi_bri_499aa614ad.xlsx
+2026-11-11 11:19:04,366 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_88c4dba09e.xlsx
+2026-11-11 11:34:04,487 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_499aa614ad.xlsx
+2026-11-11 13:19:05,130 | INFO | [cleanup] Job JSON dihapus: 2fe42def.json
+2026-11-11 13:34:05,231 | INFO | [cleanup] Job JSON dihapus: 4e258e2b.json
+2026-11-13 10:16:31,389 | INFO | [51ee1e5d] 1 file disimpan
+2026-11-13 10:16:31,408 | INFO | [51ee1e5d] Proses convert dimulai (1 file)
+2026-11-13 10:16:33,248 | INFO | [51ee1e5d] Proses convert selesai
+2026-11-13 10:16:34,378 | INFO | [51ee1e5d] File siap | Size: 6980 bytes | Nama: mutasi_bri_6ff678a033.xlsx
+2026-11-13 11:18:59,661 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_6ff678a033.xlsx
+2026-11-13 13:19:00,507 | INFO | [cleanup] Job JSON dihapus: 51ee1e5d.json
+2026-11-29 13:36:03,121 | INFO | [6b158b00] 1 file disimpan
+2026-11-29 13:36:03,170 | INFO | [6b158b00] Proses convert dimulai (1 file)
+2026-11-29 13:36:05,865 | INFO | [6b158b00] Proses convert selesai
+2026-11-29 13:36:07,368 | INFO | [6b158b00] File siap | Size: 8107 bytes | Nama: mutasi_bri_a7ec72f9ae.xlsx
+2026-11-29 14:38:01,462 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmx1gso9a0000ty3mkpekllny/output/mutasi_bri_a7ec72f9ae.xlsx
+2026-11-29 15:15:06,968 | INFO | [cf6f9e43] 1 file disimpan
+2026-11-29 15:15:06,969 | INFO | [cf6f9e43] Proses convert dimulai (1 file)
+2026-11-29 15:15:09,071 | INFO | [cf6f9e43] Proses convert selesai
+2026-11-29 15:15:09,966 | INFO | [cf6f9e43] File siap | Size: 7653 bytes | Nama: mutasi_bri_64d778dd59.xlsx
+2026-11-29 16:23:01,977 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmx1gso9a0000ty3mkpekllny/output/mutasi_bri_64d778dd59.xlsx
+2026-11-29 16:38:02,063 | INFO | [cleanup] Job JSON dihapus: 6b158b00.json
+2026-11-29 16:47:33,141 | INFO | [01acc9ef] 1 file disimpan
+2026-11-29 16:47:33,142 | INFO | [01acc9ef] Proses convert dimulai (1 file)
+2026-11-29 16:47:35,023 | INFO | [01acc9ef] Proses convert selesai
+2026-11-29 16:47:35,922 | INFO | [01acc9ef] File siap | Size: 7377 bytes | Nama: mutasi_bri_6fff4de749.xlsx
+2026-11-29 17:53:02,390 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmx1njvrv000dty3mjc4kzv4i/output/mutasi_bri_6fff4de749.xlsx
+2026-11-29 18:23:02,546 | INFO | [cleanup] Job JSON dihapus: cf6f9e43.json
+2026-11-29 19:53:02,977 | INFO | [cleanup] Job JSON dihapus: 01acc9ef.json
+2026-12-11 08:30:20,890 | INFO | [f5d5144c] 1 file disimpan
+2026-12-11 08:30:21,371 | INFO | [f5d5144c] Proses convert dimulai (1 file)
+2026-12-11 08:31:12,286 | INFO | [f5d5144c] Proses convert selesai
+2026-12-11 08:31:13,788 | INFO | [f5d5144c] File siap | Size: 5379 bytes | Nama: mutasi_bri_9454e7237a.xlsx
+2026-12-11 09:36:08,193 | INFO | [cleanup] Output dihapus: /home/oneplus-admin-cloud/web/tools.masconsulting.co.id/mini-services/bank-bri/users/cmrvsxlmo0006tyn8jcok2c8a/output/mutasi_bri_9454e7237a.xlsx
+2026-12-11 11:36:09,053 | INFO | [cleanup] Job JSON dihapus: f5d5144c.json
